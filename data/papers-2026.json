@@ -1,7 +1,7 @@
 {
  "year": "2026",
- "count": 8128,
- "generated": "2026-11-29 02:56 UTC",
+ "count": 8133,
+ "generated": "2026-11-30 03:15 UTC",
  "papers": [
   {
    "title": "Synergistic Dipole and Steric Engineering of A-Site Cations in 2D Dion−Jacobson Perovskites for Efficient X-ray Detection",
@@ -27,7 +27,7 @@
     "x-ray detection"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Cellulose Nanofiber-Directed Honeycomb-Like Porous Hydrogels Containing Copper Nanoclusters for Rapid Nitrofurazone Sensing and Rewritable Fluorescence Encryption",
@@ -52,7 +52,7 @@
     "photoluminescence"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Attention-Guided Neuromorphic Vision via 2D Synaptic Transistors with Quantum Dot Floating Gate",
@@ -85,7 +85,7 @@
     "quantum dot"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Thickness and Annealing Temperature Dependence of Imprint in HZO Ferroelectric Thin Films",
@@ -109,7 +109,83 @@
     "ferroelectric"
    ],
    "type": "article",
+   "oa_type": "article"
+  },
+  {
+   "title": "Silsesquioxane‐Cored Star‐Shaped Octameric Acceptors as Kinetic Regulators for Efficient and Thermally Robust Organic Photovoltaics",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9925270?af=R",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-11-29",
+   "abstract": "Morphological instability under thermal and light stress remains a critical bottleneck for achieving both high efficiency and long-term operational durability in organic photovoltaics. In this study, a novel star-shaped octameric non-fullerene acceptor, designated as POSS-8Y, was synthesized via a modular “branch-first, core-grafting” strategy by anchoring Y-series derivatives onto a rigid Polyhedral Oligomeric Silsesquioxane (POSS) cage core. Characterized by a highly symmetric compact conformation and molecular rigidity, POSS-8Y exhibits a high glass transition temperature of 179°C and favorable thermodynamic compatibility with the host active layer components. When incorporated as a synergistic third component into the D18:BTP-eC9 matrix, POSS-8Y acts as an effective steric regulator, successfully modulating the film-formation kinetics by extending the film-formation time, reducing the Urbach energy to 24.01 meV, and optimizing the bulk heterojunction morphology with well-controlled phase separation. Consequently, the optimized ternary device delivers a champion power conversion efficiency of 20.08% alongside accelerated charge extraction and suppressed recombination. More importantly, the ternary solar cells exhibit good operational durability, achieving a near fourfold enhancement in thermal stability ( T 80 ≈ 1128 h at 80°C) and improved photostability ( T 80 ≈ 1130 h). This work highlights the immense potential of POSS-functionalized oligomeric acceptors in breaking the efficiency-stability trade-off for next-generation organic electronics.",
+   "authors": [
+    "Yang Cheng, Bo Wang, Gongqiang Li, Wenbin Lai, Chaowei Zhao, Dongdong Xia, Weiwei Li"
+   ],
+   "doi": "10.1002/anie.9925270",
+   "keywords": [
+    "photovoltaic",
+    "solar cell"
+   ],
+   "type": "article",
    "oa_type_tried": 1
+  },
+  {
+   "title": "Efficient Circularly Polarized Luminescence and Chiral‐Induced Spin Selectivity in Antimony Halides Assembled From Achiral Building Blocks",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8321737?af=R",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-11-29",
+   "abstract": "Achiral building blocks are now known to access chiral metal halides, but the structural features that favor spontaneous symmetry breaking remain poorly defined. Here, we report a zero-dimensional antimony(III) halide, P / M -(Me-PIP-Me) 2 [SbCl 6 ]Cl·2.5H 2 O, assembled entirely from achiral precursors. Single-crystal X-ray diffraction reveals that the achiral N,N′-dimethylpiperazinium cations adopt mirror-related distorted configurations in the two enantiomers and are coupled through asymmetric hydrogen-bonding and electrostatic contacts to oppositely handed helical arrangements of [SbCl 6 ] 3− octahedra in the chiral space group P 2 1 2 1 2. These observations support a conformational-locking pathway in which molecular distortions are cooperatively coupled to a deformable inorganic sublattice. The enantiomeric crystals exhibit efficient circularly polarized luminescence (CPL) with | g lum | values up to 5.6 × 10 −2 and a photoluminescence quantum yield (PLQY) of 92.84%, corresponding to a figure of merit up to 5.2 × 10 −2 . Magnetic conductive atomic force microscopy (mc-AFM) measurements on enantiomerically enriched microcrystalline films further reveal pronounced magnetization-dependent transport consistent with chiral-induced spin selectivity (CISS), with batch-averaged polarization magnitudes of approximately 90%–92%. The CPL response is retained in soft polydimethylsiloxane (PDMS) composites and UV-pumped phosphor-conversion devices. These results establish conformationally coupled symmetry breaking as a plausible design motif for multifunctional chiral Sb(III) halides in polarized photonics and spin-selective transport.",
+   "authors": [
+    "Shuilong Kang, Lingling Sheng, Miao Xie, Wei Xiong, Yuhan Wei, Zeming Wang, Oleksandr Ivasenko, Weihua Ning, Yuan Fang"
+   ],
+   "doi": "10.1002/anie.8321737",
+   "keywords": [
+    "circularly polarized",
+    "circularly polarized luminescence",
+    "metal halide",
+    "phosphor",
+    "photoluminescence",
+    "photoluminescence quantum yield",
+    "plqy"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Suppressing Backbone Disorder via Dual Noncovalent Conformational Locks Enables Over 20.90% Efficiency by Donor Terpolymers",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4035300?af=R",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-11-29",
+   "abstract": "Ternary copolymerization offers significant promise for developing high‐performance polymer donors. Nevertheless, the incorporation of a third unit inevitably compromises backbone regularity and induces structural disorder. Thus, a key challenge lies in balancing the advantages brought by the third component with the entropy‐driven constraints arising from structural disorder. Herein, three terpolymers (CN‐5, CN‐10, CN‐15) are developed by incorporating (thiazolo [5,4‐d] thiazole‐2,5‐diyl) bis (4‐((2‐hexyldecyl)oxy) thiophene‐3‐carbonitrile (TTzCN) as an additional component. Benefiting from the strong electron‐deficient characteristics and S···O and S···CN dual noncovalent conformational locks of TTzCN, the resulting terpolymers demonstrate downshifted energy levels, increased molecular rigidity and planarity while enhancing crystallinity and appropriate miscibility with Y‐family to acquire ordered molecular packing, thus realizing optimized phase morphology to facilitate exciton dissociation and charge transport. An efficiency of 20.92% (20.46% certified) was achieved by incorporating CN‐10 into the PM6:L8BO system, representing the highest efficiency reported for terpolymer‐based polymer solar cells. In comparison, the CN‐10:Y6‐based device delivered 18.10%, and replacing Y6 with L8BO further improved the efficiency to 19.60%. This work highlights that introducing a highly coplanar third component can suppress backbone disorder, enhance crystallinity, and optimize morphology, thereby enabling significant device performance improvements.",
+   "authors": [
+    "Jiabin Zhang, Yaqian Dong, Changhui Wang, Bending Zhang, Feng Liu, Xin Liu, Kecheng Qu, Qun Luo, Lingpeng Yan, Lifu Zhang, Chang‐Qi Ma, Xiaozhang Zhu, Tao Li"
+   ],
+   "doi": "10.1002/anie.4035300",
+   "keywords": [
+    "charge transport",
+    "solar cell"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Grazing‐Incidence X‐Ray Photoelectron Spectroscopy (GIXPES): A Simulation‐Guided Framework for Quantitative Depth Profiling",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71225?af=R",
+   "journal": "Small Methods",
+   "publisher": "Wiley",
+   "date": "2026-11-28",
+   "abstract": "Nondestructive, depth‐resolved characterization of thin‐film heterostructures is a central challenge in condensed matter physics and materials science. Conventional photoelectron spectroscopy techniques are limited in their depth sensitivity by the inelastic mean free path of photoelectrons, which constrains the accessible information depth and prevents unambiguous discrimination between surface, interface, and bulk contributions. Here, we introduce a simulation‐assisted framework for grazing‐incidence X‐ray photoelectron spectroscopy (GIXPES) that exploits total reflection to controllably redistribute the X‐ray field intensity within the sample. By combining X‐ray optical simulations with photoelectron attenuation, the framework predicts the depth‐dependent photoelectron signal and enables the identification of incidence angles with enhanced sensitivity to specific regions of a layer stack. This allows complex depth‐dependent signal contributions to be interpreted and measurement conditions to be optimized prior to the experiment, without requiring sample modification. The confinement of the X‐ray field amplifies the photoelectron signal by up to 40‐fold, potentially reducing measurement times. A simulation framework validated by photoelectron signal rocking curves confirms the predictive power of the approach. Applied to a ferroelectric Pt/AlScN/Pt capacitor, GIXPES provides clear evidence that interfacial Sc–O species are localized at the top electrode, establishing the technique as a quantitative tool for depth‐resolved analysis of device‐relevant multilayer systems.",
+   "authors": [
+    "Oliver Rehm, David Capalbo, Endrit Kusari, Andrei Gloskovskii, Martina Müller"
+   ],
+   "doi": "10.1002/smtd.71225",
+   "keywords": [
+    "ferroelectric"
+   ],
+   "type": "article",
+   "oa_type": "article"
   },
   {
    "title": "Laser‐Induced Self‐Sustained Growth of Patterned CuO Micro/Nanostructures for Integrated Optoelectronics",
@@ -127,7 +203,7 @@
     "photodetector"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Cu‐Assisted Interfacial Protection for High‐Performance and Robust p‐Type WSe2 Transistors",
@@ -144,7 +220,7 @@
     "field-effect transistor"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Atomic‐Scale Insights Into Electrolyte Modulation of Pseudocapacitive Behavior in Ag29 Nanoclusters",
@@ -161,7 +237,26 @@
     "charge transport"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
+  },
+  {
+   "title": "Chiral Europium Pretzelanes With Switchable Circularly Polarized Luminescence",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7183632?af=R",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-11-28",
+   "abstract": "Circularly polarized luminescence (CPL) has attracted growing interest for applications in chiral synthesis, smart sensors, and optoelectronic devices. Although lanthanide complexes are promising CPL emitters, most existing systems rely on traditional Euclidean chirality, such as point, axial, helical, or planar chirality. Herein, we introduce topological chirality as a novel chiral source for constructing CPL-active materials. Chiral Eu(III) pretzelanes were rationally designed and synthesized via coordination of topologically chiral [2]catenanes bearing triphenylphosphine oxide sites with Eu(hfa) 3 ·2H 2 O (hfa = hexafluoroacetylacetonate). The topological chirality of the [2]catenane ligand efficiently induced a specific square antiprismatic coordination geometry ( Δ or Λ ) around the Eu(III) center, yielding strong CPL with a large dissymmetry factor (| g lum | ≈ 0.011). Importantly, reversible co-conformational switching upon Na + complexation triggered a distinct CPL sign modulation ( g lum from +0.011 to –0.017), which was corroborated by DFT calculations. The coupling between the topological chiral environment and the magnetic-field-induced MCPL response was further modulated by Na + addition, giving rise to wavelength- and configuration-dependent changes in the MCPL spectra. This work establishes topological chirality as a versatile platform for dynamically regulating chiroptical responses through both chemical and magnetic stimuli, offering a promising strategy for the development of novel smart chiral luminescent materials.",
+   "authors": [
+    "Zhenkun Yang, Xue Li, Yu Wang, Yi‐Tao Lv, Wei‐Tao Xu, Xiao‐Qin Xu, Zhen‐Yan Liu, Xinyi Song, Wei Wang, Hai‐Bo Yang"
+   ],
+   "doi": "10.1002/anie.7183632",
+   "keywords": [
+    "chiroptical",
+    "circularly polarized",
+    "circularly polarized luminescence"
+   ],
+   "type": "article",
+   "oa_type": "article"
   },
   {
    "title": "Soft Crosslinked‐Interface‐Enabled Excellent Strain Tolerance Capacity for Flexible Polymer Light‐Emitting Diodes",
@@ -180,7 +275,7 @@
     "light-emitting diode"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Peptide‐Engineered Aqueous Circularly Polarized Luminescence via Supramolecular Self‐Assembly: Design Strategies, Mechanistic Insights, and Biomedical Prospects",
@@ -199,7 +294,7 @@
     "circularly polarized luminescence"
    ],
    "type": "review",
-   "oa_type_tried": 1
+   "oa_type": "review"
   },
   {
    "title": "Achieving Long Persistent Luminescence in Organic Materials for Light‐Modulated Electronic Devices",
@@ -216,7 +311,7 @@
     "field-effect transistor"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Sharp‐Interface NbOx/HfO2 Bilayer Memristor Enabling Multilevel States and Synaptic Plasticity for Neuromorphic Computing",
@@ -236,7 +331,7 @@
     "resistive switching"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Controlling Phase Diversity in Bis‐Imidazolium Manganese Bromides via Intermolecular Interaction Engineering for Advanced X‐Ray Detection",
@@ -256,7 +351,7 @@
     "x-ray imaging"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Accelerated Discovery of High‐Entropy Perovskite Oxides With Tailorable High‐Temperature Microwave Absorption",
@@ -273,7 +368,7 @@
     "perovskite"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Graphene‐mediated Light Management for Highly Efficient Carbon‐electrode Flexible Perovskite Solar Cells",
@@ -292,7 +387,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "PEDOT:PSS and P3HT at Aqueous Interfaces: Linking Bioelectronic Coupling and Neuromorphic Function",
@@ -309,7 +404,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Controlling the Crystallization of Dion‐Jacobson 2D Perovskites by Cation Isomerism and Moisture",
@@ -332,7 +427,7 @@
     "photodetector"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Post‐Assembled Lattice‐Matched Molecules Bridges for Efficient and Homogeneous Interfacial Carrier Transport in Perovskite Solar Cells",
@@ -350,7 +445,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Recent Progress in Vanadium Dioxide Polymorphs: Structures, Properties, Phase Stabilization Technologies and Phase Transition Route Devices",
@@ -462,12 +557,12 @@
     "quantum dot"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type_tried": 2
   },
   {
    "title": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
-   "link": "https://www.nature.com/articles/s41560-026-02173-9",
+   "link": "https://doi.org/10.1038/s41560-026-02173-9",
    "journal": "Nature Energy",
    "publisher": "Nature",
    "date": "2026-11-27",
@@ -492,7 +587,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type_tried": 2
   },
   {
@@ -625,7 +720,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type": "article"
   },
   {
@@ -657,7 +752,7 @@
     "tandem"
    ],
    "type": "article",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type": "article"
   },
   {
@@ -694,7 +789,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type_tried": 2
   },
   {
@@ -1244,7 +1339,7 @@
   },
   {
    "title": "Tunable diffusive memristor arrays for neuromorphic temporal computing",
-   "link": "https://www.nature.com/articles/s41563-026-02815-z",
+   "link": "https://doi.org/10.1038/s41563-026-02815-z",
    "journal": "Nature Materials",
    "publisher": "Nature",
    "date": "2026-11-26",
@@ -1272,7 +1367,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
@@ -1953,7 +2048,7 @@
     "nanocrystal"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -2000,7 +2095,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -2065,7 +2160,7 @@
     "tandem"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -2296,7 +2391,7 @@
     "perovskite"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
