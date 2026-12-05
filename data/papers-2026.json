@@ -1,7 +1,7 @@
 {
  "year": "2026",
- "count": 8286,
- "generated": "2026-12-04 11:04 UTC",
+ "count": 8297,
+ "generated": "2026-12-05 03:33 UTC",
  "papers": [
   {
    "title": "Ultrafast Fluorine‐Free Synthesis of Functional MXenes",
@@ -27,7 +27,7 @@
     "metal halide"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Insights Into the Structure and Orientational Ordering of 2D Metal Halide Perovskites",
@@ -54,7 +54,7 @@
     "perovskite"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Cation Engineering Enables Zero‐Dimensional Mn‐Based Halide Glass Scintillators With Ultra‐High Glass Transition Temperature",
@@ -78,7 +78,7 @@
     "x-ray imaging"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Non‐Latching High‐Current Volatile Switching Enables Strong‐Event‐Selective Optoelectronic Neuron",
@@ -103,7 +103,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "In Situ Construction of Multifunctional Sodiophilic Interface From Perovskite Bi 3 TiNbO 9 for Highly Stable Sodium Metal Batteries",
@@ -125,7 +125,7 @@
     "perovskite"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Image scanning stimulated Raman scattering microscopy for label-free super-resolution imaging",
@@ -148,8 +148,124 @@
    "oa_type": "article"
   },
   {
+   "title": "Room-temperature continuous-wave polariton lasing in two-dimensional tin-halide perovskites",
+   "link": "https://doi.org/10.1126/sciadv.aeg1494",
+   "journal": "Science Advances",
+   "publisher": "Science",
+   "date": "2026-12-04",
+   "abstract": "Abstract Two-dimensional (2D) metal-halide perovskites are an emerging class of 2D semiconductors that exhibit exceptional optoelectronic properties with remarkable tunabilities, positioning them as promising platforms for lasing and related applications. Unfortunately, achieving laser operations in 2D halide perovskites typically require pulsed optical excitations at cryogenic temperatures to overcome detrimental exciton-phonon interactions. Here, we found that phonon interactions can instead be harnessed to facilitate polariton relaxation in a strongly coupled microcavity based on 2D tin-halide perovskite single crystal, ultimately enabling polariton lasing under continuous-wave (CW) pumping at room temperature. Combined experimental and theoretical studies reveal that lattice phonon in 2D tin perovskites is critical to facilitate efficient energy relaxation, thereby driving polaritons toward the ground state. Under CW excitation, polariton lasing is observed in the tin-based 2D perovskites with strong phonon interactions, as unambiguously confirmed by the macroscopic ground state occupation, accompanied with nonlinear input-output behavior, a distinct spectral blueshift, and coherence buildup. These findings offer previously unidentified insights into the lattice control of 2D perovskite to tailor their polaritonic properties, representing a notable step toward the next-generation energy-efficient polaritonic devices operating at room temperature.",
+   "authors": [
+    "Linbao Yang",
+    "Yulong Ding",
+    "Lin Xiong",
+    "Kun Yang",
+    "Yifan Zhou",
+    "Zehua He",
+    "Peichen Qin",
+    "Shihui He",
+    "Jee Yung Park",
+    "Yan Wan",
+    "Jin Zhang",
+    "Letian Dou",
+    "Shuming Bai",
+    "Qiang Shi",
+    "Jiannian Yao",
+    "Kang Wang",
+    "Yong Sheng Zhao"
+   ],
+   "doi": "10.1126/sciadv.aeg1494",
+   "keywords": [
+    "2D perovskite",
+    "halide perovskite",
+    "lasing",
+    "metal halide",
+    "metal halide perovskite",
+    "perovskite",
+    "tin halide"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Nanosecond magnetic dynamics–enabled integration of neuron and dendrite functions in single VC-MTJ device for spiking neural networks",
+   "link": "https://doi.org/10.1126/sciadv.aej3160",
+   "journal": "Science Advances",
+   "publisher": "Science",
+   "date": "2026-12-04",
+   "abstract": "Spiking neural networks (SNNs) promise ultralow-power inference, but practical deployment is limited by slow, energy-intensive neuron primitives and peripheral circuits for dendritic and leakage functions. Here, we report a voltage-controlled magnetic tunnel junction that serves as a stand-alone, nanoscale leaky integrate-and-fire (LIF) neuron while concurrently realizing dendritic filtering. Gate-voltage pulses modulate interfacial anisotropy to drive fast precessional integration, while pulse removal restores the anisotropy, producing natural leakage and self-reset without additional circuitry. Single-shot, time-resolved measurements verify sub–10-nanosecond dynamics with 6 nanoseconds of integration and 3 nanoseconds of leakage, and an energy cost of only 22.5 femtojoules per spike. Strong perpendicular magnetic anisotropy enables inherent dendrite-like noise filtering, improving tolerance to input noise up to 0.34 V. A gesture-recognition SNN built from these neurons achieves 95.49% accuracy and maintains 90.28% accuracy under ∼4% Gaussian noise, compared with 55.21% for complementary metal-oxide semiconductor. These results demonstrate a compact spintronic building block that unifies dendritic processing and LIF dynamics, pointing toward scalable, nonvolatile, and low-power neuromorphic systems.",
+   "authors": [
+    "Puyang Huang",
+    "Qingyuan Shu",
+    "Hanyu Wang",
+    "Xinrui Wu",
+    "Zheng Zhu",
+    "Vinod Kurian Jacob",
+    "Yang Cheng",
+    "Di Wu",
+    "Sudhakar Pamarti",
+    "Shan X. Wang",
+    "Kang L. Wang"
+   ],
+   "doi": "10.1126/sciadv.aej3160",
+   "keywords": [
+    "neuromorphic"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+   "link": "https://doi.org/10.1126/sciadv.aej6790",
+   "journal": "Science Advances",
+   "publisher": "Science",
+   "date": "2026-12-04",
+   "abstract": "Neuromorphic computing is often proposed as a low-power alternative to conventional architectures, but its value proposition remains difficult to state precisely. We introduce a framework that distinguishes the instantiated structure of a neuromorphic algorithm from its realized execution trace and use this distinction to analyze time, footprint, and energy scaling. In the ideal parallel limit, neuromorphic time and footprint obey the same depth-size trade-offs that govern classical parallel computation, implying no generic asymptotic time or space advantage from “being neuromorphic.” The central difference is energy: Because neuromorphic execution is fully event-driven, energy scales with realized activity rather than scheduled work. This produces conditional advantages when computation is expressed with sparse, decaying, or heterogeneous traces relative to the circuit structure. The resulting picture is that neuromorphic computing is best understood as a trace-sensitive architecture: Its advantages arise not from neural implementation or spike-based representations alone but from computations whose realized activity is substantially smaller than their instantiated interaction structure.",
+   "authors": [
+    "James B. Aimone"
+   ],
+   "doi": "10.1126/sciadv.aej6790",
+   "keywords": [
+    "neuromorphic"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "UV durability in perovskite solar cells via charge transfer from embedded inorganic phase",
+   "link": "https://doi.org/10.1126/sciadv.aei4817",
+   "journal": "Science Advances",
+   "publisher": "Science",
+   "date": "2026-12-04",
+   "abstract": "Ultraviolet (UV) radiation induced degradation is a concern for commercialization of perovskite solar cells (PSCs), and conventional UV-protection strategies often compromise efficiency or add complexity. Here, we enhance UV durability by Rb + incorporation, resulting in embedded one-dimensional (1D) RbPbX 3 (X = Br,I) microstructures within the photoactive perovskite phase. 1D RbPbX 3 domains self-assemble into vertical micropillars within a hybrid 3D perovskite, concentrated near the perovskite/hole transport layer (HTL) interface, where light is incident. The wider-bandgap RbPbX 3 domains act as a UV-stable conversion network, converting, rather than simply blocking, high-energy photons within the absorber, preserving optical efficiency. Under accelerated UV conditions, devices with RbPbX 3 microdomains retain 95.8% of their initial performance after more than 1000 hours of continuous exposure in open air (relative humidity of ∼50%; cumulative UV dose of 43.6 kWh m −2 ), whereas RbPbX 3 -free devices undergo degradation. The self-assembled RbPbX 3 microstructures induce enlarged morphological grains, facilitate charge extraction, and reduce the perovskite/HTL contact area, lowering recombination. This work establishes a strategy to simultaneously achieve high efficiency and concurrently handle UV stress.",
+   "authors": [
+    "Duong Nguyen Minh",
+    "Margherita Taddei",
+    "Steven P. Harvey",
+    "Kelly Schutt",
+    "Nicholas P. Irvin",
+    "Tianran Liu",
+    "Robert Witteck",
+    "Steven C. Hayden",
+    "Fengjiu Yang",
+    "Chun-Sheng Jiang",
+    "Xinwen Zhang",
+    "Md Azimul Haque",
+    "Michael Owen-Bellini",
+    "Laura T. Schelhas",
+    "Matthew C. Beard",
+    "Joseph M. Luther"
+   ],
+   "doi": "10.1126/sciadv.aei4817",
+   "keywords": [
+    "perovskite",
+    "solar cell"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
    "title": "Single-mode directional metasurface lasing by folded-band truncation",
-   "link": "https://www.nature.com/articles/s41565-026-02342-7",
+   "link": "https://doi.org/10.1038/s41565-026-02342-7",
    "journal": "Nature Nanotechnology",
    "publisher": "Nature",
    "date": "2026-12-04",
@@ -173,8 +289,8 @@
     "lasing"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "ab_tried": 2,
+   "oa_type_tried": 2
   },
   {
    "title": "First-order polarization process as an alternative to antiferroelectricity",
@@ -198,6 +314,164 @@
    "doi": "10.1038/s41467-026-79545-y",
    "keywords": [
     "ferroelectric"
+   ],
+   "type": "article",
+   "oa_type_tried": 2
+  },
+  {
+   "title": "Ferroelectric interlayer excitons with spatially programmable dipoles in bilayer WSe2",
+   "link": "https://doi.org/10.1038/s41467-026-80147-x",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-04",
+   "abstract": "Abstract Interlayer excitons in van der Waals semiconductors are compelling platforms for many-body physics and optoelectronics, owing to their large binding energies and permanent dipole moments. Yet in conventional heterostructures, the dipole orientation is fixed by static band alignment, precluding active control. Here we demonstrate ferroelectric interlayer excitons in rhombohedral bilayer WSe 2 , whose permanent dipole moments are reversibly and nonvolatilely switched by sliding ferroelectricity. An applied electric field drives in-plane sliding, flipping the type-II band alignment and hence the interlayer exciton dipole. This switching is evidenced by hysteretic Stark shifts in both reflectance and luminescence and becomes particularly prominent in high-lying exciton emissions. The effect extends robustly to charged excitonic states under electrostatic doping. Spatial mapping of the interlayer excitonic dipole across independently gated regions reveals electrically programmable ferroelectric domains and demonstrates nonvolatile multi-bit excitonic memory within a single bilayer, establishing sliding ferroelectric semiconductors as a reconfigurable platform for excitonic circuits.",
+   "authors": [
+    "Yao Lu",
+    "Chao-Peng Shen",
+    "Fabian Buchner",
+    "Yu-Han Bao",
+    "Xinyue Zhang",
+    "Jueting Zheng",
+    "Zhen-Zhou Gao",
+    "Zi-Feng Guo",
+    "Bo Yi",
+    "Kenji Watanabe",
+    "Takashi Taniguchi",
+    "Chuan Liu",
+    "Xiang Wang",
+    "Qiucheng Li",
+    "Bin Ren",
+    "John M. Lupton",
+    "Long Zhang",
+    "Paulo E. Faria Junior",
+    "Sebastian Bange",
+    "Kai-Qiang Lin"
+   ],
+   "doi": "10.1038/s41467-026-80147-x",
+   "keywords": [
+    "band alignment",
+    "ferroelectric"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Anharmonic effect enables ultrafast ion transport in 2D niobate perovskites",
+   "link": "https://doi.org/10.1038/s41467-026-79506-5",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-04",
+   "abstract": "",
+   "authors": [
+    "Yeming Zhai",
+    "Yupeng Zhao",
+    "Peixuan Ji",
+    "Rui Li",
+    "Liu Zhu",
+    "Weijun He",
+    "Yi-Wei Li",
+    "Xinyu Ai",
+    "Xiaorui Jin",
+    "Yong Peng",
+    "Lei Ma",
+    "Kai-Ge Zhou"
+   ],
+   "doi": "10.1038/s41467-026-79506-5",
+   "keywords": [
+    "perovskite"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "The CsPbCl3 → CsCdCl3 Exchange in Perovskite Nanocrystals Proceeds through Cd:CsPbCl3–Pb:CsCdCl3 Core–Shell Intermediates",
+   "link": "https://doi.org/10.1021/jacs.6c19336",
+   "journal": "Journal of the American Chemical Society",
+   "publisher": "ACS",
+   "date": "2026-12-04",
+   "abstract": "Abstract Postsynthesis anion and A-site cation exchange in lead halide perovskite nanocrystals is well-established, but complete B-site cation exchange is more difficult due to the limited mobility of B2+ ions within the perovskite lattice, with few successful examples requiring simultaneous anion and B2+ exchange. Here, we demonstrate the transformation of cubic CsPbCl3 nanocrystals into metastable cubic-phase CsCdCl3 nanocrystals through postsynthesis Cd2+ exchange. According to atomic-resolution transmission electron microscopy, the exchange initiates at the nanocrystal surface and proceeds toward the core, giving rise to Cd:CsPbCl3–Pb:CsCdCl3 core–shell heterostructures at intermediate stages of exchange. These core–shell heterostructures exhibit dual emission, providing direct optical evidence for the coexistence of two distinct crystal phases. Spectroscopic analyses and density functional theory calculations corroborate these findings and suggest that the broad and strongly Stokes-shifted emission from the fully converted CsCdCl3 nanocrystals arises from a trapped exciton state. Our findings establish postsynthesis cation exchange as a versatile strategy to prepare metastable perovskite phases and previously inaccessible core–shell nanocrystal heterostructures based on halide perovskites.",
+   "authors": [
+    "Nikolaos Livakas",
+    "Irina Skvortsova",
+    "Yurii P. Ivanov",
+    "Clara Otero-Martínez",
+    "Jordi Llusar",
+    "Matteo L. Zaffalon",
+    "Hiba H. Karakkal",
+    "Giorgio Divitini",
+    "Sergio Brovelli",
+    "Sara Bals",
+    "Liberato Manna"
+   ],
+   "doi": "10.1021/jacs.6c19336",
+   "keywords": [
+    "halide perovskite",
+    "lead halide",
+    "nanocrystal",
+    "perovskite"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Resolving Hidden Molecular Orientation and Order in Macroscopically Similar Carbazole Monolayers for Perovskite Solar Cells",
+   "link": "https://doi.org/10.1021/jacs.6c16281",
+   "journal": "Journal of the American Chemical Society",
+   "publisher": "ACS",
+   "date": "2026-12-04",
+   "abstract": "Abstract Self-assembled monolayers (SAMs) based on carbazole phosphonic acids (PACz) are key hole-selective interlayers and paved the way for inverted perovskite solar cells (PSCs) to become today’s dominant architecture. However, their molecular orientation and structural order at device-relevant buried interfaces remain poorly understood. Here, we directly probe the orientation and vertical organization of PACz-based SAMs on indium-doped tin oxide (ITO) by combining synchrotron-based high-resolution X-ray photoelectron spectroscopy with angular-dependent near-edge X-ray absorption fine structure spectroscopy. By varying the preparation conditions while keeping the SAM-forming molecule unchanged, we found that SAMs with comparable thickness, surface coverage, wettability, and anchoring modes can still exhibit substantially different carbazole tilt angles and degrees of molecular order. Molecular dynamics simulations, together with density functional theory simulations support the spectroscopic analysis by identifying energetically favored adsorption geometries consistent with the observed molecular tilt angles. The combination of the surface-sensitive techniques employed here allows us to capture these subtle differences, which have not been addressed in the literature for carbazole-based SAMs, until now. When implemented in inverted PSCs, the more ordered immersion-derived SAMs enhance device performance, reaching power conversion efficiencies up to 22.9% (stabilized at 22.5%). These gains are driven primarily by improvements in short-circuit current density and fill factor, whereas average work function shifts do not translate into large changes in open-circuit voltage. Our results demonstrate that macroscopically similar SAMs can still differ substantially in molecular orientation and vertical order, and that these otherwise hidden structural differences govern interfacial charge extraction in operating devices.",
+   "authors": [
+    "Saunak Das",
+    "José J. Jerónimo-Rendon",
+    "Somayeh Gholipour",
+    "Yuhang Liu",
+    "Shun Tokuda",
+    "Rebecca Gröninger",
+    "Andika Asyuda",
+    "Goutam Paul",
+    "Stefan A. L. Weber",
+    "Benjamin P. Fingerhut",
+    "Michael Zharnikov",
+    "Bettina V. Lotsch",
+    "Michael Saliba"
+   ],
+   "doi": "10.1021/jacs.6c16281",
+   "keywords": [
+    "open-circuit voltage",
+    "perovskite",
+    "solar cell"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Ion-Pairing-Induced Chirality Control in Dynamic Helical Pyrylium Salts: Molecular Design and Photophysical Properties",
+   "link": "https://doi.org/10.1021/jacs.6c22486",
+   "journal": "Journal of the American Chemical Society",
+   "publisher": "ACS",
+   "date": "2026-12-04",
+   "abstract": "Abstract Dynamic helicenes interconvert between their (P)- and (M)-forms, offering opportunities to control helicity through reversible noncovalent interactions. Chiral counteranions can bias the helicity of cationic helicenes, yet the thermodynamic preference, interconversion kinetics, and ion-pair speciation underlying this control remain insufficiently understood. Here we show that enantiomeric bis(mandelato)borate anions bias fluorescent dynamic helical pyrylium cations toward opposite helical forms through contact ion pairing in crystals and in solution. Solvent- and concentration-dependent circular dichroism (CD), an interionic rotating-frame Overhauser effect (ROE), and a borate-to-pyrylium charge-transfer Cotton effect collectively support contact ion pairs as the origin of the observed CD. Variable-temperature NMR in toluene-d8 resolves two exchanging species, assigned to the diastereomeric ion pairs in a 70:30 ratio at 25 °C (ΔGM–P = −0.51 kcal/mol). Line-broadening analysis yields an effective (M)→(P) barrier of 19 kcal/mol, consistent with equilibration within seconds at 25 °C and hence with a thermodynamic origin of the helicity bias. DFT calculations on the lowest-energy ion-pair geometries among those examined give a comparable preference (−0.58 kcal/mol), attributed to more favorable cation–anion interactions that outweigh the greater distortion of the conformationally adaptable borate. At −90 °C, the enantiomeric salts exhibit opposite-sign circularly polarized luminescence (|glum| = 6.0–9.2 × 10–4). These findings point to ion-pair speciation and counteranion adaptability as design parameters for dynamic chirality control in emissive π-cations.",
+   "authors": [
+    "Kazuteru Usui",
+    "Keisuke Kikuchi",
+    "Ryosuke Eto",
+    "Riku Arino",
+    "Masatoshi Kawahata",
+    "Shota Matsumoto",
+    "Daiki Tauchi",
+    "Ryu Yamasaki",
+    "Daiya Suzuki",
+    "Daisuke Yoshihara",
+    "Yoshitane Imai",
+    "Iwao Okamoto",
+    "Masashi Hasegawa",
+    "Satoru Karasawa"
+   ],
+   "doi": "10.1021/jacs.6c22486",
+   "keywords": [
+    "circularly polarized",
+    "circularly polarized luminescence"
    ],
    "type": "article",
    "oa_type_tried": 1
@@ -235,7 +509,7 @@
     "photoluminescence"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Homochiral‐Induced Cleavable Metal‐Organic Framework Films for Switchable Circularly Polarized Luminescence",
@@ -256,7 +530,7 @@
     "circularly polarized luminescence"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "High In‐Plane Transition Dipole Moment and Medium Micro‐Cavity Effect Enable Efficient QD‐LED With Wide Viewing Angles",
@@ -281,7 +555,7 @@
     "quantum dot"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Van der Waals Contacts for Two‐Dimensional Transistors via a Metallized Mo x Re (1− x ) S 2 Buffer Layer",
@@ -306,7 +580,7 @@
     "field-effect transistor"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Water‐Mediated Supramolecular Peptide Encapsulation Enables Thermal Management and Lead Sequestration in Perovskite Photovoltaics",
@@ -331,7 +605,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Outcoupling Electrochromism to Semitransparent Organic Photovoltaics for Dynamic Full‐Solar‐Spectrum Management",
@@ -355,6 +629,40 @@
    "doi": "10.1002/adma.75977",
    "keywords": [
     "photovoltaic"
+   ],
+   "type": "article",
+   "oa_type_tried": 2
+  },
+  {
+   "title": "Programmable Self‐Assembled Growth of Hetero‐Oriented Multiferroic Nanoislands With Configurable Charged Domain Walls",
+   "link": "https://doi.org/10.1002/adma.75955",
+   "journal": "Advanced Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-04",
+   "abstract": "ABSTRACT Low‐dimensional multiferroics provide a unique platform for coupling electric, magnetic, and structural degrees of freedom. However, achieving deterministic control over their crystallographic orientation and ferroic textures remains a significant challenge. Here, we demonstrate programmable orientation‐engineered multiferroicity in epitaxial BiFeO 3 thin films synthesized via oxide molecular beam epitaxy. By systematically modulating ozone pressure, Bi: Fe flux ratio, deposition time, and substrate strain, we establish a growth‐kinetic regime that encourages the self‐assembly of hetero‐oriented pyramidal nanoislands without buffer layers. While the interfacial matrix maintains epitaxial alignment with the substrate along the [001] pc direction, the pyramidal nanoislands spontaneously rotate their lattice to the [0‐11] pc orientation. This newly established crystallographic heterogeneity, combined with geometric constraints and electrical boundary conditions, leads to the stabilization of electrically reconfigurable head‐to‐head/tail‐to‐tail domain walls and vortex‐like polarization textures. Consequently, the nanoisland architecture displays significantly enhanced piezoelectric and magnetic responses. Our findings highlight kinetic‐controlled orientation engineering as a flexible strategy for designing topological ferroic states in multiferroic oxides, providing a scalable path toward nanoisland‐based non‐volatile memory and other multifunctional devices.",
+   "authors": [
+    "Kefan Liu",
+    "Peiran Tong",
+    "Feng‐Hui Gong",
+    "Xiangwei Guo",
+    "Ruiyang Liu",
+    "Chengjie Wang",
+    "Mohit Tanwani",
+    "Li Wang",
+    "Wei Li",
+    "Yuhui Huang",
+    "Yinlian Zhu",
+    "Qian Li",
+    "Juan Li",
+    "Sujit Das",
+    "He Tian",
+    "Yongjun Wu",
+    "Xiuliang Ma",
+    "Zijian Hong"
+   ],
+   "doi": "10.1002/adma.75955",
+   "keywords": [
+    "piezoelectric"
    ],
    "type": "article",
    "oa_type_tried": 1
@@ -389,7 +697,7 @@
     "perovskite"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Molecular Ordering and Charge Transport in Solution-Processed TbPc2 Molecular Junctions",
@@ -478,6 +786,41 @@
    ],
    "type": "article",
    "oa_type": "article"
+  },
+  {
+   "title": "Decoupling Field-Effect and Chemical Passivation via Al2O3-Confined Nb Doping for Efficient Kesterite Solar Cells",
+   "link": "https://doi.org/10.1021/acsami.6c18867",
+   "journal": "ACS Applied Materials & Interfaces",
+   "publisher": "ACS",
+   "date": "2026-12-04",
+   "abstract": "Abstract Kesterite Cu2ZnSn(S,Se)4 (CZTSSe) photovoltaic devices are limited by a substantial open-circuit voltage deficit (VOC,def), which predominantly originates from deep-level defects and severe recombination at the back electrode interface (BEI). Here we propose a co-optimization strategy for BEI engineering by integrating Mo:Nb alloy back contacts with an ultrathin Al2O3 tunneling layer. This Nb/Al2O3 composite architecture enables a distinct dual functionality. The Nb-induced p+-MoSe2:Nb interfacial layer provides a field passivation effect (NI-FPE) that lowers the hole transport barrier. Meanwhile, the Al2O3 layer plays a chemical passivation role and, more critically, serves as a robust diffusion barrier that spatially confines Nb within the BEI region, preventing its deleterious migration into the bulk. This spatial confinement preserves bulk crystallinity while allowing effective NI-FPE modulation at the BEI. Carrier dynamics analyses reveal that the co-optimized device achieves an optimal balance between low recombination and fast transport, with a markedly extended carrier lifetime of 0.388 ms and a rapid extraction time of 0.32 μs. Consequently, the champion co-optimized CZTSSe device delivers a compelling efficiency of 13.91% with a substantially enhanced VOC from 0.51 to 0.53 V, a performance that is among the competitive efficiencies reported for BEI-modified kesterite solar cells. This work elucidates the synergistic interplay between chemical and field passivation at the BEI, offering a viable pathway for high-performance kesterite solar cells.",
+   "authors": [
+    "Linxin Gao",
+    "Wenjie Zhu",
+    "Chun Guo",
+    "Busen Zhai",
+    "Xinyu Zhang",
+    "Jingyi Meng",
+    "Sisi Jia",
+    "Shiyu Wang",
+    "Lunkan Shen",
+    "Dipeng Xu",
+    "Yuetong Du",
+    "Renjie Cai",
+    "Huanhuan Sun",
+    "Jiayong Zhang",
+    "Bin Yao",
+    "Yanping Song"
+   ],
+   "doi": "10.1021/acsami.6c18867",
+   "keywords": [
+    "carrier lifetime",
+    "open-circuit voltage",
+    "photovoltaic",
+    "solar cell"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
   },
   {
    "title": "Synthesis of Monodisperse Ultrasmall Ceria Nanoparticles via a Salt‐Contained Hydrosol Precipitation Method",
@@ -722,7 +1065,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 1,
+   "ab_tried": 2,
    "oa_type": "article"
   },
   {
@@ -744,7 +1087,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 1,
+   "ab_tried": 2,
    "oa_type": "article"
   },
   {
@@ -885,7 +1228,7 @@
     "photovoltaic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Reconciling Efficiency and Mechanical Robustness in Organic Solar Cells via a Multiple Strain‐Energy Dissipation Acceptor",
@@ -1161,7 +1504,7 @@
     "quantum dot"
    ],
    "type": "comment",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type": "erratum"
   },
   {
@@ -1359,7 +1702,7 @@
     "photoluminescence"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -1390,7 +1733,7 @@
     "light-emitting diode"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -1409,7 +1752,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "other"
   },
   {
@@ -2128,7 +2471,7 @@
    ],
    "type": "article",
    "oa_type": "article",
-   "ab_tried": 2
+   "ab_tried": 3
   },
   {
    "title": "Two-step pure-phase perovskite crystallization guided by hard-soft-acid-base theory for efficient HTL-free carbon-based perovskite solar cells",
@@ -2157,7 +2500,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -2998,7 +3341,7 @@
     "photovoltaic"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
@@ -4402,7 +4745,7 @@
     "photovoltaic"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
@@ -13957,7 +14300,7 @@
   },
   {
    "title": "Synthetic interfaces in perovskite photovoltaics",
-   "link": "https://doi.org/10.1038/s44160-026-01202-5",
+   "link": "https://www.nature.com/articles/s44160-026-01202-5",
    "journal": "Nature Synthesis",
    "publisher": "Nature",
    "date": "2026-11-13",
