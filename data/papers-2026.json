@@ -1,15 +1,192 @@
 {
  "year": "2026",
- "count": 8311,
- "generated": "2026-12-06 03:07 UTC",
+ "count": 8318,
+ "generated": "2026-12-07 03:13 UTC",
  "papers": [
+  {
+   "title": "Two‐Step Covalent Interconnection of MXene Nanosheets for Conformal and Deformation Resilient Surface Integration",
+   "link": "https://doi.org/10.1002/smll.77043",
+   "journal": "Small",
+   "publisher": "Wiley",
+   "date": "2026-12-06",
+   "abstract": "ABSTRACT Solution‐processable MXenes have attracted considerable attention for wearable electronics, flexible devices, and multifunctional coatings owing to their high electrical conductivity, excellent solution processability, and tunable surface chemistry. However, weak van der Waals interactions between adjacent MXene sheets result in poor coating robustness and structural instability under mechanical deformation and repeated use. Here, we develop a two‐step strategy for constructing interconnected MXene frameworks that enables independent control of surface functionalization and inter‐sheet cross‐linking. Carboxyl functional groups were first introduced onto Ti 3 C 2 T x MXene surfaces using 4‐carboxybenzenediazonium chloride, followed by covalent cross‐linking with ethylenediamine, hexamethylenediamine, or tris(2‐aminoethyl)amine through a simple immersion process. This strategy incorporates diverse linker molecules beyond the intrinsic MXene surface chemistry while retaining compatibility with conventional solution‐based coating and printing processes. The amide‐bonded MXene frameworks exhibited improved coating uniformity and structural stability across planar, complex, and flexible substrates. Framework‐coated fabrics retained more than 95% of the deposited MXene after washing, showed only 1% resistance change at 50% strain, and maintained stable light‐emitting diode (LED) operation during stretching and twisting. These findings establish a versatile platform for robust, conformal, and deformation‐resilient MXene integration.",
+   "authors": [
+    "Seongeun Lee",
+    "Hyun Su Kim",
+    "Tae Hee Han",
+    "Jeong Gon Son",
+    "Seon Joon Kim"
+   ],
+   "doi": "10.1002/smll.77043",
+   "keywords": [
+    "light-emitting diode"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Control Synthesis of Multicolor AIE Carbon Dots and Their Solvent‐Responsive Chromic Gels for Advanced Rewritable Information Encryption",
+   "link": "https://doi.org/10.1002/smll.76992",
+   "journal": "Small",
+   "publisher": "Wiley",
+   "date": "2026-12-06",
+   "abstract": "ABSTRACT Aggregation‐induced emission (AIE) carbon dots (CDs) hold great potential for advanced optical applications, but their practical deployment is severely limited by the lack of facile precise photoluminescence (PL) tuning strategies and insufficient mechanistic understanding of nucleation‐growth‐correlated emission behavior. Herein, a series of multicolor AIE CDs with temperature‐dependent tunable emission are fabricated via a one‐pot solvothermal strategy, using 2,2′‐dithiodibenzoic acid (DTSA) and isophthalic dihydrazide as fixed precursors with constant stoichiometry, and reaction temperature as the sole variable. Mechanistic studies suggest that temperature governs the relatively dominant process of CDs formation, namely, low temperature favors nucleation, while elevated temperature boosts precursor reactivity to promote particle growth, leading to increased particle size and a concomitant bathochromic photoluminescence shift. The prepared AIE CDs show pronounced fluorescence quenching toward Fe 3+ ions, and are further assembled into a solvent‐responsive chromic gel for rewritable information encryption. With Fe 3+ (fluorescence quenching) and ascorbic acid (fluorescence recovery) as the writing and erasing reagents, the gel enables rewritable information encryption over the 10 cycles demonstrated. This work provides a fundamental kinetic perspective for AIE CDs emission modulation, and establishes a universal robust strategy for multicolor AIE CDs synthesis.",
+   "authors": [
+    "Xinyue Zhang",
+    "Jiurong Li",
+    "Wenxuan Sun",
+    "Xiao Gong"
+   ],
+   "doi": "10.1002/smll.76992",
+   "keywords": [
+    "photoluminescence"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Multifunctional MoO x ‐Based Volatile Memristor with Tunable Relaxation Dynamics Enabling Artificial Nociception and Neuromorphic Computing",
+   "link": "https://doi.org/10.1002/smll.77047",
+   "journal": "Small",
+   "publisher": "Wiley",
+   "date": "2026-12-06",
+   "abstract": "ABSTRACT The rapid advancement of neuromorphic computing has driven a paradigm shift toward energy‐efficient systems capable of emulating the parallel and adaptive functionalities of the human brain. Among emerging neuromorphic devices, volatile memristors garner significant attention owing to their spatiotemporal processing capabilities. Herein, a multifunctional volatile MoO x memristor (Au/Ti/MoO x /TiN) with second‐order, tunable relaxation dynamics is demonstrated, enabling the seamless integration of neuromorphic processing and computing within a single device. The fabricated memristor exhibits forming‐free, non‐filamentary switching with volatile behavior, characterized by well‐defined second‐order current relaxation upon bias removal. Mechanistic analysis reveals that the memristive behavior arises from the interplay between charge trapping/detrapping and oxygen‐ion migration. Leveraging these intrinsic dynamics, the device showcases nociceptive functionality, including threshold activation, relaxation, no‐adaptation, and sensitization, thereby recapitulating key features of biological pain perception. Analog synaptic plasticity is achieved via gradual conductance modulation, producing potentiation and depression behaviors that emulate biological synapses and support learning and forgetting behavior. The coexistence of nonlinearity and fading memory characteristics is subsequently exploited for reservoir computing, achieving 98% accuracy in handwritten digit classification. Finally, a proof‐of‐concept mechano‐nociceptor and Morse code are implemented by integrating the memristor with a force‐sensing resistor, enabling it to respond to mechanical stimuli.",
+   "authors": [
+    "Anusha Dsouza",
+    "Vishnu G Nath",
+    "Bohao Ding",
+    "Arya Kannathvalappil",
+    "Mousona Pal",
+    "Kavita Pandey",
+    "Ruomeng Huang",
+    "Angappane Subramanian"
+   ],
+   "doi": "10.1002/smll.77047",
+   "keywords": [
+    "ion migration",
+    "memristive",
+    "memristor",
+    "neuromorphic"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Multimodal NIR Luminescence for Advanced Stress Sensing and Secure Encryption",
+   "link": "https://doi.org/10.1002/smll.77075",
+   "journal": "Small",
+   "publisher": "Wiley",
+   "date": "2026-12-06",
+   "abstract": "ABSTRACT Multimodal near‐infrared (NIR) luminescent materials that respond to diverse external stimuli are pivotal for emerging intelligent technologies, such as bioimaging, sensing, and secure encryption. However, integrating multiple luminescent modes into a single material system remains a significant challenge. Herein, a multi‐stimuli‐responsive smart material, Cr 3+ ‐doped Sr 2 MgWO 6 (SMWO), which exhibits versatile NIR luminescence spanning 700–1000 nm, is reported. This material demonstrates remarkable multimodal NIR emission under various excitations, including ultraviolet‐visible light, X‐ray, mechanical stimuli, and thermal disturbance. The efficient photoluminescence, radioluminescence, self‐recoverable mechanoluminescence (ML), persistent luminescence (PersL), thermoluminescence, and reversible photochromism behaviors are observed in SMWO:Cr 3+ . Specifically, mechanism studies reveal that the PersL and photochromism originate from defect states within the material, whereas the ML arises from the local piezoelectric effect induced by Cr 3+ doping. Tissue penetration experiments confirm the remarkable deep‐tissue penetration of its NIR ML, enabling real‐time, dynamic visual monitoring of human joint movement. Additionally, NIR PersL further highlights its applications in data storage and information encryption. This work not only presents an ideal candidate system for developing high‐performance multimodal NIR luminescent materials but also advances the application of multifunctional optical materials in advanced stress sensing and secure encryption.",
+   "authors": [
+    "Fangyi Zhao",
+    "Qiyue Sun",
+    "Yuhe Shao",
+    "Jun Zhou",
+    "Qinan Mao",
+    "Meijiao Liu",
+    "Quanlin Liu",
+    "Jiasong Zhong"
+   ],
+   "doi": "10.1002/smll.77075",
+   "keywords": [
+    "photoluminescence",
+    "piezoelectric"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Continuous-wave lasing in organic semiconductors through triplet–phonon decoupling",
+   "link": "https://doi.org/10.1038/s41467-026-80202-7",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-06",
+   "abstract": "",
+   "authors": [
+    "Wei Cheng",
+    "Meihui Liu",
+    "Jie Liang",
+    "Qian Peng",
+    "Haidi Liu",
+    "Lin Xiong",
+    "Xinyu Dong",
+    "Chuanjiang Qin",
+    "Yuxiang Zhang",
+    "Zongyuan Wang",
+    "Kang Wang",
+    "Yongli Yan",
+    "Jiannian Yao",
+    "Xiaogang Liu",
+    "Yong Sheng Zhao"
+   ],
+   "doi": "10.1038/s41467-026-80202-7",
+   "keywords": [
+    "lasing",
+    "organic semiconductor"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Nonresonant nonlinear magnonics in an antiferromagnet",
+   "link": "https://doi.org/10.1038/s41467-026-79759-0",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-06",
+   "abstract": "Abstract Antiferromagnets exhibit rapid spin dynamics in a net zero magnetic background which enables novel spintronic applications and interrogation of many-body quantum phenomena. The layered antiferromagnet Sr 2 IrO 4 hosts an exotic spin one-half Mott insulating state with an electronic gap arising from on-site Coulomb repulsion and strong spin-orbit coupling. This makes Sr 2 IrO 4 an interesting candidate to interrogate dynamical attributes of the magnetic order using ultrafast laser pulses. We investigate the magnetization dynamics of Sr 2 IrO 4 following circularly polarized photoexcitation with below-gap mid-infrared (mid-IR – 9 μm) and above-gap near-infrared (near-IR – 1.3 μm) pulses. In both cases, we observe excitation of a zone-center coherent magnon mode featuring a 0.5 THz oscillation in the pump-induced Kerr-rotation signal. However, only below-gap excitation exhibits a helicity dependent response and linear (quadratic) scaling of the coherent magnon amplitude with excitation fluence (electric field). Moreover, below-gap excitation has a magnon generation efficiency that is at least two orders of magnitude greater in comparison to above-gap excitation. Our analysis shows that the helicity dependence and enhanced generation efficiency are consistent with a one-photon–two-magnon coupling mechanism for magnon generation. Thus, preferential spin-photon coupling without resonant photoexcitation of electrons permits extremely efficient magnon generation. Our results reveal new possibilities for ultrafast control of antiferromagnets.",
+   "authors": [
+    "Gu-Feng Zhang",
+    "Sheikh Rubaiat Ul Haque",
+    "Kelson J. Kaj",
+    "Xiang Chen",
+    "Urban F. P. Seifert",
+    "Jingdi Zhang",
+    "Kevin A. Cremin",
+    "Leon Balents",
+    "Stephen D. Wilson",
+    "Richard D. Averitt"
+   ],
+   "doi": "10.1038/s41467-026-79759-0",
+   "keywords": [
+    "circularly polarized"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Centimeter-scale, flexible, conductive metal-organic framework thin films for wireless gas-sensing system",
+   "link": "https://doi.org/10.1038/s41467-026-80104-8",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-06",
+   "abstract": "Abstract Recent advances in conductive two-dimensional conjugated metal-organic frameworks have attracted increasing attention toward the development of flexible films for wearable sensing applications. However, scalable and effective fabrication strategies for flexible two-dimensional metal-organic framework thin films remain largely unexplored. This work introduces an organic-solvent-free synthesis of centimeter-scale (2-inch) bimetallic two-dimensional metal-organic framework flexible thin films exhibiting high electrical conductivity (5.2 × 10 −6 S·cm −1 ) and robust mechanical flexibility, with negligible baseline drift under repeated bending at 120°. Leveraging these properties, we developed a wearable gas-sensing patch based on metal-organic framework flexible thin films that demonstrates excellent gas-sensing performance with less than 5% attenuation after cyclic bending at 120°, representing the highest performance among all reported conductive two-dimensional metal-organic framework films. Extensive characterizations reveal that tuning metallic coordination sites allows precise control over electronic properties and sensing performances. Furthermore, we fabricated the first epidermal-conformal, soft, wireless gas-sensing system by integrating wearable gas sensor patch with near-field communication flexible circuit, enabling continuous detection of trace-level NH 3 (140 ppb) with high sensitivity (S ammonia = 86.2%), and excellent selectivity (S ammonia /S interfering gas = 45). This work demonstrates the significant practical potential of flexible two-dimensional metal-organic framework films for next-generation gas-sensing systems.",
+   "authors": [
+    "Yueru Jiang",
+    "Wenjiang Han",
+    "Seong-Young Yoon",
+    "Tianshuang Wang",
+    "Xueying Kou",
+    "Liupeng Zhao",
+    "Seong-Yong Jeong",
+    "Peng Sun",
+    "Geyu Lu"
+   ],
+   "doi": "10.1038/s41467-026-80104-8",
+   "keywords": [
+    "gas sensor"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
   {
    "title": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
    "link": "https://doi.org/10.1038/s41467-026-79842-6",
    "journal": "Nature Communications",
    "publisher": "Nature",
    "date": "2026-12-05",
-   "abstract": "Tin–lead perovskite solar cells require thick absorbers but face limited charge transport and unstable interfaces. Zhou et al. develop nanostructured indium tin oxide contact layers, enabling efficient, stable single-junction and tandem solar cells.",
+   "abstract": "Tin–lead (Sn–Pb) perovskite solar cells (PSCs) serve as crucial bottom sub-cells in all-perovskite tandem architectures. However, their performance is hindered by the conflicting requirements of thick absorbers for efficient near-infrared light harvesting and short carrier diffusion lengths, as well as by the drawbacks of conventional planar poly(3,4-ethylenedioxythiophene):poly(styrene sulfonate) hole transport layers, including parasitic absorption, inefficient carrier transport, and chemical instability. Here, we develop nanostructured mesoporous interfacial contact layers (MICLs) based on ultraviolet-activated indium tin oxide nanocrystals fabricated through solvent engineering. The resulting indium tin oxide-based interfacial contact layers provide favorable energy-level alignment, enhanced near-infrared transmittance, efficient carrier transport, and regulated buried-interface morphology, thereby overcoming diffusion constraints and suppressing parasitic near-infrared absorption in thick Sn–Pb light absorbers. As a result, the optimized devices achieved power conversion efficiencies of 23.72% for single-junction Sn–Pb PSCs and 29.20% (two-terminal, certified 28.85%) and 29.55% (four-terminal) for all-perovskite tandems, alongside markedly enhanced stability. This approach provides a practical pathway to efficient and durable Sn–Pb PSCs, advancing the realization of high-performance all-perovskite tandem solar cells.",
    "authors": [
     "Shun Zhou",
     "Dexin Pu",
@@ -42,8 +219,7 @@
     "tandem"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Recovery Dynamics and Operational Stability of Proton-Irradiated Perovskite Solar Cells",
@@ -78,7 +254,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging",
@@ -86,7 +262,7 @@
    "journal": "Nature Communications",
    "publisher": "Nature",
    "date": "2026-12-05",
-   "abstract": "",
+   "abstract": "Although halide perovskites are promising candidates for next-generation X-ray detectors, achieving high-quality perovskite wafers remains challenging due to low nucleation rates and internal strain within grains. Here, we report large, strain-free perovskite wafers fabricated via ultrasonic spray coating by modulating the interfacial energy of atomized droplets. Wafer thickness can be scaled from sub-micrometers to millimeters. The shiny wafer surface shows low roughness of just a few nanometers and a tenfold reduction in surface trap density. The detector based on high-quality perovskite wafers achieves a low noise equivalent dose (NED) of 121 pGy and a high detective quantum efficiency (DQE) of 87.6%. Leveraging this compelling wafer-level performance, we further integrated the perovskite wafer with a 256×256 thin-film transistor array, demonstrating excellent computed tomography (CT) imaging capability by achieving a high spatial resolution of 21.8 lp mm −1 (modulation transfer function, MTF = 0.1) at a very low effective dose of 4.14 μSv, surpassing medical CTs.",
    "authors": [
     "Jinghui Han",
     "Yuhong He",
@@ -107,8 +283,7 @@
     "perovskite"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "High‑Performance Proton Exchange Membrane Water Electrolysis Enabled by λ ‑MnO 2 ‑Isostructural Iridium Oxide Nanocatalysts",
@@ -138,7 +313,7 @@
     "nanocrystal"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Dynamic DMSO‐Complex Targeting‐and‐Release Coordination Enables Efficient and Stable Inverted Perovskite Solar Cells",
@@ -172,7 +347,7 @@
     "trap density"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Band‐Tunable Bi 2 Te 3‐x Se x /AlO x /Si vdW Heterojunctions via Alloy Engineering for Broadband Photodetection and Intelligent Mid‐Infrared Imaging",
@@ -200,7 +375,7 @@
     "narrow bandgap"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Doping Engineering Regulates Electronic Transitions and Defect States for Deep‐Ultraviolet Optoelectronic Synapses Toward Fingerprint Recognition in Complex Environments",
@@ -225,7 +400,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Van der Waals Integration of β ‐Ga 2 O 3 Nanomembrane and MoS 2 Monolayer for Scalable Field‐Effect Transistors and Dual‐Band Optical Detection",
@@ -261,7 +436,7 @@
     "photodetector"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Adaptive Ionic Dynamics in Graphene‐Channel Ion‐Gel Synaptic Transistors for Neuromorphic Reservoir Computing and Noise‐Robust Speech Recognition",
@@ -282,7 +457,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Enhanced Bulk Photovoltaic Effect in van der Waals Heterostructures via Interfacial and Edge Symmetry Engineering",
@@ -310,7 +485,7 @@
     "photovoltaic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Thermodynamically Balanced Cation Incorporation in FACsPbI 3 Perovskite Single Crystals for Sensitive X‐Ray Imaging",
@@ -342,7 +517,7 @@
     "x-ray imaging"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "A Pyridyl Disulfide Additive Couples Multisite Interactions With Structural Stabilization to Enable Efficient and Durable Flexible Perovskite Solar Cells",
@@ -367,7 +542,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Synergistic Management of Residual PbI 2 for Efficient and Stable Perovskite Solar Cells",
@@ -396,7 +571,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Anion‐Affinity Programming of Synaptic Memory Timescales in Organic Electrochemical Transistors",
@@ -419,7 +594,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Ultrafast Fluorine‐Free Synthesis of Functional MXenes",
@@ -707,7 +882,7 @@
     "lasing"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type_tried": 2
   },
   {
@@ -1482,7 +1657,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -1504,7 +1679,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -1921,7 +2096,7 @@
     "quantum dot"
    ],
    "type": "comment",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "erratum"
   },
   {
@@ -2119,7 +2294,7 @@
     "photoluminescence"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -2150,7 +2325,7 @@
     "light-emitting diode"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -2169,7 +2344,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "other"
   },
   {
@@ -2888,7 +3063,7 @@
    ],
    "type": "article",
    "oa_type": "article",
-   "ab_tried": 4
+   "ab_tried": 5
   },
   {
    "title": "Two-step pure-phase perovskite crystallization guided by hard-soft-acid-base theory for efficient HTL-free carbon-based perovskite solar cells",
@@ -2917,12 +3092,12 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
    "title": "n D/2D mixed heterostructures for advanced opto-electronic applications",
-   "link": "https://pubs.rsc.org/cs/article/doi/10.1039/d4cs00252k/1387202/nD-2D-mixed-heterostructures-for-advanced-opto",
+   "link": "https://doi.org/10.1039/d4cs00252k",
    "journal": "Chemical Society Reviews",
    "publisher": "RSC",
    "date": "2026-12-01",
@@ -5594,7 +5769,7 @@
   },
   {
    "title": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
-   "link": "https://www.nature.com/articles/s41560-026-02173-9",
+   "link": "https://doi.org/10.1038/s41560-026-02173-9",
    "journal": "Nature Energy",
    "publisher": "Nature",
    "date": "2026-11-27",
@@ -8191,7 +8366,7 @@
   },
   {
    "title": "Interfacial control of hot carrier cooling in plasmonically enhanced halide perovskites",
-   "link": "https://pubs.rsc.org/el/article/doi/10.1039/d6el00240d/1387405/Interfacial-control-of-hot-carrier-cooling-in",
+   "link": "https://doi.org/10.1039/d6el00240d",
    "journal": "EES Solar",
    "publisher": "RSC",
    "date": "2026-11-24",
@@ -10629,7 +10804,7 @@
   },
   {
    "title": "Trifluoromethyl-based additive engineering enables 5.43% light utilization efficiency in semitransparent wide-bandgap perovskite solar cells",
-   "link": "https://pubs.rsc.org/el/article/doi/10.1039/d6el00207b/1385937/Trifluoromethyl-based-additive-engineering-enables",
+   "link": "https://doi.org/10.1039/d6el00207b",
    "journal": "EES Solar",
    "publisher": "RSC",
    "date": "2026-11-20",
@@ -16992,7 +17167,7 @@
   },
   {
    "title": "Correction to “Machine Learning‐Driven Molecule Additives for High‐Performance Perovskite Solar Cells With Bandgap Universality and Scalability”",
-   "link": "https://doi.org/10.1002/adfm.79595",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79595?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-10",
@@ -23821,7 +23996,7 @@
   },
   {
    "title": "Photovoltaic‐Hydrovoltaic Synergistic Luminescent Solar Concentrators for Weather‐Adaptive Energy Harvesting and Self‐Powered Sensing",
-   "link": "https://doi.org/10.1002/adfm.79390",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79390?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-30",
@@ -23848,7 +24023,7 @@
   },
   {
    "title": "Multifunctional Borate Additive Enables Defect Passivation and Crystallization Control Toward High‐Performance n‐i‐p Perovskite Solar Cells",
-   "link": "https://doi.org/10.1002/adfm.79278",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79278?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-30",
@@ -24663,7 +24838,7 @@
   },
   {
    "title": "Guiding Morphology Evolution via Solid‐State Relaxation for Highly Reproducible and Robust Organic Photovoltaics",
-   "link": "https://doi.org/10.1002/adfm.79386",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79386?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-29",
@@ -25304,8 +25479,8 @@
    "oa_type": "article"
   },
   {
-   "title": "Bidentate Pb 2+ Chelation Enables Unified PbI 2 Crystallization Control for Process‐Agnostic Perovskite Fabrication and High‐Performance Tandem Solar Cells",
-   "link": "https://doi.org/10.1002/adfm.78930",
+   "title": "Bidentate Pb2+ Chelation Enables Unified PbI2 Crystallization Control for Process‐Agnostic Perovskite Fabrication and High‐Performance Tandem Solar Cells",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.78930?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-28",
@@ -25333,7 +25508,7 @@
   },
   {
    "title": "Covalently Anchored, LiF‐Reinforced Rigid‐Flexible Interphase for Stable Nano‐Si Anodes",
-   "link": "https://doi.org/10.1002/adfm.79163",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79163?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-28",
@@ -25358,7 +25533,7 @@
   },
   {
    "title": "Synergistic Passivation of Deep and Shallow Defects Enables High‐Efficiency and Stable Low‐Bromine 1.68 eV Bandgap Perovskite Solar Cells",
-   "link": "https://doi.org/10.1002/adfm.79371",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79371?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-28",
@@ -25395,7 +25570,7 @@
   },
   {
    "title": "Metal Nanoparticle Sensitized Molecular Triplets for Efficient Photon Upconversion",
-   "link": "https://doi.org/10.1002/adfm.79335",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79335?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-28",
@@ -25420,7 +25595,7 @@
   },
   {
    "title": "Breaking the Gain–Speed Trade‐Off in Phototransistors With Sub‐10 nm Single‐Crystalline Organic–Inorganic van der Waals Heterojunctions at the Exciton‐Diffusion Limit",
-   "link": "https://doi.org/10.1002/adfm.79324",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79324?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-28",
@@ -26251,7 +26426,7 @@
   },
   {
    "title": "Chiral Au@Semiconductor Yolk–Shell Nanostructures with Tailored Chiroptical Properties and Chirality‐Dependent Photocatalysis",
-   "link": "https://doi.org/10.1002/adfm.79281",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79281?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-27",
@@ -26277,8 +26452,8 @@
    "oa_type": "article"
   },
   {
-   "title": "cis/trans ‐Through‐Space Charge‐Transfer Isomers Enabled by Acceptor Fusion for High‐Efficiency Thermally‐Activated Delayed Fluorescence and Circularly Polarized Emission",
-   "link": "https://doi.org/10.1002/adfm.79291",
+   "title": "cis/trans‐Through‐Space Charge‐Transfer Isomers Enabled by Acceptor Fusion for High‐Efficiency Thermally‐Activated Delayed Fluorescence and Circularly Polarized Emission",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79291?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-27",
@@ -26306,7 +26481,7 @@
   },
   {
    "title": "Rigid π‐Bridge Conformational Locked Crosslinker for Non‐Destructive Direct Photopatterning of Colloidal Quantum Dot",
-   "link": "https://doi.org/10.1002/adfm.79318",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79318?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-27",
@@ -26330,7 +26505,7 @@
   },
   {
    "title": "Bifurcation‐Driven Additive Redistribution from Bulk Doping Enables In‐Situ Modulation of Interfaces Toward >26% Efficient Perovskite Solar Cells",
-   "link": "https://doi.org/10.1002/adfm.79277",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79277?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-10-27",
