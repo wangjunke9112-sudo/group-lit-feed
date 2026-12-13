@@ -1,7 +1,7 @@
 {
  "year": "2026",
- "count": 8464,
- "generated": "2026-12-12 11:48 UTC",
+ "count": 8466,
+ "generated": "2026-12-13 09:33 UTC",
  "papers": [
   {
    "title": "Fast and robust memristive cell based on 2D materials for energy-efficient in-memory computing",
@@ -32,8 +32,8 @@
     "memristive"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "ab_tried": 2,
+   "oa_type_tried": 2
   },
   {
    "title": "Deciphering the Site‐Specific Roles of Dual Additives in Hydrogen‐Bonding Assembly and Aggregation Retardation for 20.19% Organic Solar Cells",
@@ -59,11 +59,43 @@
     "solar cell"
    ],
    "type": "article",
+   "oa_type": "article"
+  },
+  {
+   "title": "Time-Domain Control of Nucleation and Crystal Growth for Perovskite Photovoltaics",
+   "link": "https://doi.org/10.1021/acsenergylett.6c02980",
+   "journal": "ACS Energy Letters",
+   "publisher": "ACS",
+   "date": "2026-12-12",
+   "abstract": "Abstract Controlling nucleation and crystal growth is central to perovskite film formation, but the two stages remain difficult to regulate separately during solvent removal. Here, we develop a vacuum-assisted time-domain non-equilibrium crystallization (TDC) strategy that programs solvent extraction through a pressure−time profile. Rapid initial extraction induces burst nucleation under high supersaturation, followed by moderated extraction to enable controlled crystal growth. This asymmetric crystallization pathway improves film quality and extends the average photoluminescence lifetime to 8.05 μs. The resulting inverted perovskite solar cells achieve a champion PCE of 26.87%, with uniform film deposition over 5 × 5 cm2 substrates and a 23.48% efficient for mini-module (12.6 cm2 active area). The devices retain 91.6% of their initial efficiency after 1000 h of continuous one-sun MPP tracking. This work establishes pressure-time programming of solvent extraction as a scalable strategy for high performance and durable perovskite photovoltaics.",
+   "authors": [
+    "Xin Zhao",
+    "Tengfei Pan",
+    "Mengnan Zuo",
+    "Zhipeng Lu",
+    "Shijing Qian",
+    "Biyun Ren",
+    "Kaiyu Wang",
+    "Wangbo Xu",
+    "Wenhui Chen",
+    "Yuncong Wang",
+    "Jianfei Hu",
+    "Lingfeng Chao",
+    "Yonghua Chen"
+   ],
+   "doi": "10.1021/acsenergylett.6c02980",
+   "keywords": [
+    "perovskite",
+    "photoluminescence",
+    "photovoltaic",
+    "solar cell"
+   ],
+   "type": "article",
    "oa_type_tried": 1
   },
   {
    "title": "Patterned PbS Colloidal Quantum Dot Photodiodes Integrated With Carbon Nanotube Field‐Effect Transistors With Suppressed Leakage Current and Crosstalk Current for Near‐Infrared Negative Phototransistors",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71296?af=R",
+   "link": "https://doi.org/10.1002/smtd.71296",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-12-11",
@@ -88,7 +120,7 @@
   },
   {
    "title": "Lattice Distortion and Transient Enhancement of Ionic Conductivity in Protonic Ceramic Thin Films",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77152?af=R",
+   "link": "https://doi.org/10.1002/smll.77152",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-11",
@@ -116,8 +148,8 @@
    "oa_type": "article"
   },
   {
-   "title": "Synergistic Enhancement of Interfacial Charge Transfer by Plasmonic Effects and Oxygen Vacancies for Boosted Photocatalytic Hydrogen Evolution in Hollow TiO2@CdS‐Au Nanocomposites",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77151?af=R",
+   "title": "Synergistic Enhancement of Interfacial Charge Transfer by Plasmonic Effects and Oxygen Vacancies for Boosted Photocatalytic Hydrogen Evolution in Hollow TiO 2 @CdS‐Au Nanocomposites",
+   "link": "https://doi.org/10.1002/smll.77151",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-11",
@@ -188,7 +220,7 @@
     "memristor"
    ],
    "type": "article",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type": "article"
   },
   {
@@ -260,6 +292,34 @@
    "keywords": [
     "perovskite",
     "quantum dot"
+   ],
+   "type": "article",
+   "oa_type": "article"
+  },
+  {
+   "title": "Capacitive hysteresis in (Bi0.5Na0.5)TiO3-based relaxor ferroelectric ceramics",
+   "link": "https://doi.org/10.1038/s41467-026-80149-9",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-11",
+   "abstract": "Hysteresis behavior is a hallmark in magnetic and (anti)ferroelectric materials at multiple external fields, which can play either positive or negative role in sensors, actuators, and other precise devices. Here, we report previously unrecognized thermal hysteresis, namely capacitive hysteresis, over a wide temperature in Bi 0.5 Na 0.5 TiO 3 (BNT)-based relaxor ferroelectric ceramics. The capacitive hysteresis endows defected BNT ceramics with good temperature stability: the temperature window where the dielectric permittivity changes within ±15% expands from 232 o C to 354 o C. Atomic STEM, in-situ characterization, and theoretical analysis reveal that the capacitive hysteresis originates from defect-induced phase competition, which evolves differently during the heating and cooling process. Furthermore, the electric field behavior of thermal hysteresis in defected BNT-based ceramics exhibits an enhanced stability compared to pure ones. Our findings provide new insights into hysteresis engineering for other perovskite functional oxides and open avenues for broadening the researches and applications of hysteresis behavior in high‑precision devices.",
+   "authors": [
+    "Xuhai Shi",
+    "Dong-Xu Li",
+    "Zhaonian Zhou",
+    "Zong-Yang Shen",
+    "Zhipeng Li",
+    "Chongwen Yu",
+    "Xiaokun Huang",
+    "Xiaojun Zeng",
+    "Chaoqun Chen",
+    "Zhengqian Fu",
+    "Fangfang Xu"
+   ],
+   "doi": "10.1038/s41467-026-80149-9",
+   "keywords": [
+    "ferroelectric",
+    "perovskite"
    ],
    "type": "article",
    "oa_type": "article"
@@ -360,7 +420,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type": "article"
   },
   {
@@ -713,7 +773,7 @@
   },
   {
    "title": "ZnO‐Polymer 3D Network Inks Enabling Highly Efficient Flexible Organic Photovoltaic Modules via High‐Resolution Roll‐to‐Roll Printing",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77094?af=R",
+   "link": "https://doi.org/10.1002/smll.77094",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-10",
@@ -738,8 +798,8 @@
    "oa_type": "article"
   },
   {
-   "title": "Atomic Scale Demonstration of Ferromagnetism in a Single Layer FeCl2 on Au(111)",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76994?af=R",
+   "title": "Atomic Scale Demonstration of Ferromagnetism in a Single Layer FeCl 2 on Au(111)",
+   "link": "https://doi.org/10.1002/smll.76994",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-10",
@@ -854,7 +914,7 @@
     "perovskite"
    ],
    "type": "article",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type": "article"
   },
   {
@@ -956,7 +1016,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type_tried": 2
   },
   {
@@ -981,7 +1041,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type": "article"
   },
   {
@@ -1377,8 +1437,8 @@
    "oa_type": "article"
   },
   {
-   "title": "Amorphous Dielectric‐Integrated Retina‐Inspired HfS2 Devices with Enhanced Synaptic Plasticity for Neuromorphic Vision Assistance (Small 69/2026)",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76906?af=R",
+   "title": "Amorphous Dielectric‐Integrated Retina‐Inspired HfS 2 Devices with Enhanced Synaptic Plasticity for Neuromorphic Vision Assistance (Small 69/2026)",
+   "link": "https://doi.org/10.1002/smll.76906",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-09",
@@ -1421,8 +1481,8 @@
    "oa_type": "paratext"
   },
   {
-   "title": "Ferroelectric Orientation Dependent Photoluminescence in MoS2/NbOCl2 Heterostructures",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77105?af=R",
+   "title": "Ferroelectric Orientation Dependent Photoluminescence in MoS 2 /NbOCl 2 Heterostructures",
+   "link": "https://doi.org/10.1002/smll.77105",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-09",
@@ -1448,7 +1508,7 @@
   },
   {
    "title": "Lead‐Free Halide Materials Embedded in Glass for Photonic Applications",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77092?af=R",
+   "link": "https://doi.org/10.1002/smll.77092",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-09",
@@ -1472,7 +1532,7 @@
   },
   {
    "title": "Phase‐Controlled Epitaxy and Anisotropic Antiferromagnetism of Polar Wurtzite MnTe",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77128?af=R",
+   "link": "https://doi.org/10.1002/smll.77128",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-09",
@@ -1499,7 +1559,7 @@
   },
   {
    "title": "Ultrathin Perovskite Nanoplatelets Create Chemically Reactive Interfaces Where Quantum Confinement and Vacancy‐Rich Surfaces Cooperate to Enable Effective C─Cl Bond Activation",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77097?af=R",
+   "link": "https://doi.org/10.1002/smll.77097",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-09",
@@ -1524,7 +1584,7 @@
   },
   {
    "title": "Bidentate Chelation Engineering Enables Intermediate Phase Regulation and Defect Passivation for Perovskite Solar Cells",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77046?af=R",
+   "link": "https://doi.org/10.1002/smll.77046",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-09",
@@ -1554,7 +1614,7 @@
   },
   {
    "title": "Pyridine‐Modulated Silver Nanowire Transparent Electrodes for ITO‐Free Thick‐Film Organic Solar Cells",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77023?af=R",
+   "link": "https://doi.org/10.1002/smll.77023",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-09",
@@ -1580,7 +1640,7 @@
   },
   {
    "title": "Coexisting Analog and Discrete Resistive Switching in Diamond/Graphene Heterojunctions",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76963?af=R",
+   "link": "https://doi.org/10.1002/smll.76963",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-09",
@@ -1866,7 +1926,7 @@
     "tandem"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -1898,7 +1958,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -2445,7 +2505,7 @@
   },
   {
    "title": "Proton‐Driven Gas–Solid Conversion of an Organozinc Precursor to Ligand‐Passivated ZnS Nanocrystals",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71217?af=R",
+   "link": "https://doi.org/10.1002/smtd.71217",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-12-08",
@@ -2465,7 +2525,7 @@
   },
   {
    "title": "Spacer Electrostatics Controls Polar Distortion and Self‐Trapped Exciton Emission in 2D Hybrid Lead Bromide Perovskites",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77078?af=R",
+   "link": "https://doi.org/10.1002/smll.77078",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-08",
@@ -2488,7 +2548,7 @@
   },
   {
    "title": "Benzobisthiazole‐Core Small‐Molecule Donors Enabling Efficient Ternary Organic Solar Cells Through Terminal Side‐Chain Engineering",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77104?af=R",
+   "link": "https://doi.org/10.1002/smll.77104",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-08",
@@ -2512,8 +2572,8 @@
    "oa_type": "article"
   },
   {
-   "title": "Synthesis‐and Phase‐Dependent Mn2+ Doping Mechanisms in Structurally Distorted 2D Perovskites: From Surface Segregation to Lattice Incorporation",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76989?af=R",
+   "title": "Synthesis‐and Phase‐Dependent Mn 2+ Doping Mechanisms in Structurally Distorted 2D Perovskites: From Surface Segregation to Lattice Incorporation",
+   "link": "https://doi.org/10.1002/smll.76989",
    "journal": "Small",
    "publisher": "Wiley",
    "date": "2026-12-08",
@@ -3387,7 +3447,7 @@
     "tandem"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -4589,7 +4649,7 @@
   },
   {
    "title": "Ultrafast Fluorine‐Free Synthesis of Functional MXenes",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71261?af=R",
+   "link": "https://doi.org/10.1002/smtd.71261",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-12-04",
@@ -5407,7 +5467,7 @@
   },
   {
    "title": "Synthesis of Monodisperse Ultrasmall Ceria Nanoparticles via a Salt‐Contained Hydrosol Precipitation Method",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71281?af=R",
+   "link": "https://doi.org/10.1002/smtd.71281",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-12-03",
@@ -5430,7 +5490,7 @@
   },
   {
    "title": "Wearable Nanoantenna Hydrogel Device for Quantitative X‐Ray Dosimetry via Ratiometric Raman Spectroscopy",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71274?af=R",
+   "link": "https://doi.org/10.1002/smtd.71274",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-12-03",
@@ -6816,7 +6876,7 @@
   },
   {
    "title": "Quinoid‐Rich PEDOT:PSS‐Derived Laser‐Induced Graphene Enabling Monolithic Organic Electrochemical Transistors for Bioelectronics",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71272?af=R",
+   "link": "https://doi.org/10.1002/smtd.71272",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-12-01",
@@ -7778,7 +7838,7 @@
   },
   {
    "title": "All‐Phosphorus Vertical van der Waals Heterojunctions for Ultrasensitive Weak‐Light Detection",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71253?af=R",
+   "link": "https://doi.org/10.1002/smtd.71253",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-11-30",
@@ -9218,7 +9278,7 @@
   },
   {
    "title": "Grazing‐Incidence X‐Ray Photoelectron Spectroscopy (GIXPES): A Simulation‐Guided Framework for Quantitative Depth Profiling",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71225?af=R",
+   "link": "https://doi.org/10.1002/smtd.71225",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-11-28",
@@ -10415,7 +10475,7 @@
   },
   {
    "title": "Controlling Electron‐Beam‐Induced Charging in Colloidal Quantum Dots",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71249?af=R",
+   "link": "https://doi.org/10.1002/smtd.71249",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-11-26",
@@ -11059,7 +11119,7 @@
   },
   {
    "title": "From Synapses to Security: Morphological Transformation Organic Electrochemical Transistors for Edge Intelligence",
-   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71246?af=R",
+   "link": "https://doi.org/10.1002/smtd.71246",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-11-25",
