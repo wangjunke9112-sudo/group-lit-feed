@@ -1,15 +1,193 @@
 {
  "year": "2026",
- "count": 8466,
- "generated": "2026-12-13 09:33 UTC",
+ "count": 8473,
+ "generated": "2026-12-14 10:03 UTC",
  "papers": [
+  {
+   "title": "Interface-directed charge regulation enables efficient quantum dots/organic hybrid tandem LEDs",
+   "link": "https://doi.org/10.1038/s41467-026-80665-8",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-14",
+   "abstract": "Near-infrared emitters are promising for imaging and communications, but hybrid tandem devices suffer from mismatched charge transport. Wang et al. engineered carrier transport and the charge-generation interface, achieving 35% peak external quantum efficiency.",
+   "authors": [
+    "Ye Wang",
+    "Dong-Ying Zhou",
+    "Aziz Khan",
+    "Sheng-Fu Wang",
+    "Wei-Zhi Liu",
+    "Wan-Shan Shen",
+    "Zuo-Quan Jiang",
+    "Yun Chi",
+    "Pi-Tai Chou",
+    "Ya-Kun Wang",
+    "Liang-Sheng Liao"
+   ],
+   "doi": "10.1038/s41467-026-80665-8",
+   "keywords": [
+    "charge transport",
+    "quantum dot",
+    "tandem"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Strain-Engineered highly lattice-mismatched epitaxial halide perovskite core-shell heterostructures",
+   "link": "https://doi.org/10.1038/s41467-026-80234-z",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-14",
+   "abstract": "The authors develop a synergistic vapor-solid anion exchange strategy for highly lattice-mismatched epitaxial core-shell perovskite heterostructures, revealing how lattice twist and octahedral tilting accommodate strain and enhance CsPbI3 stability.",
+   "authors": [
+    "Fuying Wang",
+    "Lin Chen",
+    "Yueran Zhao",
+    "Haobo Zhang",
+    "Zhengyuan Zhang",
+    "Xiaotian Fang",
+    "Hongyu Liu",
+    "Wenhua Zhang",
+    "Qiuchen Zhao",
+    "Minliang Lai"
+   ],
+   "doi": "10.1038/s41467-026-80234-z",
+   "keywords": [
+    "halide perovskite",
+    "perovskite"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Wafer-scale complementary integrated LiNbO 3 /Bi 2 Se 3 heterostructures for intelligent optoelectronics",
+   "link": "https://www.nature.com/articles/s41467-026-80842-9",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-14",
+   "abstract": "Heterogeneous integration of 2D materials with LiNbO3 could promote the development of high-performance optoelectronics, but the scalability of these structures is normally limited. Here the authors report the fabrication of wafer-scale broadband photodetector arrays based on LiNbO3/Bi2Se3 heterostructures, showing in sensor logic operations and imaging applications.",
+   "authors": [
+    "Tiefeng Yang",
+    "Manyan Xie",
+    "Heyuan Guan",
+    "Ziliang Fang",
+    "Fang Zhong",
+    "Hanrong Xie",
+    "Rui Rong",
+    "Ziyi Huang",
+    "Haoran Guo",
+    "Chui Pian",
+    "Zhenyang Luo",
+    "Tiange Zhao",
+    "Shikun Duan",
+    "Xu Ouyang",
+    "Yuming Wei",
+    "Zhen Wang",
+    "Weida Hu",
+    "Huihui Lu"
+   ],
+   "doi": "10.1038/s41467-026-80842-9",
+   "keywords": [
+    "photodetector"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Laterally differentiated polymorphs: a route to multifunctional nanostructures",
+   "link": "https://www.nature.com/articles/s41467-026-80282-5",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-14",
+   "abstract": "Multifunctional materials can exhibit emergent behavior from the coupling of two or more different properties. For example, coupling between magnetic and ferroelectric order enables electrical control of the magnetic state, enabling for example magnetoelectric memory or logic devices that combine the nonvolatility of magnetic order with the energy efficiency of voltage control. Magnetic iron garnets have outstanding magnonic and magnetooptical properties making them valuable in a range of technologies, but they have not been successfully incorporated into thin film two-phase magnetoelectric nanocomposites. Taking advantage of heterogeneously patterned substrates, this work demonstrates the engineering of garnet-perovskite composites in which both phases are polymorphs with the same composition but dramatically different structures and properties. Applying an electric field to the perovskite phase modulates the magnon dispersion and magnetooptical response of the garnet, opening a path to voltage-controlled garnet devices.",
+   "authors": [
+    "Pete E. Lauer",
+    "Kensuke Hayashi",
+    "Yuichiro Kunai",
+    "Ondřej Wojewoda",
+    "Jan Klíma",
+    "Ekaterina Pribytova",
+    "Michal Urbánek",
+    "Aubrey N. Penn",
+    "Takayuki Kikuchi",
+    "Renzhi Ma",
+    "Takayoshi Sasaki",
+    "Takaaki Taniguchi",
+    "Caroline A. Ross"
+   ],
+   "doi": "10.1038/s41467-026-80282-5",
+   "keywords": [
+    "ferroelectric",
+    "perovskite"
+   ],
+   "type": "article",
+   "oa_type": "article"
+  },
+  {
+   "title": "Locking Grains in Place: A Symmetric Elastomeric Caging Strategy for Mechanically Robust Flexible Perovskite Solar Cells",
+   "link": "https://doi.org/10.1002/adma.76128",
+   "journal": "Advanced Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-14",
+   "abstract": "ABSTRACT Flexible perovskite solar cells (F‐PSCs) hold promise for portable and wearable power systems, but long‐term mechanical instability remains a critical bottleneck. Beyond film‐scale crack‐driven failure, we identify a cascading grain‐level deterioration as the governing mechanism: cyclic stress concentrates at fragile imperfections, initiating cracks that gradually propagate and widen. Intergranular extrusion and collision along crack openings further drive grain detachment at both contact interfaces, culminating in irreversible structural collapse. To address this issue, we propose a symmetric “caging” design that incorporates an ultrathin elastomeric copolymer (SEBS‐MA) interlayer at both perovskite interfaces. This architecture stabilizes grains in place through synergistic functions: top confinement suppresses upward grain detachment, bottom anchoring raises fracture energy from 2.6 to 11.1 J m −2 , and intermediate buffering dissipates stress residue from 27.8 to 1.3 MPa after cycling through reversible conformational adaptation, collectively shielding the perovskite absorber from mechanical damage. The resulting F‐PSCs deliver 25.6% efficiency for small‐area cells and 20.6% for flexible modules (aperture area: 13.68 cm 2 ), with 92.8% efficiency retention after 50 000 bending cycles under humidity exposure, representing a record bending‐cycle durability for F‐PSCs exceeding 25.5% efficiency. This work establishes grain retention, rather than crack suppression, as the key to extending the mechanical lifetime of flexible photovoltaics.",
+   "authors": [
+    "Pengbo Zhong",
+    "Tianqi Niu",
+    "Xin Chen",
+    "Zheng Zhang",
+    "Cheng Ma",
+    "Yongchao Tu",
+    "Xuan Ji",
+    "Lei Liu",
+    "Pei Zhou",
+    "Yanrong Li",
+    "Chenchen Zhang",
+    "Siyi Yang",
+    "Jianxi Yao",
+    "Kui Zhao"
+   ],
+   "doi": "10.1002/adma.76128",
+   "keywords": [
+    "perovskite",
+    "photovoltaic",
+    "solar cell"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Quantifying the Polarization of 2D Ferroelectric Materials in Liquid-Crystalline Suspensions by the Electro-Optical Kerr Effect",
+   "link": "https://doi.org/10.1021/jacs.6c18476",
+   "journal": "Journal of the American Chemical Society",
+   "publisher": "ACS",
+   "date": "2026-12-13",
+   "abstract": "Abstract Measuring the inherent electric dipole and polarization density in two-dimensional (2D) ferroelectric materials is key for understanding their structural asymmetries and pushing forward the applications. However, the established methods face challenges in quantitative determination or operation at the 2D thickness limit. Here, we develop a new method to determine the polarization density of 2D ferroelectric materials based on the electro-optical Kerr effect in a liquid-crystalline suspension. Taking 2D indium selenide (In2Se3) as an example, its effect sensitivity and dynamic behavior suggest the dominant role of the electric dipole in this effect. The polarization density is determined to be 0.5 × 10–2 C m–2, being close to theoretical reports, which suggests the effectiveness of this method. Moreover, we propose a descriptor βD to identify the electric dipole contribution in the Kerr effect, and disclose its relationship with polarization density for 2D materials. This work offers fresh opportunities for using the electro-optical Kerr effect in measuring electric dipoles in nanomaterials.",
+   "authors": [
+    "Ziyang Huang",
+    "Jiarong Liu",
+    "Shengkai Chang",
+    "Yunhao Zhang",
+    "Rongjie Zhang",
+    "Jiayu Chen",
+    "Jiong Zhao",
+    "Bilu Liu"
+   ],
+   "doi": "10.1021/jacs.6c18476",
+   "keywords": [
+    "ferroelectric"
+   ],
+   "type": "article",
+   "oa_type": "article"
+  },
   {
    "title": "Fast and robust memristive cell based on 2D materials for energy-efficient in-memory computing",
    "link": "https://doi.org/10.1038/s41467-026-79879-7",
    "journal": "Nature Communications",
    "publisher": "Nature",
    "date": "2026-12-12",
-   "abstract": "",
+   "abstract": "Deploying computing-in-memory (CIM) systems for artificial intelligence applications can improve computational throughput and energy efficiency. Two-dimensional (2D) materials are being explored for such systems because of their electronic properties and compatibility with heterogeneous integration. However, existing implementations often face a trade-off between switching speed and endurance, which can reduce write throughput and reliability, offsetting the latency and energy benefits of CIM architectures. Here, we demonstrate a MoS 2 based 1T1R memristive cell that simultaneously achieves high-speed switching (20 ns) with robust endurance (>10 5 cycles), and low programming energy (0.27 pJ per bit). Central to this performance is a comprehensive theory of transistor-driven mechanism that enhances switching kinetics and stability. We also fabricated a 10×10 1T1R array and evaluated its use in a hybrid hardware–software scheme that compensates for hard-error-induced accuracy loss, supporting progress toward scalable and robust neural network deployment.",
    "authors": [
     "Yuwan Hong",
     "Yanming Liu",
@@ -32,8 +210,32 @@
     "memristive"
    ],
    "type": "article",
-   "ab_tried": 2,
    "oa_type_tried": 2
+  },
+  {
+   "title": "Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission",
+   "link": "https://doi.org/10.1038/s41467-026-80827-8",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-12",
+   "abstract": "Upconversion nanoparticles are attractive emitters for information security, biophotonics, and optoelectronics, but suffer from low quantum yield and a lack of intrinsic chirality. Metasurfaces can enhance their luminescence and control its polarization. Conventional approaches place the nanoparticles on prefabricated metasurfaces, where insufficient spatial overlap between the emitters and photonic modes leaves the full potential of metasurfaces unexploited. Here, we print upconversion luminescent metasurfaces in a single nanoimprinting step, embedding the emitters directly within the resonators. Owing to broken in-plane twofold rotational symmetry, our metasurfaces simultaneously emit enhanced left- and right-handed circularly polarized luminescence in opposite directions. Coupling to quasi-bound states in the continuum enhances the luminescence up to 53-fold. Two such modes within the same metasurface exhibit different optimal radiative quality factors, suggesting that non-radiative loss depends on the modal field distribution and is an important consideration alongside the radiative quality factor when designing light-emitting metasurfaces. Our printable platform offers a scalable route toward multifunctional nanophotonic devices.",
+   "authors": [
+    "Jihae Lee",
+    "Minsu Jeong",
+    "Jongha Yoon",
+    "Hyunjung Kang",
+    "Chunghwan Jung",
+    "Chanbeom Jeon",
+    "Junsuk Rho"
+   ],
+   "doi": "10.1038/s41467-026-80827-8",
+   "keywords": [
+    "circularly polarized",
+    "circularly polarized luminescence",
+    "upconversion"
+   ],
+   "type": "article",
+   "oa_type": "article"
   },
   {
    "title": "Deciphering the Site‐Specific Roles of Dual Additives in Hydrogen‐Bonding Assembly and Aggregation Retardation for 20.19% Organic Solar Cells",
@@ -91,7 +293,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Patterned PbS Colloidal Quantum Dot Photodiodes Integrated With Carbon Nanotube Field‐Effect Transistors With Suppressed Leakage Current and Crosstalk Current for Near‐Infrared Negative Phototransistors",
@@ -220,7 +422,7 @@
     "memristor"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -420,7 +622,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -914,7 +1116,7 @@
     "perovskite"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -1016,7 +1218,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type_tried": 2
   },
   {
@@ -1041,7 +1243,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type": "article"
   },
   {
@@ -1926,7 +2128,7 @@
     "tandem"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
@@ -1958,7 +2160,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
