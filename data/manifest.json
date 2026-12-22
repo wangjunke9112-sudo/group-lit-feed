@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21 01:10 UTC",
- "count": 68579,
+ "generated": "2026-12-22 03:23 UTC",
+ "count": 68603,
  "years": [
   "2026",
   "2025",
@@ -22,7 +22,7 @@
   "2009"
  ],
  "year_counts": {
-  "2026": 8665,
+  "2026": 8689,
   "2025": 8036,
   "2024": 7234,
   "2023": 5978,
@@ -87,14 +87,14 @@
   {
    "journal": "Nature Photonics",
    "found": 8,
-   "kept": 4,
+   "kept": 2,
    "error": null,
    "note": null
   },
   {
    "journal": "Nature Nanotechnology",
    "found": 8,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "note": null
   },
@@ -108,7 +108,7 @@
   {
    "journal": "Nature Electronics",
    "found": 8,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "note": null
   },
@@ -156,10 +156,10 @@
   },
   {
    "journal": "Journal of the American Chemical Society",
-   "found": 12,
-   "kept": 12,
+   "found": 14,
+   "kept": 14,
    "error": null,
-   "note": "RSS failed; Crossref fallback recovered 12 relevant paper(s)"
+   "note": "RSS failed; Crossref fallback recovered 14 relevant paper(s)"
   },
   {
    "journal": "Chemical Reviews",
@@ -177,17 +177,17 @@
   },
   {
    "journal": "ACS Energy Letters",
+   "found": 21,
+   "kept": 21,
+   "error": null,
+   "note": "RSS failed; Crossref fallback recovered 21 relevant paper(s)"
+  },
+  {
+   "journal": "ACS Applied Materials & Interfaces",
    "found": 22,
    "kept": 22,
    "error": null,
    "note": "RSS failed; Crossref fallback recovered 22 relevant paper(s)"
-  },
-  {
-   "journal": "ACS Applied Materials & Interfaces",
-   "found": 24,
-   "kept": 24,
-   "error": null,
-   "note": "RSS failed; Crossref fallback recovered 24 relevant paper(s)"
   },
   {
    "journal": "Chemical Society Reviews",
@@ -213,14 +213,14 @@
   {
    "journal": "Advanced Materials",
    "found": 352,
-   "kept": 89,
+   "kept": 86,
    "error": null,
    "note": null
   },
   {
    "journal": "Advanced Energy Materials",
-   "found": 136,
-   "kept": 41,
+   "found": 174,
+   "kept": 47,
    "error": null,
    "note": null
   },
@@ -234,7 +234,7 @@
   {
    "journal": "Angewandte Chemie Int. Ed.",
    "found": 169,
-   "kept": 26,
+   "kept": 23,
    "error": null,
    "note": null
   },
@@ -247,8 +247,8 @@
   },
   {
    "journal": "Small Methods",
-   "found": 108,
-   "kept": 18,
+   "found": 148,
+   "kept": 24,
    "error": null,
    "note": null
   },
