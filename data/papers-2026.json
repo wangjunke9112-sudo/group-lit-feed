@@ -1,8 +1,435 @@
 {
  "year": "2026",
- "count": 8689,
- "generated": "2026-12-22 03:23 UTC",
+ "count": 8706,
+ "generated": "2026-12-23 02:14 UTC",
  "papers": [
+  {
+   "title": "Violet Phosphorus Nanostructures: From Structural Design to Practical Applications",
+   "link": "https://doi.org/10.1002/smll.77332",
+   "journal": "Small",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "ABSTRACT Violet phosphorus (VP), a layered two‐dimensional (2D) phosphorene first discovered by Hittorf in 1865, has recently garnered intensive attention owing to its exceptional semiconducting properties and thermodynamic stability. However, the existing phosphorus‐related reviews mostly focus on black phosphorus (BP), lacking targeted sorting and in‐depth mechanism discussion of VP‐based nanomaterials, which restricts their practical application. Herein, we systematically summarize the latest research of VP and classify the structural design of VP into two hierarchical levels: dimensional evolution (from 2D nanosheets to 0D quantum dots) and interfacial engineering (VP‐based heterojunction construction based on these dimensional forms). For each structure, we deeply analyze mature synthesis strategies, key structural characterizations, and unique semiconducting properties by integrating state‐of‐the‐art research advances. Furthermore, these unique characteristics derived from rational structural design endow VP with versatile applications in photocatalysis, nanophotonics, and biomedicine, expanding its application boundaries to more emerging fields. Finally, we propose a forward‐looking perspective on the core challenges and future development directions for the large‐scale application of VP, emphasizing the pivotal role of structural engineering in advancing VP‐based materials. This review provides deep insights into the rational design of VP‐based nanostructures and aims to accelerate the translation of VP from fundamental research to practical applications.",
+   "authors": [
+    "Xin Wang",
+    "Xi Wu",
+    "Fuxiang Zhang"
+   ],
+   "doi": "10.1002/smll.77332",
+   "keywords": [
+    "quantum dot"
+   ],
+   "type": "review",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "SAM Engineering of Buried Interfaces for Improved Optoelectronic Performance in Perovskite Solar Cells",
+   "link": "https://doi.org/10.1002/smll.77241",
+   "journal": "Small",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "ABSTRACT In this study, we report a new series of zinc phthalocyanine (ZnPc) derivatives (M‐209, M‐210, and M‐241) featuring hexylthiophene donor units, tunable linkers, and carboxylic acid anchoring groups for use as self‐assembled monolayer (SAM)‐based hole‐transport materials (HTMs) in inverted perovskite solar cells (PSCs). Systematic linker engineering enabled control over molecular orientation, intermolecular interactions, and SAM packing. The optimized ZnPc‐SAM exhibited a favorable energy‐level alignment with the perovskite absorber, enhanced chemical and thermal stability, and suppressed interfacial charge recombination compared with the conventional poly(3,4‐ethylenedioxythiophene):poly(styrenesulfonate) (PEDOT:PSS) HTMs, resulting in more efficient hole extraction and improved device performance. Among the derivatives, M‐210, incorporating a strongly electron‐accepting benzothiadiazole linker, delivered the best photovoltaic performance, achieving a power conversion efficiency (PCE) of 22.51% and a fill factor (FF) of 81.85%, compared with 20.20% for the PEDOT:PSS control. To the best of our knowledge, this represents the highest PCE reported for inverted PSCs employing Pc‐based SAM HTMs. The M‐210‐based device also exhibited excellent operational and ultraviolet (UV) stability, retaining 96% of its initial PCE after 1000 h at 65°C and 92% after 100 h of continuous UV exposure, compared with only 68% retention for PEDOT:PSS after 24 h. These results demonstrate the potential of Pc‐based SAM HTMs as highly efficient, UV‐resistant, and operationally stable interfacial materials for inverted PSCs.",
+   "authors": [
+    "Şifa Doğan",
+    "Birsen Sahin",
+    "Murat Ebic",
+    "Ersan Harputlu",
+    "İlhan Yavuz",
+    "Seckin Akin",
+    "Mine Ince"
+   ],
+   "doi": "10.1002/smll.77241",
+   "keywords": [
+    "energy level alignment",
+    "perovskite",
+    "photovoltaic",
+    "solar cell"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing",
+   "link": "https://doi.org/10.1038/s41467-026-80856-3",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-22",
+   "abstract": "Wei et al. used organic semiconductor materials and organic electrochemical transistor architectures to develop an ion-trapping and blocking strategy, creating low-voltage, biocompatible neuromorphic devices that work in water-based solutions for biointerfaced sensing and computing.",
+   "authors": [
+    "Peng Wei",
+    "Yuting Zheng",
+    "Lindong Wu",
+    "Wenxi Sun",
+    "Peiyun Li",
+    "Xun Lei",
+    "Yuda Wu",
+    "Xiran Pan",
+    "Guanyu Jin",
+    "Xinyue Wang",
+    "Pan Gu",
+    "Yiheng Chen",
+    "Yuying Wu",
+    "Jingyi Wang",
+    "Kai Liu",
+    "Shixian Lv",
+    "Xiaochuan Dai",
+    "Jian Pei",
+    "Yu-Qing Zheng",
+    "Yimao Cai",
+    "Zhi Zhang",
+    "Ting Lei"
+   ],
+   "doi": "10.1038/s41467-026-80856-3",
+   "keywords": [
+    "neuromorphic",
+    "organic semiconductor"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "What photocurrent versus effective voltage tells us about charge generation in organic solar cells",
+   "link": "https://doi.org/10.1038/s41467-026-79944-1",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-22",
+   "abstract": "",
+   "authors": [
+    "Ardalan Armin",
+    "Austin M. Kay",
+    "Drew B. Riley",
+    "Oskar J. Sandberg",
+    "Paul Meredith"
+   ],
+   "doi": "10.1038/s41467-026-79944-1",
+   "keywords": [
+    "solar cell"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Flexible sensitive PtSe2 photodetector array with GHz bandwidth and wide operational temperature range",
+   "link": "https://doi.org/10.1038/s41467-026-80742-y",
+   "journal": "Nature Communications",
+   "publisher": "Nature",
+   "date": "2026-12-22",
+   "abstract": "",
+   "authors": [
+    "Zhiyong Zhu",
+    "Hon Ki Tsang",
+    "Yi Wang",
+    "Sheng Wang",
+    "Haoyu Zhang",
+    "Hui Wang",
+    "Dehui Li",
+    "Chenchen Ma",
+    "Jiashu Wang",
+    "Zheng You",
+    "Bo Wang",
+    "Rui You",
+    "Peng Li"
+   ],
+   "doi": "10.1038/s41467-026-80742-y",
+   "keywords": [
+    "photodetector"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Conformationally Restricted Tripodal Hole-Collecting Monolayers: Enforcing Face-On Alignment and Dual-Interfacial Anchoring in p–i–n Perovskite Solar Cells",
+   "link": "https://doi.org/10.1021/jacs.6c21391",
+   "journal": "Journal of the American Chemical Society",
+   "publisher": "ACS",
+   "date": "2026-12-22",
+   "abstract": "Abstract Hole-collecting monolayer materials (HCMMs) are pivotal for p–i–n perovskite solar cells (PSCs), yet their performance is limited by insufficient molecular orientation control and weak interactions with the perovskite layer. Here, we report a conformational restriction strategy utilizing an isotriazatruxene (iso-TAT) scaffold to develop phosphonic acid (PA)-functionalized tripodal HCMMs (iso-PATAT series) that exhibit preferential face-on orientation and robust dual-interfacial anchoring. Steric congestion between the inward-facing indole moieties of iso-TAT forces the three propylphosphonic acid groups into a unique dipodal adsorption configuration. Specifically, two anchoring groups preferentially bind to the transparent conducting oxide substrate to ensure a face-on orientation, while the third points upward, strengthening adhesion with the upper perovskite. Halogen substitution (iso-PATAT-X, X = F, Cl, Br, I) deepens the highest occupied molecular orbital levels for optimized energy alignment. iso-PATAT-Cl as a standalone HCMM enabled 1.54 eV-bandgap PSCs with 25.8% power conversion efficiency, while iso-PATAT-Br paired with a nickel oxide layer afforded 26.3%. These monolayers also enabled efficient wide-bandgap (20.7%) and all-perovskite tandem (28.9%) devices. Beyond high efficiencies, the unique anchoring configuration renders the iso-PATAT-X monolayer exceptionally robust at the buried interface. Time-of-flight secondary-ion mass spectrometry revealed that iso-PATAT-Cl at the buried interface remained unchanged after 1000 h of continuous operation, whereas PATAT and MeO-2PACz decreased to 72% and 76% of their initial amounts, respectively. Accordingly, the iso-PATAT-Cl device retained 84% of its maximum efficiency after 3600 h of continuous illumination under the ISOS-L-1 protocol. This work highlights regioisomeric engineering as an effective strategy for designing advanced charge-collecting materials.",
+   "authors": [
+    "Minh Anh Truong",
+    "Yuta Adachi",
+    "Shota Hira",
+    "Taeyoon Ki",
+    "Pablo Noriega",
+    "Hiroshi Matsuda",
+    "Akio Hasegawa",
+    "Aruto Akatsuka",
+    "Nobutaka Shioya",
+    "Yasuko Iwasaki",
+    "Noboru Ohashi",
+    "Tomoya Nakamura",
+    "Richard Murdey",
+    "Chizuru Asahara",
+    "Hiroyuki Yoshida",
+    "Kwanghee Lee",
+    "Takeshi Hasegawa",
+    "Atsushi Wakamiya"
+   ],
+   "doi": "10.1021/jacs.6c21391",
+   "keywords": [
+    "perovskite",
+    "solar cell",
+    "tandem",
+    "wide bandgap"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Mitigating iodine loss associated with the overlooked role of hydrogen iodide via spatial interfacial engineering and vapor regulation for ambient-air-fabricated perovskite solar cells",
+   "link": "https://doi.org/10.1039/d6ee06115j",
+   "journal": "Energy & Environmental Science",
+   "publisher": "RSC",
+   "date": "2026-12-22",
+   "abstract": "We demonstrate hydrogen iodide (HI) loss as an overlooked iodine-leakage pathway. Spatial interfacial engineering and vapor regulation enable efficient all-air-fabricated perovskite cells and modules compatible with sequential vacuum deposition.",
+   "authors": [
+    "Shimiao Su",
+    "Zhiliang Chen",
+    "Peng An",
+    "Kexin Shi",
+    "Zeeshan Ahmad",
+    "Yun Yang"
+   ],
+   "doi": "10.1039/d6ee06115j",
+   "keywords": [
+    "perovskite",
+    "solar cell"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "A‐Site Cation‐Regulated Excited‐State Redistribution Suppresses Auger Losses in Pure‐Green Quasi‐2D Perovskite Emitters",
+   "link": "https://doi.org/10.1002/anie.2120896",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "ABSTRACT Energy funneling is central to quasi‐2D perovskite emitters, yet concentrating excitations in low‐energy emissive domains can cause local population buildup and nonlinear loss. Here, we show that A‐site cation regulation controls both early‐time energy funneling and post‐funneling exciton migration in PEA‐based quasi‐2D bromide perovskites. Increasing FABr loading from x = 0.05 to x = 0.20 increases the photoluminescence quantum yield from 42% ± 1.5% to 86% ± 0.90% and accelerates the population buildup of high‐ n excited states from 0.46 ± 0.02 to 0.14 ± 0.01 ps. The optimized film exhibits reduced energetic disorder and a lower effective migration activation energy (20.0 ± 1.3 to 10.7 ± 0.9 meV), consistent with more efficient spatial redistribution of excited states and reduced local population accumulation. At low‐to‐moderate excitation densities, these improvements support efficient pure‐green electroluminescence. At higher excitation densities, the optimized film exhibits an approximately 15‐fold lower Auger coefficient, shifting Auger‐dominated recombination toward higher excited‐state densities. These results identify A‐site composition as an effective means of coordinating energy funneling, spatial exciton migration, and density‐dependent many‐body recombination in quasi‐2D perovskite emitters.",
+   "authors": [
+    "Hongqian Liu",
+    "Run Wang",
+    "Qingyang Wei",
+    "Quan Shui",
+    "Sizhe Lin",
+    "Zhijie Jiang",
+    "Sijian Chen",
+    "Zhong Zhang",
+    "Weiren Chen",
+    "Shuchen Zhang",
+    "Qun Zhang",
+    "Linsong Cui",
+    "Long Yuan"
+   ],
+   "doi": "10.1002/anie.2120896",
+   "keywords": [
+    "2D perovskite",
+    "electroluminescence",
+    "perovskite",
+    "photoluminescence",
+    "photoluminescence quantum yield",
+    "quasi-2D perovskite"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Co‐Localized Crosstalk‐Free Multiband Organic Photodetectors for Wearable Optoelectronics",
+   "link": "https://doi.org/10.1002/adma.76172",
+   "journal": "Advanced Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "ABSTRACT Multiband organic photodetectors (OPDs) offer a compact route to multifunctional wearable sensing, yet achieving crosstalk‐free operation in mechanically compliant stacked architectures is fundamentally limited by trade‐offs between spectral selectivity and device efficiency. Here, we report ultra‐flexible, co‐localized OPDs that mitigate this trade‐off and enable crosstalk‐free multiband sensing in a skin‐conformal platform. By separating spectral selectivity from carrier extraction and employing a composition‐optimized photomultiplication effect, the device achieves a crosstalk‐free spectral window of 115 nm, together with responsivities of 0.23 A/W at λ = 680 nm for the bottom subcell and 0.44 A/W at λ = 920 nm for the top subcell. Minimizing device thickness enables stable operation under 66% compressive strain and bending radii down to 7 µm, with negligible degradation over 1000 cycles. The devices exhibit detectivities up to 1.12 × 10 11 Jones and bandwidths of up to 38.0 kHz, enabling motion‐robust blood oxygen saturation (SpO 2 ) monitoring and dual‐channel optical communication over 100 m.",
+   "authors": [
+    "Jaebin Jeong",
+    "Hyeong Ju Eun",
+    "Tomoyuki Yokota",
+    "Jae‐Hyun Kim",
+    "Seunghun Lee",
+    "Jeongjin Lee",
+    "Sunghoon Lee",
+    "Kenjiro Fukuda",
+    "Lulu Sun",
+    "Jongin Hong",
+    "Hyeok Kim",
+    "Takao Someya",
+    "Jong H. Kim",
+    "Sungjun Park"
+   ],
+   "doi": "10.1002/adma.76172",
+   "keywords": [
+    "photodetector"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Nanostructured Lead‐Free Oxide Films With Large Quasi‐Linear Electrostrain for Substrate‐Decoupled Multimodal Human–Machine Interfaces",
+   "link": "https://doi.org/10.1002/adma.76195",
+   "journal": "Advanced Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "ABSTRACT Flexible lead‐free piezoelectric films are critical for interactive electronics, yet direct synthesis on polymers compromises the structural crystallinity required for robust electromechanical coupling. Here, we report solution‐processed, highly oriented Zn 0.92‐ x Cu x Fe 0.04 Li 0.04 O (ZCFLO) thin films featuring polar/ferroelectric nanocrystals (5–20 nm) embedded in a compliant amorphous boundary matrix. The Fe 3+ –Li + ionic pairs induce localized symmetry breaking, while Cu‐mediated grain refinement lowers switching barriers during thermal‐electrical poling to accelerate dipole alignment. Such nanoscale structures substantially promote field‐driven extension and rotation of lattice distortion regions while minimizing elastic energy, achieving a low‐field converse piezoelectric coefficient ( d 33 ∗ ) of 582 pm V −1 and a large quasi‐linear electrostrain of 1.03% (at 290 kV cm −1 ) on silicon. Furthermore, the LaNiO 3 ‐templated interfacial electrochemical micro‐bubbling process releases the functional layer onto flexible substrates, weakening substrate clamping and elevating local d 33 ∗ from 575 pm V −1 to 590 pm V −1 . The resulting substrate‐decoupled flexible devices deliver high bending sensitivity (6.2 mV degree −1 ), enabling zero‐bias self‐generating respiratory monitoring and integration with a battery‐powered wireless multi‐channel tactile tracking module for advanced human–machine interfaces.",
+   "authors": [
+    "Chang Gao",
+    "Shengqiang Yu",
+    "Yuhang Lu",
+    "Yuqiao Chen",
+    "Yi Ji",
+    "Anning Sun",
+    "Zijian Zhang",
+    "Weidong Fei"
+   ],
+   "doi": "10.1002/adma.76195",
+   "keywords": [
+    "ferroelectric",
+    "nanocrystal",
+    "piezoelectric"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Infrared Photoresponse of the Twisted Bilayer Graphene",
+   "link": "https://doi.org/10.1002/adfm.80285",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "Twisted bilayer graphene (TBG) near the first “magic” angle hosts flat bands that strongly enhance its optoelectronic response, but the mechanism of zero‐bias photovoltage generation under mid‐infrared irradiation remains debated. We perform transport and optoelectronic measurements on a TBG device with a twist angle θ≈1∘$\\theta \\approx 1^\\circ$ under 6μm$6\\ \\umu \\text{m}$ (≈206meV$\\approx\\! 206\\ \\text{meV}$) illumination, probing the photovoltage Vph$V_{\\text{ph}}$ versus beam position, gate voltage, temperature, and light polarization. A symmetric, polarization‐invariant Gaussian spatial profile of Vph$V_{\\text{ph}}$ without sign reversal, combined with simulations of contact‐induced optical heating, rules out the photothermoelectric effect in favor of the photogalvanic effect (PGE). Using full Stokes polarimetry, we observe both linear and circular PGE peaking near full flat‐band filling and extract a polarization phase γ$\\gamma$ that varies strongly with the filling factor. A modified continuum model with a layer‐dependent sublattice potential and heterostrain reduces the crystal symmetry to C1$C_1$ and lifts the constraints forbidding bulk PGE in pristine TBG. The calculated shift and injection currents for direct optical transitions involving the flat bands qualitatively reproduce the observed filling‐factor dependence of Vph$V_{\\text{ph}}$. These findings establish PGE as the primary mid‐infrared photovoltage mechanism in TBG and enable gate‐tunable, all‐electric Stokes photodetectors based on moiré materials.",
+   "authors": [
+    "Alexey Shupletsov",
+    "Dmitriy Mylnikov",
+    "Ivan Iorsh",
+    "Ilia Moiseenko",
+    "Ilya Mazurenko",
+    "Saisab Bhowmik",
+    "Aparna Parappurath",
+    "Kenji Watanabe",
+    "Takashi Taniguchi",
+    "Dmitry Svintsov",
+    "Arindam Ghosh",
+    "Alexander Chernov"
+   ],
+   "doi": "10.1002/adfm.80285",
+   "keywords": [
+    "photodetector",
+    "photovoltage"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Shape‐Programmable and Recyclable Thin‐Film Electronics on Epoxy Covalent Adaptable Network Substrates",
+   "link": "https://doi.org/10.1002/adfm.80404",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "ABSTRACT Flexible electronics increasingly require substrates that are not only mechanically robust and process‐compatible, but also recyclable and programmable into application‐specific shapes. However, substrate recyclability and post‐fabrication shape programmability seldom coexist, as conventional thermosetting polymers, including epoxies, are difficult to depolymerize and cannot be readily reprogrammed into new permanent geometries. An epoxy‐based covalent adaptable network (E‐CAN) substrate addresses this longstanding limitation by combining thermal reprocessability, chemical recyclability, and shape morphing with fixation via dynamic covalent bond exchange, while preserving standard thin‐film processability. Using this substrate, thin‐film electronic devices are fabricated in a planar state and subsequently heat‐programmed into target curvatures, effectively decoupling microfabrication from final device curvatures. On this platform, In 2 O 3 (n‐channel) and Se‐Te/TeO x (p‐channel) transistors exhibit average field‐effect mobilities of ∼19 and ∼8 cm 2 V −1 s −1 , respectively, enabling complementary logic operation under bending. Furthermore, a six‐transistor static random‐access memory cell is demonstrated, exhibiting write‐and‐hold operation on the shape‐reconfigurable substrates. Finally, chemical recycling via depolymerization and reincorporation enables reuse of the recovered fraction while largely preserving substrate characteristics at controlled recycled contents. By uniting programmable shaping, thin‐film device compatibility and material circularity, E‐CAN provides a material platform toward more sustainable, free‐form electronics.",
+   "authors": [
+    "Jihun Noh",
+    "Gyeong Hwan Choi",
+    "Jae Hyeok Lee",
+    "Jeong‐Min Seo",
+    "Jaehoon Lee",
+    "Seongmo Kang",
+    "Jae Hong Park",
+    "Sungjoo Lee",
+    "Chae Bin Kim",
+    "Boseok Kang"
+   ],
+   "doi": "10.1002/adfm.80404",
+   "keywords": [
+    "flexible electronic"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Interface‐Mediated Stochastic Switching and Reservoir Dynamics in SWIR Organic Photodetectors",
+   "link": "https://doi.org/10.1002/adfm.80377",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "ABSTRACT Neuromorphic information processing requires different physical dynamics depending on network architecture and computational tasks. Intrinsic photocarrier dynamics as functional computational states provide a new direction for integrating optical sensing with neuromorphic information processing. Here, we present an organic photodetector based on TQ‐3T:Y6 designed to feature its intrinsic carrier dynamics as temporal analog states and stochastic firing responses. Asymmetric carrier transport, complementary optical absorption and poor hole extraction are proposed to produce nonequilibrium carrier distributions whose electrical response is selected by the operating bias and adjusted by illumination wavelength. Under low‐bias operation, repeated optical inputs generate pulse‐history‐dependent current states with wavelength‐dependent fading‐memory characteristics. At higher bias, the same photoactive junction exhibits probabilistic transitions between electrically distinguishable current states, enabling stochastic spike generation. The temporal states were applied to reservoir‐based chest x‐ray classification, yielding an area under the receiver‐operating‐characteristic curve of 0.893 and a pneumonia sensitivity of 94.6%. The measured stochastic spike sequences were used for spiking‐neural‐network‐based image classification and maintained a mean accuracy of 70% under strong Gaussian noise at σ = 0.5, 7.2 percentage points higher than the software‐based deterministic network. These results demonstrate the use of bulk‐heterojunction carrier dynamics for sequence‐dependent analog encoding and noise‐tolerant stochastic spike processing within organic photodetectors.",
+   "authors": [
+    "Taehyun Park",
+    "Matilde Brunetta",
+    "Won Woo Lee",
+    "Hocheon Yoo",
+    "Nicola Gasparini"
+   ],
+   "doi": "10.1002/adfm.80377",
+   "keywords": [
+    "neuromorphic",
+    "photodetector"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Overcoming Lattice Mismatch: A General Strategy for Epitaxial Growth of Upconversion/Perovskite Core‐Shell Nanoparticles",
+   "link": "https://doi.org/10.1002/adfm.80402",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "ABSTRACT Combining upconversion nanoparticles (UCNPs) with metal halide perovskites (MHPs) into core‐shell heterostructures offers an attractive route to design multifunctional luminescent materials, yet their large lattice mismatch and different growth kinetics pose significant synthetic challenges. Here we report a general thermodynamics‐dominated growth strategy that overcomes lattice mismatch and permits the epitaxial growth of MHP shells on hexagonal NaYF 4 :Ln UCNPs, irrespective of crystal symmetry. We demonstrate the synthesis of high‐quality NaYF 4 :Ln/Cs 3 Bi 2 I 9 (hexagonal/hexagonal), NaYF 4 :Ln/Cs 2 AgBiBr 6 (hexagonal/cubic), and NaYF 4 :Ln/CsPbBr 3 (hexagonal/orthorhombic) core‐shell NPs with well‐defined heterointerface. The resulting core‐shell NPs exhibit an unusual energy‐recycling mechanism. Under 980 nm excitation, the energy is transferred from lanthanide ions (Ln 3+ ) to the MHPs shell via Förster resonance energy transfer and subsequently back‐transferred to Ln 3+ , thereby modulating the upconversion luminescence. This work establishes a universal synthetic route to high‐quality UCNP/MHP core‐shell heterostructures and reveals a bidirectional energy transfer mechanism that may guide the design of tunable luminescent materials.",
+   "authors": [
+    "Yaxin Li",
+    "Fen Li",
+    "Yao Gao",
+    "Wanying Zhang",
+    "Keqiang Chen",
+    "Guogang Li"
+   ],
+   "doi": "10.1002/adfm.80402",
+   "keywords": [
+    "halide perovskite",
+    "metal halide",
+    "metal halide perovskite",
+    "perovskite",
+    "upconversion"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "In Situ Polymerization Enables Flexible Polycrystalline Perovskite X‐Ray Detectors With Tailored Mechanical and Electrical Properties",
+   "link": "https://doi.org/10.1002/adfm.80410",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-22",
+   "abstract": "ABSTRACT Flexible metal halide perovskite (MHP) x‐ray detectors promise conformal radiation sensing. However, current flexible detectors fabricated through solution‐mediated MHP–polymer integration require polymers compatible with perovskite precursor solvents, limiting the choices available for mechanical reinforcement and defect passivation. Here, we form poly(DL‐α‐lipoic acid) [poly(DLA)] directly within polycrystalline perovskite wafers through in situ polymerization of DLA monomer during all‐solid‐state hydraulic consolidation, relaxing the polymer–solvent compatibility requirements of conventional solution‐based processing. At 16.7 wt.%, this poly(DLA) network forms a compliant scaffold, yielding a free‐standing flexible wafer with a sensitivity of 1520 µC Gy −1 cm −2 at 75 V mm −1 , stable over 1000 bending cycles. The stable angular response of the flexible detector further highlights its potential for wearable radiation monitoring. Beyond flexibility, the poly(DLA) loading can also be tuned for higher x‐ray detection performance: at 0.2 wt.%, the resulting rigid wafer reaches 14700 µC Gy −1 cm −2 at only 11.25 V mm −1 . In both cases, disulfide S and C═O coordinate undercoordinated Pb 2+ while ─COOH forms hydrogen bonds, resulting in reduced defect‐induced recombination and ion migration, which contribute to the high sensitivity. These results establish an all‐solid‐state platform for flexible detectors and rigid wafers via one tunable strategy.",
+   "authors": [
+    "Chengyuan Xiao",
+    "Yanju Wang",
+    "Haisen Liu",
+    "Taoran Wang",
+    "Avinash Kumar",
+    "Francesco Maddalena",
+    "Jason Soon Chye Koay",
+    "Mingwei He",
+    "Munho Kim",
+    "Sujit Kumar Sahoo",
+    "Xueqiong Su",
+    "Yuzhuo Zhang",
+    "Cuong Dang"
+   ],
+   "doi": "10.1002/adfm.80410",
+   "keywords": [
+    "defect passivation",
+    "halide perovskite",
+    "ion migration",
+    "metal halide",
+    "metal halide perovskite",
+    "perovskite",
+    "x-ray detection",
+    "x-ray detector"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
   {
    "title": "Ultrasonic Spray-Coated Surfactant-Free (6,5) Carbon Nanotube Films from Aqueous Suspensions for Near-Infrared OLED Applications",
    "link": "https://doi.org/10.1021/acsami.6c22157",
@@ -28,6 +455,50 @@
    "doi": "10.1021/acsami.6c22157",
    "keywords": [
     "charge transport"
+   ],
+   "type": "article",
+   "oa_type": "article"
+  },
+  {
+   "title": "On the Correlation between Charge Transfer Character and Excitonic Dipole Moment and Polarizability in Organic Photovoltaic Materials",
+   "link": "https://doi.org/10.1021/acsami.6c21524",
+   "journal": "ACS Applied Materials & Interfaces",
+   "publisher": "ACS",
+   "date": "2026-12-22",
+   "abstract": "Abstract Recent developments of organic photovoltaic cells (OPVs) utilizing small-molecule non-fullerene acceptors have led to remarkable improvements in power conversion efficiency. These advances have renewed interest in understanding the structure-dependent electronic properties in organic semiconductors. In this study, we investigated the excitonic properties of a series of representative organic photovoltaic materials with varying degrees of charge transfer (CT) character using electroabsorption (EA) spectroscopy. In contrast to the previous assumption, we found that materials with strong CT character were not primarily due to a large increase in dipole moment (Δμ) upon photoexcitation but rather stemmed from a small exciton polarizability change (Δp). We found that such a correlation between the CT character and the EA-derived Δμ and Δp can be well described by considering the delocalization of the electron and hole orbitals between the ground and excited states. A large increase in exciton polarizability would eventually increase the orbital overlap and likelihood of exciton recombination. This work offers new insight into the correlation between the EA-derived microscopic parameters and CT character in organic semiconductors, providing valuable guidance for the molecular design of efficient organic semiconductors.",
+   "authors": [
+    "Taili Liu",
+    "Shanchao Ouyang",
+    "Sudhi Mahadevan",
+    "Sai-Wing Tsang"
+   ],
+   "doi": "10.1021/acsami.6c21524",
+   "keywords": [
+    "organic semiconductor",
+    "photovoltaic"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Defect Engineering of Semiconductors Followed by Single-Atom Anchoring to Accelerate Electron Extraction and Transfer for Enhancing Photoelectrochemical Performance",
+   "link": "https://doi.org/10.1021/acsami.6c23828",
+   "journal": "ACS Applied Materials & Interfaces",
+   "publisher": "ACS",
+   "date": "2026-12-22",
+   "abstract": "Abstract The photoelectrochemical (PEC) performance of photoactive materials depends on their kinetic behaviors and the lifetime of photogenerated electrons. To thoroughly improve the performance, we design an Ohmic junction composed of silver single atoms and clusters (AgSA+C) and n-type ultrathin FePS3 nanosheets featuring sulfur vacancies (n-SV-FPS NSs), in which AgSA+C serves as an efficient interfacial electron sink to accelerate photogenerated electron extraction and interface electron transfer, and SV can induce tensile strain to transform the semiconductor from p-type to n-type to significantly prolong the lifetime of photogenerated electrons and thus increasing electron concentration. These functions increase the internal electric field and photocurrent of AgSA+C/n-SV-FPS NSs by 21.6 and 143.6 times compared to bulk FPS, respectively, and also markedly enhance the PEC performance and the ability to produce reactive oxygen species. As a proof of practical applications, a AgSA+C/n-SV-FPS NS-based PEC biosensor for Escherichia coli with a detection limit of 2.14 CFU mL−1 under 410 nm irradiation and a powerful protocol for inactivation of Escherichia coli with ∼6.0 log reduction within 15 min under Xe lamp irradiation of 300 W are demonstrated. This work emphasizes the feasibility of defect engineering in optimizing charge dynamic behavior at the photoactive materials/cocatalyst interface and also expands the PEC applications.",
+   "authors": [
+    "Si Zhang",
+    "Guijun Li",
+    "Shuai Luo",
+    "Mengjiao Li",
+    "Jiahui Sun",
+    "Huangxian Ju"
+   ],
+   "doi": "10.1021/acsami.6c23828",
+   "keywords": [
+    "biosensor",
+    "photoelectrochemical"
    ],
    "type": "article",
    "oa_type_tried": 1
@@ -57,7 +528,7 @@
     "trap density"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Efficient Surface and Bulk Defect Passivation Using a Mixed Ligand Exchange in NaBiS 2 Nanocrystal Solar Cells",
@@ -84,7 +555,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Solution‐Processed 2D MoSe 2 Multi‐Bit Memristors for Energy‐Efficient Neuromorphic Computing",
@@ -105,7 +576,7 @@
     "resistive switching"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Label-free optical differentiation of single diffusing amino acids at picomolar concentrations",
@@ -113,7 +584,7 @@
    "journal": "Nature Nanotechnology",
    "publisher": "Nature",
    "date": "2026-12-21",
-   "abstract": "Fibre Fabry–Perot microcavities enable label-free discrimination of diffusing single amino acids, including glycine, in a rolling detection window, with characteristic neuromorphic transmission bursts.",
+   "abstract": "Direct identification of single amino acids is a major goal for next-generation single-molecule protein sequencing. Here we show that locked high-finesse fibre-based Fabry–Pérot microcavities enable label-free detection at the single-amino-acid limit, including glycine. By exploiting enhanced light–matter interactions and tunable cavity sensitivity, we demonstrate that distinct amino acids be differentially detected, arising from molecule-specific optical and thermal perturbations, enabling their discrimination at picomolar concentrations in solution. Post-translationally modified residues can also be differentiated from unmodified residues. Single-molecule detection events manifest as characteristic neuromorphic transmission bursts that are reproduced by a model incorporating nonlinear optical–thermal cavity dynamics. The ability to detect and distinguish unlabelled amino acids in solution, combined with compatibility with processive protein degradation workflows, positions fibre Fabry–Pérot microcavities as a promising photonic architecture for single-molecule peptide and protein sequencing.",
    "authors": [
     "Julia K. Rasch",
     "Anna L. Clayborn",
@@ -137,8 +608,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
@@ -177,8 +647,8 @@
     "wide bandgap"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "ab_tried": 2,
+   "oa_type": "article"
   },
   {
    "title": "A fully integrated memristor compute-in-memory for parallel retrieval augmentation in large language models",
@@ -215,8 +685,8 @@
     "memristor"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "ab_tried": 2,
+   "oa_type": "article"
   },
   {
    "title": "Custom-synthesized corannulene supramolecular dimer as a multifunctional interlayer for scalable n-i-p perovskite solar modules",
@@ -224,7 +694,7 @@
    "journal": "Nature Communications",
    "publisher": "Nature",
    "date": "2026-12-21",
-   "abstract": "",
+   "abstract": "Defects and mass transport (ion migration and moisture ingress) at the perovskite/hole transport layer interface limit the efficiency and operational stability of n-i-p perovskite solar cells (PSCs). We developed Cor-PPCDPA, a carbazole-functionalized corannulene derivative capable of forming supramolecular dimers, and employed it as an upper interfacial modification layer on the perovskite. This yields a multifunctional modification layer that effectively passivates interface defects and enhances hole extraction, delivering an impressive device efficiency of 26.92% (certified 26.63%). Meanwhile, this supramolecular material exhibits excellent scalability, enabling an efficiency of 21.16% in a 30 × 30 cm 2 module. Crucially, the modification layer effectively suppresses mass transport process at the interface, allowing unencapsulated devices to retain 96% and over 98% of their initial efficiency after 1,200 hours of aging under ISOS-L-1I and ISOS-D-1 (60% relative humidity) procedures, respectively. This study highlights supramolecular engineering as an effective strategy for constructing multifunctional interlayers in scalable PSCs. Jiefeng Luo, Chao Wang, Enlong Hou, and Hui Zhang contributed equally to this work.",
    "authors": [
     "Jiefeng Luo",
     "Chao Wang",
@@ -247,8 +717,7 @@
     "solar module"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Phase transformation for spin-coated epitaxial tin perovskite light-emitting diodes",
@@ -256,7 +725,7 @@
    "journal": "Nature Communications",
    "publisher": "Nature",
    "date": "2026-12-21",
-   "abstract": "",
+   "abstract": "Solution-processed tin perovskite near-infrared (NIR) light-emitting diodes (LEDs) based on three-dimensional (3D)/two-dimensional (2D) epitaxial heterostructures hold great promise for sustainable optoelectronics. However, the mechanisms governing the formation of high-quality spin-coated epitaxial heterostructures have remained elusive. Here, we reveal that the key lies in driving the complete conversion of a bottom-residing metastable intermediate phase into well-defined 2D perovskites, which subsequently align epitaxially with the overlying 3D matrix. Controlling this phase transformation through carboxyl-rich molecular additives yields tin perovskite NIR LEDs with a record peak external quantum efficiency of 17.1% and a maximum radiance of 127 W sr −1 m −2 . These findings establish controlled phase transformation as a key strategy for realizing high-quality spin-coated epitaxial heterostructures and high-performance lead-free perovskite LEDs.",
    "authors": [
     "Hao Min",
     "Chunyang Miao",
@@ -282,8 +751,7 @@
     "perovskite"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Size and ligand–engineered synthesis unlocks bright infrared luminescence in Yb/Er co-doped perovskite nanocrystals",
@@ -291,7 +759,7 @@
    "journal": "Nature Communications",
    "publisher": "Nature",
    "date": "2026-12-21",
-   "abstract": "",
+   "abstract": "Ytterbium/erbium-doped perovskite nanocrystals are promising infrared emitters for optical communications, but inefficient dopant incorporation and surface quenching limit their performance. Here we reveal how nanocrystal growth and ligand chemistry jointly govern lanthanide incorporation and emission. Accelerated crystal growth produces larger nanocrystals with enhanced dopant incorporation and reduced surface quenching, while density functional theory identifies ligand geometries enabling strong surface binding. Combining these principles through an in-situ ligand-exchange strategy and Bayesian optimization yields a photoluminescence quantum yield of 48 ± 1% at the 1.54 μm telecommunications wavelength, the highest reported for colloidal perovskite nanocrystals. Spectroscopic measurements and theoretical calculations further reveal enhanced Yb→Er energy transfer and energetically favorable dopant configurations around lead vacancies. The resulting nanocrystals exhibit robust colloidal, photochemical and thermal stability. These findings establish coupled size and surface-chemistry design principles for efficient lanthanide incorporation and infrared emission in perovskite nanocrystals.",
    "authors": [
     "Yao Jing",
     "Mei Zheng",
@@ -311,8 +779,7 @@
     "perovskite"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Heterodimerized Acceptors Enable Stable Organic Solar Cells Beyond 20% Efficiency",
@@ -336,7 +803,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Unveiling the Complex Structure of NU-88: A Crystalline Zeolite Framework with Several Modes of Intrinsic Structural Disorder",
@@ -361,7 +828,7 @@
     "nanocrystal"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Excited-State Bond Activation Enables NO Release from a Persistent N-Heterocyclic Carbene Nitric Oxide Radical",
@@ -387,7 +854,7 @@
     "photoluminescence"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Design Rules for Ultraviolet-C-Stable Organic Photovoltaic Active Layers: Predictive Modeling Points to Non-Fused Ring Electron Acceptors",
@@ -424,7 +891,7 @@
     "photovoltaic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "A Workflow to Assess Thermally Driven Degradation in Co-Evaporated Perovskite Solar Cells",
@@ -451,8 +918,8 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "ab_tried": 2,
+   "oa_type": "article"
   },
   {
    "title": "High‐Entropy Engineering Modulates Fe Spin‐State Reconstruction and Accelerates Oxygen Reduction Reaction in Cobalt‐Free Perovskite Cathodes for Solid Oxide Fuel Cells",
@@ -473,7 +940,7 @@
     "perovskite"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Aqueous Synthesis of 0D Hybrid Copper Halides: In Situ TPU Encapsulation Toward Stable Blue‐Light‐Pumped Single‐Component WLED and X‐Ray Imaging",
@@ -501,7 +968,7 @@
     "x-ray imaging"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Unexpected Thickness Dependence of Reverse Dark Current in Organic Photodetectors: A Path to Enhanced Specific Detectivity",
@@ -527,7 +994,7 @@
     "photodetector"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Unraveling the Roles of Shallow, Deep, and Auger Trapping in Charge Carrier Recombination in Triple‐Cation Perovskites",
@@ -560,7 +1027,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Capillary-Assisted Deposition Enables Scalable Self-Assembled Monolayers for Perovskite Photovoltaics",
@@ -585,7 +1052,7 @@
     "wide bandgap"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Dual-Band Biomimetic Optical Tactile Sensing System Based on Triboelectrification-Induced Electroluminescence for Material Recognition",
@@ -656,7 +1123,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Engineering Proton Relaxation Dynamics in a Metal−Organic Framework for Humidity-Tunable Temporal Responses in Neuromorphic Systems",
@@ -677,7 +1144,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "High-Temperature Annealing Enables Composition-Tolerance in CsPbBr3 Perovskite Solar Cells",
@@ -701,7 +1168,7 @@
     "wide bandgap"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "An Electrochemical Graphene Oxide Neuromorphic Device for In-Sensor Classification of Neuroactive Molecules",
@@ -725,7 +1192,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Eutectic Mixtures of Inorganic and Organic Adamantane‐Type Compounds With Strongly Nonlinear Optical Properties (Small 71/2026)",
@@ -1477,7 +1944,7 @@
     "biosensor"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
@@ -1672,7 +2139,7 @@
     "wide bandgap"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
@@ -2386,7 +2853,7 @@
     "piezoelectric"
    ],
    "type": "comment",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "erratum"
   },
   {
@@ -2428,7 +2895,7 @@
     "tandem"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -2540,7 +3007,7 @@
     "perovskite"
    ],
    "type": "review",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -4460,7 +4927,7 @@
    "oa_type": "article"
   },
   {
-   "title": "Multisite Molecular Passivation and Energy-Level Regulation for Efficient and Stable Inverted Perovskite Solar Cells",
+   "title": "Multisite molecular passivation and energy-level regulation for efficient and stable inverted perovskite solar cells",
    "link": "https://doi.org/10.1039/d6el00206d",
    "journal": "EES Solar",
    "publisher": "RSC",
@@ -4468,7 +4935,7 @@
    "abstract": "Surface defects and unfavorable interfacial energetics at the perovskite/charge transport layer interface continue to pose significant challenge to both the power conversion efficiency (PCE) and long-term operational stability of inverted...",
    "authors": [
     "Renxuan Wang",
-    "JiaFan Zhang",
+    "Jiafan Zhang",
     "Yanyan Li",
     "Haoyi Zhang",
     "Xin Chen",
@@ -4477,8 +4944,8 @@
     "Jingru Zhang",
     "Yucheng Liu",
     "Kui Zhao",
-    "Shengzhong Frank Liu",
-    "feng jiangshan"
+    "Shengzhong (Frank) Liu",
+    "Jiangshan Feng"
    ],
    "doi": "10.1039/d6el00206d",
    "keywords": [
@@ -6746,12 +7213,12 @@
    "oa_type": "article"
   },
   {
-   "title": "Diffusion-Limited or Dissociation-Limited Charge Generation in Organic Solar Cells. Part 1: A Combined Diffusion-Dissociation Rate-Equation Model for Charge Generation in Phase-Separated Donor-Acceptor Blends",
+   "title": "Diffusion-limited or dissociation-limited charge generation in organic solar cells? I. A combined diffusion-dissociation rate-equation model for charge generation in phase-separated donor–acceptor blends",
    "link": "https://doi.org/10.1039/d6el00048g",
    "journal": "EES Solar",
    "publisher": "RSC",
    "date": "2026-12-11",
-   "abstract": "Over the past decade, the power conversion efficiency (PCE) of organic solar cells (OSCs) has been largely improved by the introduction of novel non-fullerene acceptors (NFAs). Further improvements in PCE...",
+   "abstract": "A unified diffusion–dissociation model reveals how domain size and exciton lifetime determine the driving force required for efficient charge generation. Smaller domains and longer-lived excitons enable efficient generation at reduced LE–CT offsets.",
    "authors": [
     "Phillip Teschner",
     "Atul Shukla",
@@ -13219,7 +13686,7 @@
   },
   {
    "title": "Quinoid‐Rich PEDOT:PSS‐Derived Laser‐Induced Graphene Enabling Monolithic Organic Electrochemical Transistors for Bioelectronics",
-   "link": "https://doi.org/10.1002/smtd.71272",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71272?af=R",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-12-01",
@@ -13968,7 +14435,7 @@
   },
   {
    "title": "A Conductive CNT:Organic Passivation Contact Enables >30%‐Efficient Two‐Terminal Perovskite/Carbon Nanotube‐Silicon Tandem Solar Cells",
-   "link": "https://doi.org/10.1002/aenm.71863",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71863?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-12-01",
@@ -20230,7 +20697,7 @@
   },
   {
    "title": "Rational Design of a Chiral Hybrid Ge(II) Halide With Giant Chiroptical Activity for Circularly Polarized Light Detection",
-   "link": "https://doi.org/10.1002/anie.1527204",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1527204?af=R",
    "journal": "Angewandte Chemie Int. Ed.",
    "publisher": "Wiley",
    "date": "2026-11-21",
@@ -20254,7 +20721,7 @@
   },
   {
    "title": "Surfactant‐Induced Morphology Reconstruction for High‐Performance Near‐Infrared Perovskite Light‐Emitting Diodes",
-   "link": "https://doi.org/10.1002/anie.2831686",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2831686?af=R",
    "journal": "Angewandte Chemie Int. Ed.",
    "publisher": "Wiley",
    "date": "2026-11-21",
@@ -20281,7 +20748,7 @@
   },
   {
    "title": "Short‐Range Molecular Ordering Enables Efficient and Stable Recombination Junction in Monolithic Perovskite/CIGS Tandem Solar Cells",
-   "link": "https://doi.org/10.1002/anie.6252293",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6252293?af=R",
    "journal": "Angewandte Chemie Int. Ed.",
    "publisher": "Wiley",
    "date": "2026-11-21",
@@ -20332,7 +20799,7 @@
   },
   {
    "title": "Covalent Organic Framework‐Templated Spatial Confinement of Self‐Assembled Monolayers for High‐Performance Perovskite Solar Cells",
-   "link": "https://doi.org/10.1002/anie.4657618",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4657618?af=R",
    "journal": "Angewandte Chemie Int. Ed.",
    "publisher": "Wiley",
    "date": "2026-11-21",
@@ -20361,7 +20828,7 @@
   },
   {
    "title": "Terminal Engineering Drives Compact π–π Stacking to Suppress Electron–Phonon Coupling in Narrow‐Bandgap Electron Acceptors",
-   "link": "https://doi.org/10.1002/anie.6881531",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6881531?af=R",
    "journal": "Angewandte Chemie Int. Ed.",
    "publisher": "Wiley",
    "date": "2026-11-21",
@@ -20385,7 +20852,7 @@
   },
   {
    "title": "Encapsulating Metal–Organic Cluster in Metal–Organic Framework Film for Tandem Amplifying Third‐Order Nonlinear Optics",
-   "link": "https://doi.org/10.1002/anie.2494697",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2494697?af=R",
    "journal": "Angewandte Chemie Int. Ed.",
    "publisher": "Wiley",
    "date": "2026-11-21",
@@ -20406,7 +20873,7 @@
   },
   {
    "title": "Molecular Regulation of Excited‐State Dynamics Enables Photochemically Stable Organic Semiconductors",
-   "link": "https://doi.org/10.1002/anie.6781097",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6781097?af=R",
    "journal": "Angewandte Chemie Int. Ed.",
    "publisher": "Wiley",
    "date": "2026-11-21",
@@ -20440,7 +20907,7 @@
   },
   {
    "title": "Tailored Mn Doping Enables Substantially Boosted Fluorescence Emission in 2D Hybrid Perovskite Ferroelectric Scintillator",
-   "link": "https://doi.org/10.1002/anie.1324292",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1324292?af=R",
    "journal": "Angewandte Chemie Int. Ed.",
    "publisher": "Wiley",
    "date": "2026-11-21",
@@ -34959,7 +35426,7 @@
   },
   {
    "title": "Reporting guidelines of stretchable solar cells toward standardized evaluation",
-   "link": "https://doi.org/10.1016/j.joule.2026.102715",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00399-5?rss=yes",
    "journal": "Joule",
    "publisher": "Cell",
    "date": "2026-10-29",
@@ -43301,7 +43768,7 @@
   },
   {
    "title": "A ferroelectric junction transistor memory made from switchable van der Waals p-n heterojunctions",
-   "link": "https://doi.org/10.1016/j.matt.2026.103032",
+   "link": "https://www.cell.com/matter/fulltext/S2590-2385(26)00395-4?rss=yes",
    "journal": "Matter",
    "publisher": "Cell",
    "date": "2026-10-15",
@@ -43482,7 +43949,7 @@
   },
   {
    "title": "The Manifestation of the Electrochemical Potential Gradient in the Kinetic Landscapes of Interfacial Electrochemistry",
-   "link": "https://doi.org/10.1002/anie.6521153",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6521153?af=R",
    "journal": "Angewandte Chemie Int. Ed.",
    "publisher": "Wiley",
    "date": "2026-10-15",
@@ -49849,7 +50316,7 @@
   },
   {
    "title": "Gate-tunable electroluminescence at an organic-crystal/MoS2 interface",
-   "link": "https://doi.org/10.1016/j.matt.2026.103046",
+   "link": "https://www.cell.com/matter/fulltext/S2590-2385(26)00409-1?rss=yes",
    "journal": "Matter",
    "publisher": "Cell",
    "date": "2026-10-06",
@@ -93054,7 +93521,7 @@
   },
   {
    "title": "Supramolecular coordination homogenizes multi-cation wide-band-gap perovskites for high-voltage all-perovskite tandem solar cells",
-   "link": "https://doi.org/10.1016/j.joule.2026.102637",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00321-1?rss=yes",
    "journal": "Joule",
    "publisher": "Cell",
    "date": "2026-08-14",
@@ -102184,7 +102651,7 @@
   },
   {
    "title": "Interfacial charge transfer acceleration and thermal stress release for high-performance perovskite/silicon tandem solar cells",
-   "link": "https://doi.org/10.1016/j.joule.2026.102597",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00281-3?rss=yes",
    "journal": "Joule",
    "publisher": "Cell",
    "date": "2026-08-03",
@@ -118486,7 +118953,7 @@
   },
   {
    "title": "Electrochemical reactions under reverse bias create additional mobile ions that enable hole tunneling in metal halide perovskite diodes",
-   "link": "https://doi.org/10.1016/j.joule.2026.102577",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00261-8?rss=yes",
    "journal": "Joule",
    "publisher": "Cell",
    "date": "2026-07-14",
@@ -118520,7 +118987,7 @@
   },
   {
    "title": "Site-dominant quantum-cutting nanocrystals enable silicon photovoltaics exceeding 100% external quantum efficiency",
-   "link": "https://doi.org/10.1016/j.joule.2026.102578",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00262-X?rss=yes",
    "journal": "Joule",
    "publisher": "Cell",
    "date": "2026-07-14",
@@ -122599,7 +123066,7 @@
   },
   {
    "title": "In situ growth and crystal monitoring for high-efficiency vacuum-deposited perovskite-based solar cells",
-   "link": "https://doi.org/10.1016/j.joule.2026.102576",
+   "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00260-6?rss=yes",
    "journal": "Joule",
    "publisher": "Cell",
    "date": "2026-07-09",
