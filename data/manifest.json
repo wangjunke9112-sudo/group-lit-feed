@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24 02:38 UTC",
- "count": 68657,
+ "generated": "2026-12-25 02:35 UTC",
+ "count": 68689,
  "years": [
   "2026",
   "2025",
@@ -22,7 +22,7 @@
   "2009"
  ],
  "year_counts": {
-  "2026": 8743,
+  "2026": 8775,
   "2025": 8036,
   "2024": 7234,
   "2023": 5978,
@@ -51,16 +51,16 @@
   },
   {
    "journal": "Nature Energy",
-   "found": 8,
-   "kept": 3,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nenergy.rss",
    "note": null
   },
   {
    "journal": "Nature Materials",
-   "found": 8,
-   "kept": 2,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nmat.rss",
    "note": null
   },
   {
@@ -72,9 +72,9 @@
   },
   {
    "journal": "Nature Synthesis",
-   "found": 8,
+   "found": 0,
    "kept": 0,
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/natsynth.rss",
    "note": null
   },
   {
@@ -86,16 +86,16 @@
   },
   {
    "journal": "Nature Photonics",
-   "found": 8,
-   "kept": 2,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nphoton.rss",
    "note": null
   },
   {
    "journal": "Nature Nanotechnology",
-   "found": 8,
-   "kept": 1,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nnano.rss",
    "note": null
   },
   {
@@ -107,9 +107,9 @@
   },
   {
    "journal": "Nature Electronics",
-   "found": 8,
-   "kept": 1,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/natelectron.rss",
    "note": null
   },
   {
@@ -121,23 +121,23 @@
   },
   {
    "journal": "Nature Reviews Materials",
-   "found": 8,
-   "kept": 2,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/natrevmats.rss",
    "note": null
   },
   {
    "journal": "Nature Reviews Methods Primers",
-   "found": 8,
+   "found": 0,
    "kept": 0,
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nrmp.rss",
    "note": null
   },
   {
    "journal": "Nature Physics",
-   "found": 8,
+   "found": 0,
    "kept": 0,
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nphys.rss",
    "note": null
   },
   {
@@ -149,17 +149,17 @@
   },
   {
    "journal": "Nature Sensors",
-   "found": 8,
+   "found": 0,
    "kept": 0,
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/natsensors.rss",
    "note": null
   },
   {
    "journal": "Journal of the American Chemical Society",
-   "found": 12,
-   "kept": 12,
+   "found": 10,
+   "kept": 10,
    "error": null,
-   "note": "RSS failed; Crossref fallback recovered 12 relevant paper(s)"
+   "note": "RSS failed; Crossref fallback recovered 10 relevant paper(s)"
   },
   {
    "journal": "Chemical Reviews",
@@ -184,22 +184,22 @@
   },
   {
    "journal": "ACS Applied Materials & Interfaces",
-   "found": 21,
-   "kept": 21,
+   "found": 22,
+   "kept": 22,
    "error": null,
-   "note": "RSS failed; Crossref fallback recovered 21 relevant paper(s)"
+   "note": "RSS failed; Crossref fallback recovered 22 relevant paper(s)"
   },
   {
    "journal": "Chemical Society Reviews",
    "found": 5,
-   "kept": 0,
+   "kept": 1,
    "error": null,
    "note": null
   },
   {
    "journal": "Energy & Environmental Science",
-   "found": 3,
-   "kept": 1,
+   "found": 4,
+   "kept": 2,
    "error": null,
    "note": null
   },
@@ -212,36 +212,36 @@
   },
   {
    "journal": "Advanced Materials",
-   "found": 352,
-   "kept": 89,
+   "found": 388,
+   "kept": 92,
    "error": null,
    "note": null
   },
   {
    "journal": "Advanced Energy Materials",
    "found": 174,
-   "kept": 47,
+   "kept": 46,
    "error": null,
    "note": null
   },
   {
    "journal": "Advanced Functional Materials",
    "found": 380,
-   "kept": 93,
+   "kept": 96,
    "error": null,
    "note": null
   },
   {
    "journal": "Angewandte Chemie Int. Ed.",
    "found": 146,
-   "kept": 18,
+   "kept": 19,
    "error": null,
    "note": null
   },
   {
    "journal": "Small",
-   "found": 483,
-   "kept": 85,
+   "found": 557,
+   "kept": 110,
    "error": null,
    "note": null
   },
@@ -255,7 +255,7 @@
   {
    "journal": "Science",
    "found": 30,
-   "kept": 0,
+   "kept": 2,
    "error": null,
    "note": null
   },
