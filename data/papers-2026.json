@@ -1,7 +1,7 @@
 {
  "year": "2026",
- "count": 8775,
- "generated": "2026-12-25 02:35 UTC",
+ "count": 8780,
+ "generated": "2026-12-25 08:07 UTC",
  "papers": [
   {
    "title": "Trace Oxygen‐Assisted Growth of Multilayer Twisted WSe 2 Moiré Superlattices and Its Weakened Interlayer Coupling",
@@ -34,7 +34,7 @@
     "photoluminescence"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Band Engineering via Iodine Doping Enables Self‐Powered Blue to Near‐Infrared COF Photodetectors",
@@ -61,7 +61,7 @@
     "photodetector"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Realizing Dual‐Mode Memristor Based on Ni 0.8 Fe 0.2 ‐ BaTiO 3 / BaTiO 3 /Ni 0.8 Fe 0.2 ‐ BaTiO 3 Tri‐Layer Vertically Aligned Nanocomposites",
@@ -101,7 +101,7 @@
     "resistive switching"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Highly Crystalline Bottom‐Layer Template Strategy for High‐Performance Quaternary Bilayer Bulk Heterojunction Organic Solar Cells",
@@ -129,7 +129,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Atomic Structure of Grain Boundaries, Dislocations and Associated Strain in Templated Co‐Evaporated Photoactive Halide Perovskites",
@@ -157,7 +157,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "preprint"
   },
   {
    "title": "Photoelectromechanical Coupling in 2D Hybrid Perovskite/P(VDF‐TrFE) Nanocomposites Creates Superior Light‐Boosted Mechanical Energy Harvesting",
@@ -184,7 +184,7 @@
     "piezoelectric"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Site‐Selective Fluorination Modulates Conformational Lock Regimes and Ionic‐Electronic Coupling in Glycolated Polythiophenes",
@@ -205,7 +205,7 @@
     "organic semiconductor"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Gradual Aggregation of Non‐Fullerene Acceptors Toward Ordered π–π Stacking Prolongs Photogenerated Exciton Lifetimes for High‐Efficiency Organic Solar Cells",
@@ -234,7 +234,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
@@ -263,7 +263,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Engineered proteins grow minerals",
@@ -280,9 +280,9 @@
    "keywords": [
     "nanocrystal"
    ],
-   "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "type": "comment",
+   "ab_tried": 2,
+   "oa_type": "editorial"
   },
   {
    "title": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
@@ -334,7 +334,7 @@
     "perovskite"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Where is solar heading? silicon versus perovskite",
@@ -342,20 +342,20 @@
    "journal": "Energy & Environmental Science",
    "publisher": "RSC",
    "date": "2026-12-24",
-   "abstract": "Silicon solar cells are rapidly changing the way electricity is being generated globally, with Pb-halide perovskite cells emerging as an option for further reducing costs. Associated issues and other options for future solar technology are discussed.",
+   "abstract": "Silicon solar cells are rapidly changing the way that global electricity is being generated, with an increasing number of countries now using solar to generate over 20% of their total electricity supply. This transition is being driven by rapidly reducing cell costs due to increased manufacturing volume and equipment throughput, by more streamlined processing and by ongoing improvements to energy conversion efficiency. With silicon conversion efficiency now approaching fundamental limits, options for further efficiency improvements are being actively explored. The rapid emergence of Pb-halide perovskite cells over the last 15 years has provided the most promising option. By stacking a perovskite cell atop silicon, the perovskite cell converts visible and ultraviolet wavelengths more efficiently than silicon, while passing longer red and near-infrared wavelengths through to the silicon cell. This approach boosts the highest laboratory conversion efficiency from 28.3% for silicon alone to 35.5% in combination, over 25% relative gain. Commercial uptake of this approach is presently constrained by the much poorer stability of perovskite cells compared to silicon. These issues and other possible options for the future in terms of up- and down-conversion and alternatives to perovskites are explored in the text.",
    "authors": [
     "Martin A. Green",
     "Jessica Yajie Jiang"
    ],
    "doi": "10.1039/d6ee07768d",
    "keywords": [
+    "down-conversion",
     "halide perovskite",
     "perovskite",
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Para ‐N–π–N‐Directed Dual B─N Covalent Locking Strategy for Multiple Resonance Emitter Enables Efficient and Narrowband Pure‐Green Electroluminescence",
@@ -379,7 +379,7 @@
     "photoluminescence"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Photochemical Synthesis of Desymmetrized Chiral Macrocycles via Aqueous Folding‐to‐Locking Preorganization",
@@ -404,7 +404,7 @@
     "circularly polarized luminescence"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Extrinsic–Intrinsic Chirality Coupling Enables Hierarchical Chirality Transfer and Chiroptical Response Amplification in Photoswitches",
@@ -429,7 +429,7 @@
     "chiroptical"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Chirality‐Adaptive Hexaphenylbenzene‐Based Cage for Conformation‐Resolved Chiroptical Sensing and Real Time Monitoring of Tryptophan Peptide Hydrolysis in Water",
@@ -454,7 +454,7 @@
     "chiroptical"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Backbone Sequence Regularity in Conjugated Terpolymers Governs Electrochemical Transistor Performance and Synaptic Plasticity",
@@ -478,7 +478,7 @@
     "neuromorphic"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Prolonged Hot‐Carrier Relaxation by Nd‐Doping in CsPbBr 3 Perovskite for Enhanced CO 2 Reduction",
@@ -505,7 +505,7 @@
     "quantum dot"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Framework‐Programmed Donor–Acceptor Distance Engineering Enables Multichannel Triplet Harvesting for Efficient X‐Ray Scintillation",
@@ -532,7 +532,7 @@
     "x-ray imaging"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Single‐Crystal‐to‐Single‐Crystal Asymmetric Photodimerization in Zero‐Dimensional Hybrid Metal Halides With Enhanced Circularly Polarized Luminescence",
@@ -553,6 +553,89 @@
     "circularly polarized luminescence",
     "metal halide",
     "plqy"
+   ],
+   "type": "article",
+   "oa_type": "article"
+  },
+  {
+   "title": "Emissive‐State Energetics and Surface Structural Reorganization Govern Energy Dissipation in Atomically Precise C‐Centered Au(I)–Ag(I) Nanoclusters",
+   "link": "https://doi.org/10.1002/anie-26-26196",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-12-24",
+   "abstract": "ABSTRACT Atomically precise metal nanoclusters are visible‐to‐near‐infrared emitters; however, it remains unclear how their surface structures control energy dissipation in the excited state and, consequently, determine emission efficiency. Here, we investigate C‐centered Au I 6 Ag I n clusters ( n = 2–4) sharing a common CAu I 6 core but differing in surface Ag coverage and N‐heterocyclic carbene (NHC)‐metal chelation motifs. Combining steady‐state and time‐resolved spectroscopy, temperature‐dependent measurements, and density functional theory (DFT) calculations, we find similar picosecond state‐conversion dynamics in all three clusters and attribute the differences in emission efficiency mainly to subsequent nonradiative relaxation. First, increasing Ag coverage lowers the emissive‐state energy, slowing radiative decay and accelerating nonradiative relaxation, establishing a rate balance constrained by the energy gap. Second, the rigidity of the NHC‐metal chelation shell modulates excited‐state structural reorganization and electron‐vibration coupling, governing additional vibrational dissipation after emissive‐state population. For Au I 6 Ag I 3 , which has the most flexible chelation shell, the photoluminescence quantum yield (PLQY) rises from 2.4% in solution to 61.5% in a poly(methyl methacrylate) (PMMA) film. These results establish a relationship between the decay‐rate balance and both emission energy and shell‐dependent vibrational dissipation, identifying coordination‐shell constraint as a design strategy for efficient cluster emission.",
+   "authors": [
+    "Rui Zhao",
+    "Zheng Wei",
+    "Pei Zhao",
+    "Linlin Zeng",
+    "Xiao‐Li Pei",
+    "Hitoshi Ube",
+    "Takafumi Shiraogawa",
+    "Zhen Lei",
+    "Masahiro Ehara",
+    "Mitsuhiko Shionoya",
+    "Meng Zhou"
+   ],
+   "doi": "10.1002/anie-26-26196",
+   "keywords": [
+    "photoluminescence",
+    "photoluminescence quantum yield",
+    "plqy"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Interfacial Orbital Coupling Promotes Exciton Dissociation in Heterogeneous–Homogeneous Systems for Photocatalytic CO 2 Reduction",
+   "link": "https://doi.org/10.1002/anie-26-26436",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-12-24",
+   "abstract": "ABSTRACT Hybrid photocatalytic systems comprising heterogeneous organic semiconductors and homogeneous molecular catalysts combine efficient light harvesting with selective catalysis, but their CO 2 photoreduction efficiency is limited by inefficient conversion of short‐lived photoexcitations into a sustained electron supply to catalytic centers for multielectron reduction. Here we propose an interfacial orbital‐coupling strategy that simultaneously promotes exciton dissociation in the semiconductor and electron capture by the molecular catalyst. As a proof of concept, a hybrid of 1,3,6,8‐tetrakis(4‐carboxyphenyl)pyrene (TBAPy) and an open‐site cobalt quaterpyridine catalyst ([Co(Qpy)] 2+ ) is employed. We find that Co 3d–O 2p orbital overlap at the TBAPy/[Co(Qpy)] 2+ interface alters exciton populations in the semiconductor and drives exciton dissociation on a femtosecond timescale, shortening the fast‐decay lifetime of electron polarons from 565 to 8.4 ps and accelerating the accumulation of reduced catalyst species. Under visible‐light irradiation, the hybrid achieves a CO production rate of 4.12 mmol g −1 h −1 with 98.39% selectivity, outperforming comparable photocatalytic systems. This strategy extends to diverse conjugated frameworks, terminal groups, and metal centers, establishing a general design principle for artificial photocatalytic systems.",
+   "authors": [
+    "Xi Zhou",
+    "Minghui Xiong",
+    "Hongke Feng",
+    "Yuanyuan Miao",
+    "Peilin Yang",
+    "Junjie Wang",
+    "Xing Ding",
+    "Hao Chen",
+    "Shengyao Wang"
+   ],
+   "doi": "10.1002/anie-26-26436",
+   "keywords": [
+    "organic semiconductor"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Unprecedented Three‐Dimensional Organosulfide‐Iodide Perovskite With Enhanced Material Stability for Photodetection and Imaging",
+   "link": "https://doi.org/10.1002/anie.8874744",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-12-24",
+   "abstract": "ABSTRACT The stability of three‐dimensional (3D) organometallic halide perovskites (3D OMHPs) remains a major challenge, partly due to ion migration. Here, we report the first 3D organosulfide‐iodide perovskite, MTPA 2 Pb 3 I 8 , in which Pb─S coordination bonds introduced by 3‐methylthiopropylamine create a coordination‐locking motif to hinder ion migration and stabilize the lattice. The higher apparent activation energy of MTPA 2 Pb 3 I 8 (0.82 eV versus 0.63 eV for MAPbI 3 ), together with its low dark‐current drift, suggests hindered ion migration. This intrinsic stabilization enables MTPA 2 Pb 3 I 8 to maintain structural and optical integrity after 5 months of ambient storage and exhibit robust operation over a wide temperature range. The high‐quality single crystal delivers a carrier mobility‐lifetime product of 1.439 × 10 −3 cm 2 V −1 , while the corresponding photodetector achieves a responsivity of 4.61 A W −1 and detectivity of 5.3 × 10 14 Jones. Moreover, the imaging system enables high‐contrast reconstruction under ultralow illumination down to 63.69 nW cm −2 . This work establishes coordination engineering as a strategy for 3D perovskites with enhanced structural stability.",
+   "authors": [
+    "Peixuan Zhu",
+    "Kuanhai Li",
+    "Zhiwei Sun",
+    "Zeng‐Kui Zhu",
+    "Panpan Yu",
+    "Jin Hu",
+    "Shuguang Deng",
+    "Haodong Ge",
+    "Junhua Luo"
+   ],
+   "doi": "10.1002/anie.8874744",
+   "keywords": [
+    "carrier mobility",
+    "halide perovskite",
+    "ion migration",
+    "perovskite",
+    "photodetector"
    ],
    "type": "article",
    "oa_type_tried": 1
@@ -576,6 +659,71 @@
    "keywords": [
     "carrier mobility",
     "photovoltaic"
+   ],
+   "type": "article",
+   "oa_type": "article"
+  },
+  {
+   "title": "Multifunctional Molecular‐Mediated Crystallization Regulation and Dynamic Grain Boundary for Efficient and Stable Perovskite Solar Cells",
+   "link": "https://doi.org/10.1002/adma.76242",
+   "journal": "Advanced Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-24",
+   "abstract": "ABSTRACT High‐efficiency metal halide perovskite solar cells (PSCs) represent one of the most promising photovoltaic technologies. However, their performance is severely constrained by uncontrolled crystallization, resulting in perovskite films with a high density of defects. Moreover, their inadequate stability under high‐temperature and high‐humidity conditions remains a major obstacle to industrialization. In this study, a hydrophobic, dynamically bonding, multi‐fluorinated diselenide (MFDSe) molecule was employed to enhance the performance and stability of PSCs. This molecule improves the grain size and quality of perovskite films by passivating defects, while simultaneously relieving the intergranular stress through the formation of dynamic grain boundaries. As a result, the fabricated PSCs achieved a champion power conversion efficiency (PCE) of 26.62%, along with excellent thermal and humidity stability, retaining 94.9% and 83.8% of the initial PCE after 1000 h at 65°C and 85°C, respectively. Furthermore, the devices maintained 92.3% of their initial PCE after 1000 h of storage in ambient air (relative humidity ∼40%). More importantly, the optimized devices retain 94.73% of their initial PCE after 1170 h of maximum power point tracking. Overall, this strategy provides an effective route to enhance the comprehensive stability of perovskite materials in harsh operating conditions.",
+   "authors": [
+    "Bo Yang",
+    "Hongyu Xu",
+    "Haoming Yan",
+    "Jiale Liu",
+    "Yanran Wang",
+    "Weizheng Huang",
+    "Yixian Xiao",
+    "Qiuyang Li",
+    "Zichen Wang",
+    "Hao‐Hsin Chen",
+    "Zhangyuchang Lu",
+    "Qize Tang",
+    "Jiaxing Zhang",
+    "Yinuo Yu",
+    "Rui Zhu",
+    "Lichen Zhao",
+    "Wei Hu"
+   ],
+   "doi": "10.1002/adma.76242",
+   "keywords": [
+    "halide perovskite",
+    "metal halide",
+    "metal halide perovskite",
+    "perovskite",
+    "photovoltaic",
+    "solar cell"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Multifunctional Interfacial Polymerization Enables Champion Efficiency Over 27% in Inverted Perovskite Solar Cells",
+   "link": "https://doi.org/10.1002/adma.76223",
+   "journal": "Advanced Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-24",
+   "abstract": "ABSTRACT The power conversion efficiency of perovskite solar cells (PSCs) has reached 28%, yet their operational instability remains a major impediment to commercialization. Two key challenges are the thermally induced aggregation of the PC 61 BM electron transport layer and severe interfacial recombination at the perovskite/PC 61 BM heterojunction. Herein, we develop a synergistic interface engineering strategy by incorporating dipentaerythritol (DPE) into the perovskite precursor and 4,4′‐diphenylmethane diisocyanate (MDI) into the PC 61 BM solution. During thermal annealing, DPE reacts with MDI via in situ crosslinking polymerization at the perovskite/PC 61 BM interface, forming a three‐dimensional polyurethane (DPMP) network. The resulting carbamate linkages (─NHCOO─) and C═O⋯Pb 2+ coordination can effectively passivate interfacial defects and suppress non‐radiative recombination. Meanwhile, the DPE also promotes oriented crystallization of the perovskite films with enlarged grains and optimized energy‐level alignment, facilitating charge extraction. Importantly, the crosslinked network firmly anchors PC 61 BM molecules, effectively inhibiting their thermal aggregation. Consequently, the optimized devices yield an efficiency of 27.09% alongside outstanding stability under 85°C thermal aging, continuous maximum power point tracking, and long‐term storage. This work demonstrates that in situ crosslinking polymerization at the perovskite/PC 61 BM interface offers a promising route toward robust and high‐performance PSCs.",
+   "authors": [
+    "Jianting Huang",
+    "Zhongxin Wu",
+    "Lanmei Song",
+    "Jingcheng Zhang",
+    "Xincheng Dai",
+    "Yafeng Li",
+    "Mingdeng Wei"
+   ],
+   "doi": "10.1002/adma.76223",
+   "keywords": [
+    "energy level alignment",
+    "non-radiative recombination",
+    "perovskite",
+    "radiative recombination",
+    "solar cell"
    ],
    "type": "article",
    "oa_type_tried": 1
@@ -602,7 +750,7 @@
     "photoluminescence quantum yield"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Graphdiyne‐Based Photocatalysts for Hydrogen Evolution: Structural Engineering, Interfacial Charge Regulation and Reaction Mechanisms",
@@ -624,7 +772,7 @@
     "quantum dot"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Decoupling Crystallographic From Electronic Dimensionality in 1D Hybrid Metal Halide Scintillators: Quasi‐0D Electronic States for Balanced Exciton Transport and Localization Toward X‐Ray Detection",
@@ -653,7 +801,7 @@
     "x-ray imaging"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Materials Evolution for Field‐Effect Transistor Gas Sensors: Strategies, Optimization, and Applications",
@@ -678,7 +826,7 @@
     "organic semiconductor"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Nitrocellulose‐Assisted Low‐Temperature Combustion Synthesis of Electrospun Metal Oxide Nanofibers",
@@ -707,7 +855,7 @@
     "field-effect transistor"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "A Bio‐Derived Molecular Regulator Coordinates Interfacial and Bulk Self‐Assembly in Organic Solar Cells",
@@ -736,7 +884,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Water‐Triggered Fluorescence Enhancement in a Confined CsPbBr 3 /MOF Host–Guest System for 3D‐Printable Photonic Materials",
@@ -764,7 +912,7 @@
     "photoluminescence quantum yield"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Interpenetrating Complementary SAM Enables Efficient Perovskite Photovoltaics",
@@ -804,7 +952,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Hybrid Two‐Step Inkjet Printing and Dip‐Coating Enable Scalable 30%‐Efficient Perovskite/Silicon Tandem Solar Cells (Adv. Energy Mater. 48/2026)",
@@ -812,7 +960,7 @@
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-12-24",
-   "abstract": "",
+   "abstract": "Tandem Solar Cells Adopting a scalable hybrid two-step deposition process route, textured perovskite/silicon tandem solar cells achieve over 30% power-conversion efficiency. The process route replaces all non-scalable spin-coating steps, including organic precursor deposition, self-assembled monolayer formation, and passivation layer deposition, with scalable techniques such as inkjet printing and dip-coating. More in article number e71579, Raphael Pesch, Jinzhao Li, Ulrich W. Paetzold, and co-workers.",
    "authors": [
     "Raphael Pesch",
     "Lena P. Rothbauer",
@@ -838,9 +986,8 @@
     "solar cell",
     "tandem"
    ],
-   "type": "article",
-   "ab_tried": 1,
-   "oa_type_tried": 1
+   "type": "comment",
+   "oa_type": "paratext"
   },
   {
    "title": "Wireless Control of Neuron Stem Cell Fate via a High-Efficiency Piezoelectric Stimulation Platform Enabled by 2D Bi4Ti3O12 Nanoplates",
@@ -866,7 +1013,7 @@
     "piezoelectric"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Programmable Nanofluidic Memristors via Geometry‐Controlled Ion Storage",
@@ -1104,7 +1251,7 @@
    "journal": "Nature",
    "publisher": "Nature",
    "date": "2026-12-23",
-   "abstract": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+   "abstract": "Low-work-function zinc oxide or titanium oxide is widely used as electron transport layer in thin-film optoelectronic devices.1-3 However, surface oxygen adsorption elevates the work function and deteriorates electron transport properties.4-6 Reliance on ultraviolet (UV) or deep blue light activation to lower the work function restricts the practical applications of organic photovoltaics (OPVs). Here we report a molecule of cyano-substituted ethyl ferulate (denoted as cEF) is able to stabilize the work function of these metal oxides at low values (3.6 - 3.8 eV). Under alkaline environment, cEF produces phenoxides that assemble on the surface of metal oxides, which suppresses surface oxygen adsorption. In addition to stabilizing low work function, the cEF treatment enhanced electrical conductance of zinc oxide by over three orders of magnitude. The cEF treatment eliminates the need of UV or deep blue light activation for OPV devices. Under 1-sun illumination, flexible OPV cells and modules showed efficiencies of 19.25% (area: 0.039 cm2) and 16.03% (certified, area: 32.8 cm2). Under UV-free indoor illumination, flexible OPV devices showed efficiencies of 23.43% for cells and 20.77% for modules. This method will also be promising for other optoelectronic devices with n-type metal oxides electron transport layers.",
    "authors": [
     "Xin Lu",
     "Zhen Liu",
@@ -1125,7 +1272,6 @@
     "photovoltaic"
    ],
    "type": "article",
-   "ab_tried": 2,
    "oa_type_tried": 2
   },
   {
@@ -1168,7 +1314,7 @@
     "tandem"
    ],
    "type": "article",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type_tried": 2
   },
   {
@@ -2069,7 +2215,7 @@
     "lasing"
    ],
    "type": "article",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type": "article"
   },
   {
@@ -2578,7 +2724,7 @@
     "wide bandgap"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
@@ -2616,7 +2762,7 @@
     "memristor"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {
@@ -2849,7 +2995,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 4,
+   "ab_tried": 5,
    "oa_type": "article"
   },
   {

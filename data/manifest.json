@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25 02:35 UTC",
- "count": 68689,
+ "generated": "2026-12-25 08:07 UTC",
+ "count": 68694,
  "years": [
   "2026",
   "2025",
@@ -22,7 +22,7 @@
   "2009"
  ],
  "year_counts": {
-  "2026": 8775,
+  "2026": 8780,
   "2025": 8036,
   "2024": 7234,
   "2023": 5978,
@@ -51,16 +51,16 @@
   },
   {
    "journal": "Nature Energy",
-   "found": 0,
-   "kept": 0,
-   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nenergy.rss",
+   "found": 8,
+   "kept": 3,
+   "error": null,
    "note": null
   },
   {
    "journal": "Nature Materials",
-   "found": 0,
-   "kept": 0,
-   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nmat.rss",
+   "found": 8,
+   "kept": 2,
+   "error": null,
    "note": null
   },
   {
@@ -79,16 +79,16 @@
   },
   {
    "journal": "Nature Sustainability",
-   "found": 8,
-   "kept": 2,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/natsustain.rss",
    "note": null
   },
   {
    "journal": "Nature Photonics",
-   "found": 0,
-   "kept": 0,
-   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nphoton.rss",
+   "found": 8,
+   "kept": 2,
+   "error": null,
    "note": null
   },
   {
@@ -114,9 +114,9 @@
   },
   {
    "journal": "Nature Methods",
-   "found": 8,
+   "found": 0,
    "kept": 0,
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nmeth.rss",
    "note": null
   },
   {
@@ -135,16 +135,16 @@
   },
   {
    "journal": "Nature Physics",
-   "found": 0,
+   "found": 8,
    "kept": 0,
-   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nphys.rss",
+   "error": null,
    "note": null
   },
   {
    "journal": "Nature Reviews Chemistry",
-   "found": 8,
+   "found": 0,
    "kept": 0,
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/natrevchem.rss",
    "note": null
   },
   {
@@ -191,7 +191,7 @@
   },
   {
    "journal": "Chemical Society Reviews",
-   "found": 5,
+   "found": 2,
    "kept": 1,
    "error": null,
    "note": null
