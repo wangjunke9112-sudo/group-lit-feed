@@ -1,8 +1,102 @@
 {
  "year": "2026",
- "count": 8780,
- "generated": "2026-12-25 08:07 UTC",
+ "count": 8786,
+ "generated": "2026-12-26 02:21 UTC",
  "papers": [
+  {
+   "title": "Multimodal Optoelectronic Synapses for Neuromorphic Intelligence: Coupling Light, Electrical, Thermal, and Beyond (Adv. Funct. Mater. 102/2026)",
+   "link": "https://doi.org/10.1002/adfm.80203",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-25",
+   "abstract": "",
+   "authors": [
+    "Jihyun Shin",
+    "Junhyung Cho",
+    "Wangmyung Choi",
+    "Jaehyun Hur",
+    "Jae Kyeong Jeong",
+    "Ulrike Kraft",
+    "Hocheon Yoo"
+   ],
+   "doi": "10.1002/adfm.80203",
+   "keywords": [
+    "neuromorphic"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "A Dual‐Mode Switchable Encryption Unit Based on Memristor‐Only Architecture",
+   "link": "https://doi.org/10.1002/adfm.80371",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-25",
+   "abstract": "ABSTRACT Data security has become a core challenge in the information age. To address the differentiated key requirements of static encrypted storage and dynamic encrypted communication across the full data lifecycle, traditional hardware encryption uses two independent circuits for each function, leading to large area overhead and low integration density. Here, we propose a memristor‐only dual‐mode switchable encryption unit, namely the self‐regulating memristor current‐limiting control unit (SR‐MCLCU). As a fully transistorless architecture, SR‐MCLCU enables switching between encrypted storage and communication functionalities via conductive filament size modulation induced by electrical stimulation. The encryption and homomorphic computation demonstrations are MNIST‐based simulations using experimentally generated masks. The unit exhibits a Shannon entropy of approximately 1 bit and Hamming distance statistics (mean ≈392, SD ≈14). Moreover, the theoretical cell‐level area of the SR‐MCLCU is ∼4F 2 , highlighting significant potential for high‐density, cell‐level integration.",
+   "authors": [
+    "Guocheng Zhang",
+    "Changqiang Su",
+    "Yujie Yan",
+    "Hongyu Wang",
+    "Xin Yi",
+    "Fufeng Cheng",
+    "Tao Wu",
+    "Xianghong Zhang",
+    "Huipeng Chen"
+   ],
+   "doi": "10.1002/adfm.80371",
+   "keywords": [
+    "memristor"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Electrothermal Fingerprints of Substrate Control in Identically Grown VO 2 Devices",
+   "link": "https://doi.org/10.1002/adfm.80419",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-25",
+   "abstract": "ABSTRACT Resistive switching in strongly correlated oxides is normally optimized by tuning the material. Here we show that the substrate, rather than the film, can select the switching behavior. Using a V 2 O 5 precursor layer, the same reactive sputtering process yields VO 2 films with up to four orders of magnitude change in resistance across the insulator‐to‐metal transition (IMT) on dissimilar substrates. The films display a closely matched transition temperature and hysteresis width when deposited on silicon, sapphire, and glass, and on three further substrates including flexible polyamide. Two‐terminal devices of identical geometry then differ qualitatively: devices on silicon percolate through multiple filaments and spike stochastically, devices on sapphire form single reproducible filaments and spike deterministically, and devices on glass switch at an order of magnitude lower power density. Mid‐wave infrared thermometry in operando , synchronized electrothermal transients, optical filament imaging, and an electrothermal model with correlated disorder reveal two competing substrate channels: thermal conductance sets the energy scale, while microstructural disorder sets where the transition nucleates and can offset a threefold difference in substrate thermal conductivity. Substrate selection therefore programs the switching character of a Mott device.",
+   "authors": [
+    "Juan A. Hofer",
+    "Yuan‐Hang Zhang",
+    "I‐Ching Lin",
+    "Ali C. Basaran",
+    "Erbin Qiu",
+    "Tianxing D. Wang",
+    "Alexandre Pofelski",
+    "Massimiliano Di Ventra",
+    "Yimei Zhu",
+    "Ivan K. Schuller"
+   ],
+   "doi": "10.1002/adfm.80419",
+   "keywords": [
+    "resistive switching"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Binary Semiconductor Nanoclusters: Extending from a Copper Sulfide Case",
+   "link": "https://doi.org/10.1021/acs.accounts.6c00690",
+   "journal": "Accounts of Chemical Research",
+   "publisher": "ACS",
+   "date": "2026-12-25",
+   "abstract": "Conspectus The development of atomically precise nanoclusters has fundamentally advanced nanoscience by bridging molecular chemistry and solid-state physics. While noble metal NCs have long dominated this field through well-established room-temperature reduction routes as their preparation pathway and a diverse array of organic ligands to modulate their atomic structures, binary semiconductor nanoclusters (BS-NCs), which comprise metal–anion covalent frameworks, remain exceptionally challenging to access at atomic precision. The preparation routes of BS-NCs are mainly focused on conventional bottom-up colloidal syntheses, such as hot-injection or heat-up methods, rely on high temperatures to dissociate precursors, liberating cations and anions to surpass the energetic barrier for metal–anion framework formation. Though such a strategy can offer nanoproducts with a good size monodispersity, these harsh conditions preclude atomic level precision, rendering the acquisition of accurate single-crystal structures through X-ray crystallography techniques problematic. Consequently, fundamental questions at a more microscopic scale, such as bonding nature and single-atom decoration, remain largely untapped in this class of nanomaterials. In this regard, extending precise molecular chemistry into the nanoscale domain of binary semiconductors hinges critically on developing novel synthetic strategies capable of delivering atomically precise BS-NCs. Copper sulfide nanoclusters provide an ideal model system for addressing this challenge, as they possess both the metal–sulfide bonding characteristics essential for binary semiconductors and sufficient structural diversity to enable the construction of nanoclusters with atomic precision. In this Account, we detail our systematic efforts to establish copper sulfide nanoclusters as a versatile model system for accessing atomically precise binary semiconductor nanoclusters. To overcome the synthetic bottleneck inherent to conventional high-temperature routes, we develop a general acid-assisted C–S bond cleavage strategy that enables the formation of atomically precise copper sulfide nanoclusters with mixed Cu(I)/Cu(II) valences under relatively mild conditions. Beyond synthesis, we elucidate the underlying formation mechanism through the isolation and structural characterization of key reaction intermediates, which assist to…",
+   "authors": [
+    "Hehe Wu",
+    "Juan Wen",
+    "Haixiang Han"
+   ],
+   "doi": "10.1021/acs.accounts.6c00690",
+   "keywords": [
+    "chiroptical"
+   ],
+   "type": "review",
+   "oa_type_tried": 1
+  },
   {
    "title": "Trace Oxygen‐Assisted Growth of Multilayer Twisted WSe 2 Moiré Superlattices and Its Weakened Interlayer Coupling",
    "link": "https://doi.org/10.1002/smll.77412",
@@ -281,7 +375,7 @@
     "nanocrystal"
    ],
    "type": "comment",
-   "ab_tried": 2,
+   "ab_tried": 3,
    "oa_type": "editorial"
   },
   {
@@ -584,7 +678,7 @@
     "plqy"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Interfacial Orbital Coupling Promotes Exciton Dissociation in Heterogeneous–Homogeneous Systems for Photocatalytic CO 2 Reduction",
@@ -606,10 +700,11 @@
    ],
    "doi": "10.1002/anie-26-26436",
    "keywords": [
+    "co2 reduction",
     "organic semiconductor"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Unprecedented Three‐Dimensional Organosulfide‐Iodide Perovskite With Enhanced Material Stability for Photodetection and Imaging",
@@ -638,7 +733,7 @@
     "photodetector"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "In Situ Growth of Mesoporous Transition Metal Dichalcogenides on Multidimensional Functional Layer: Wavelength‐Selective Response Enables Multilevel Key Wrap",
@@ -699,7 +794,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Multifunctional Interfacial Polymerization Enables Champion Efficiency Over 27% in Inverted Perovskite Solar Cells",
@@ -726,7 +821,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type_tried": 2
   },
   {
    "title": "Targeting Narrowband Emission: Molecular Engineering of Indolocarbazole‐Based Luminescent Materials",
@@ -960,7 +1055,7 @@
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-12-24",
-   "abstract": "Tandem Solar Cells Adopting a scalable hybrid two-step deposition process route, textured perovskite/silicon tandem solar cells achieve over 30% power-conversion efficiency. The process route replaces all non-scalable spin-coating steps, including organic precursor deposition, self-assembled monolayer formation, and passivation layer deposition, with scalable techniques such as inkjet printing and dip-coating. More in article number e71579, Raphael Pesch, Jinzhao Li, Ulrich W. Paetzold, and co-workers.",
+   "abstract": "Tandem Solar Cells Adopting a scalable hybrid two-step deposition process route, textured perovskite/silicon tandem solar cells achieve over 30% power-conversion efficiency. The process route replaces all non-scalable spin-coating steps, including organic precursor deposition, self-assembled monolayer formation, and passivation layer deposition, with scalable techniques such as inkjet printing and dip-coating. More in article number e71579 , Raphael Pesch, Jinzhao Li, Ulrich W. Paetzold, and co-workers.",
    "authors": [
     "Raphael Pesch",
     "Lena P. Rothbauer",
@@ -1014,6 +1109,66 @@
    ],
    "type": "article",
    "oa_type": "article"
+  },
+  {
+   "title": "Elucidating the Evolution of Interface Passivation Mechanisms in Aluminum-Doped Zinc Oxide Nanolayer Contacts for Silicon-Based Tandem Solar Cells",
+   "link": "https://doi.org/10.1021/acsami.6c17502",
+   "journal": "ACS Applied Materials & Interfaces",
+   "publisher": "ACS",
+   "date": "2026-12-24",
+   "abstract": "Abstract Transparent, conducting, and passivating nanolayer electrodes have emerged as a fundamental building block for tandem solar cells based on a silicon bottom absorber. At present, indium-based transparent conducting oxides are widely adopted, but they suffer from two shortcomings: they need an additional passivation layer, and indium scarcity presents a fundamental barrier to terawatt-scale solar deployment. Aluminum-doped zinc oxide (AZO) is a leading candidate for indium-free interconnection layers able to reach outstanding passivation, yet the chemical and electrical properties of Si/AZO interfaces remain unresolved. In particular, the role of hydrogen and the extent and polarity of field-effect passivation remain crucial unknowns limiting the design of processing flows and device architectures. Here, we elucidate the interfacial chemistry and electronic structure of the atomic layer deposited (ALD) AZO to Si interface. We combine carrier lifetime and transient surface photovoltage spectroscopy with a suite of depth-resolved structural, chemical, and compositional techniques to examine the structure−function relationships that govern interfacial passivation and charge selectivity at the Si/AZO interface. We identify the thermal processing that maximizes interface passivation using a controlled cooling ramp-halt. Complementary structural, chemical, and electronic measurements reveal that hydrogen released from an AlOX capping layer migrates through the oxide stack to the Si/SiOX interface, where it converts Si−O−H to Si−H termination and drives chemical passivation. Meanwhile, negative surface potentials are identified at the Si/AZO interface before and after annealing under the AlOX capping layer, representing an important and processing-insensitive contributor to passivation, but this negative interfacial potential could also be consistent with a trade-off between passivation and transport properties, as reported elsewhere. The results establish the hydrogen transport pathway and identify the cooling rate as a key interface-engineering parameter.",
+   "authors": [
+    "Theodore D. C. Hobson",
+    "Yan Wang",
+    "Matthew Wright",
+    "Amy Navarathna",
+    "Dong Zhang",
+    "Soumyajit Maitra",
+    "John O’Sullivan",
+    "Xinya Niu",
+    "Shuze Ma",
+    "Tarek O. Abdul-Fattah",
+    "Huien Zhong",
+    "Yuelin Xiong",
+    "Pilar Ferrer",
+    "David C. Grinter",
+    "Thomas Dittrich",
+    "Lars J. Bannenberg",
+    "Ruy S. Bonilla"
+   ],
+   "doi": "10.1021/acsami.6c17502",
+   "keywords": [
+    "carrier lifetime",
+    "photovoltage",
+    "solar cell",
+    "tandem"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Universal Salt-Assisted Chemical Vapor Deposition of Transition Metal Dichalcogenides and Their Residue-Free van der Waals Heterostructure via a Two-Step Wet Transfer",
+   "link": "https://doi.org/10.1021/acsami.6c21357",
+   "journal": "ACS Applied Materials & Interfaces",
+   "publisher": "ACS",
+   "date": "2026-12-24",
+   "abstract": "Abstract Two-dimensional (2D) transition metal dichalcogenides (TMDs) and their van der Waals (vdW) vertical heterostructures are promising for new electronics and optoelectronics, yet the controlled synthesis and clean interfaces remain challenging. Here, we report a universal single-zone salt-assisted chemical vapor deposition (SACVD) method using Na2MoO4 (or Na2WO4) and ZnS (or ZnSe) to grow MoSe2, WSe2, MoS2, and WS2. Switching the substrate configuration from vertical to horizontal increases the local chalcogen concentration and boosts TMD nucleation and spatial uniformity, yielding high coverage. Back-gated field-effect transistors (FETs) exhibit electron conduction for MoS2/MoSe2/WS2 and hole conduction for WSe2. However, SACVD leaves a water-soluble salt layer beneath the as-grown TMDs, causing severe electrical degradation (e.g., on/off current ratio from ∼5.1 × 107 to ∼2.9 × 105 and carrier mobility from ∼6.0 to ∼3.2 cm2 V−1 s−1). To overcome this, we develop a two-step wet transfer strategy in which water removes the salt layer beneath each TMD and isopropanol-based vertical stacking in a non-aqueous solution enables robust fabrication of a clean TMD vertical heterostructure. Raman, photoluminescence, and Kelvin probe force microscopy (KPFM) confirm the successful fabrication of representative 1L-MoS2/2L-MoSe2 heterostructures and indicate interlayer electronic interaction between the two constituents. This combined approach addresses TMD nucleation and salt-residue challenges, offering a scalable route to high-performance TMD devices.",
+   "authors": [
+    "Bing Liu",
+    "Zhenyu Liu",
+    "Zhenyu Yang",
+    "Jueyu Liang",
+    "Jing Ma",
+    "Siguang Ma"
+   ],
+   "doi": "10.1021/acsami.6c21357",
+   "keywords": [
+    "carrier mobility",
+    "field-effect transistor",
+    "photoluminescence"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
   },
   {
    "title": "Programmable Nanofluidic Memristors via Geometry‐Controlled Ion Storage",
@@ -1314,7 +1469,7 @@
     "tandem"
    ],
    "type": "article",
-   "ab_tried": 3,
+   "ab_tried": 4,
    "oa_type_tried": 2
   },
   {
@@ -2198,7 +2353,7 @@
    "journal": "Nature Communications",
    "publisher": "Nature",
    "date": "2026-12-22",
-   "abstract": "",
+   "abstract": "Exciton–polaritons in atomic semiconductors offer a promising route toward nonlinear and reconfigurable photonic platforms operating at room temperature. While monolayer polariton lasing has been achieved in conventional microcavities, exploiting bound states in the continuum (BICs) to engineer long-lived, strongly coupled, and dynamically tunable polariton states has remained largely unexplored. Here we demonstrate BIC-enabled strong-coupling lasing of Dirac exciton–polaritons in a monolayer of tungsten disulfide (WS₂) at ambient conditions. Strong coupling is evidenced by a ~ 60 meV Rabi splitting persisting across the lasing threshold. The BIC supports long-lived negative-mass polaritons that undergo reservoir-induced self-trapping, giving rise to discrete gap-confined lasing states. Above threshold, these states exhibit pump-driven energy renormalization exceeding 28 meV and can be dynamically reconfigured through spatial control of the trapping landscape. The lasing emission inherits the BIC polarization topology (| q | = 2), linking structured light to coherent and optically reconfigurable polariton states in an open cavity.",
    "authors": [
     "Bruno Miranda",
     "Silvia Romano",
@@ -2215,7 +2370,6 @@
     "lasing"
    ],
    "type": "article",
-   "ab_tried": 3,
    "oa_type": "article"
   },
   {
@@ -2724,7 +2878,7 @@
     "wide bandgap"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -2762,7 +2916,7 @@
     "memristor"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -2995,7 +3149,7 @@
     "solar cell"
    ],
    "type": "article",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "article"
   },
   {
@@ -3762,7 +3916,7 @@
   },
   {
    "title": "Sub‐1 ms Optoelectronic Synapse Based on {ZnCdO/ZnO} Multilayer Structure for High‐Speed Neuromorphic Vision Systems (Adv. Funct. Mater. 100/2026)",
-   "link": "https://doi.org/10.1002/adfm.79983",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79983?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-12-19",
@@ -13534,7 +13688,7 @@
   },
   {
    "title": "Ultrafast Fluorine‐Free Synthesis of Functional MXenes",
-   "link": "https://doi.org/10.1002/smtd.71261",
+   "link": "https://onlinelibrary.wiley.com/doi/10.1002/smtd.71261?af=R",
    "journal": "Small Methods",
    "publisher": "Wiley",
    "date": "2026-12-04",
@@ -16447,7 +16601,7 @@
   },
   {
    "title": "Conformational Steric Hindrance of Dimeric Acceptors Modulates Film‐Formation Kinetics to Suppress Energetic Disorder for 20.42% Efficient and Stable Organic Solar Cells",
-   "link": "https://doi.org/10.1002/aenm.71896",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71896?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-12-01",
@@ -16483,7 +16637,7 @@
   },
   {
    "title": "Programming Buried Interfacial Homogeneity Through Polymer Conformational Statistics for Efficient Perovskite Solar Cells",
-   "link": "https://doi.org/10.1002/aenm.71899",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71899?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-12-01",
@@ -17673,7 +17827,7 @@
   },
   {
    "title": "Dual‐Functional Interfacial Molecular Bridge for Efficient and Stable Inverted Perovskite Solar Cells",
-   "link": "https://doi.org/10.1002/aenm.71884",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71884?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-11-30",
@@ -19819,7 +19973,7 @@
   },
   {
    "title": "Low‐Temperature‐Locked Crystallization Enables Stress‐Relaxed Antimony Selenide Thin‐Film Solar Cells",
-   "link": "https://doi.org/10.1002/aenm.71869",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71869?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-11-26",
@@ -21994,7 +22148,7 @@
   },
   {
    "title": "Dithioerythritol Enables Synchronized Crystallization and Buried Interface Passivation for Sn–Pb Perovskite Tandems",
-   "link": "https://doi.org/10.1002/aenm.71868",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71868?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-11-24",
@@ -22455,7 +22609,7 @@
   },
   {
    "title": "Direct Solar Storage and On‐Demand Power via Threshold‐Matched Silicon Photovoltaics and Dual‐Ion Batteries",
-   "link": "https://doi.org/10.1002/aenm.71866",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71866?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-11-23",
@@ -24425,7 +24579,7 @@
   },
   {
    "title": "Chirality Imprinting and Spin‐Texture Tunability in Conformally Coated 3D Magnetic Nanostructured Metamaterials",
-   "link": "https://doi.org/10.1002/adfm.79485",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79485?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-19",
@@ -25025,7 +25179,7 @@
   },
   {
    "title": "Non‐Noble Photothermal Materials for Photoelectrochemical Water Oxidation",
-   "link": "https://doi.org/10.1002/adfm.79709",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79709?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-18",
@@ -25052,7 +25206,7 @@
   },
   {
    "title": "Stable All‐Green‐Solvent Processed Inverted Perovskite Solar Cells",
-   "link": "https://doi.org/10.1002/adfm.79681",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79681?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-18",
@@ -25080,7 +25234,7 @@
   },
   {
    "title": "sp‐Carbon Embedded Planar Post‐Treatment Modulator Toward High‐Performance Air‐Processed Perovskite Solar Cells",
-   "link": "https://doi.org/10.1002/adfm.79719",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79719?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-18",
@@ -25137,8 +25291,8 @@
    "oa_type": "article"
   },
   {
-   "title": "Chemical Interface Reaction Field for Ordered Crystallization of Stable CsPbI 3 Solar Cells",
-   "link": "https://doi.org/10.1002/adfm.79720",
+   "title": "Chemical Interface Reaction Field for Ordered Crystallization of Stable CsPbI3 Solar Cells",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79720?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-18",
@@ -25168,7 +25322,7 @@
   },
   {
    "title": "Programmable Peel‐Transfer Sintering of Liquid Metal Particles for Monolithic Stretchable Electronics",
-   "link": "https://doi.org/10.1002/adfm.79714",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79714?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-18",
@@ -25191,7 +25345,7 @@
   },
   {
    "title": "Thermally Controlled Color‐Tunable Organic Afterglow via Phosphorescence to Delay Fluorescence Transition",
-   "link": "https://doi.org/10.1002/adfm.79700",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79700?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-18",
@@ -26104,7 +26258,7 @@
   },
   {
    "title": "Dual Quasi‐Molecular Cages Enable Air‐Stable, Near‐Unity‐Quantum‐Yield Lanthanide Hybrid Halides With Multimodal Luminescence by Bonding Engineering",
-   "link": "https://doi.org/10.1002/adfm.79691",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79691?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-17",
@@ -26130,7 +26284,7 @@
   },
   {
    "title": "Spacer‐Cation‐Driven Structure‐Property Correlations in Quasi‐2D Halide Perovskites for High‐Performance Piezoelectric Energy Conversion",
-   "link": "https://doi.org/10.1002/adfm.79707",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79707?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-17",
@@ -26530,7 +26684,7 @@
   },
   {
    "title": "Highly Luminous Scintillating Polymeric Nanocomposites for Efficient Neutron/γ Discrimination",
-   "link": "https://doi.org/10.1002/adfm.79498",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79498?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-16",
@@ -26557,7 +26711,7 @@
   },
   {
    "title": "Mitigating Carrier‐Carrier Repulsion in n‐Type Organic Thermoelectrics via a High‐Dielectric‐Conjugated Polymer",
-   "link": "https://doi.org/10.1002/adfm.79645",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79645?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-16",
@@ -27578,7 +27732,7 @@
   },
   {
    "title": "Weak‐Donor Engineering Enables Excited‐State Decoupling for Narrowband Near‐Ultraviolet Hot‐Exciton OLEDs",
-   "link": "https://doi.org/10.1002/adfm.79620",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79620?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-14",
@@ -27606,7 +27760,7 @@
   },
   {
    "title": "Local Configurational Metastability Accelerates Oxygen Exchange in High‐Entropy Perovskites",
-   "link": "https://doi.org/10.1002/adfm.79640",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79640?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-14",
@@ -27636,7 +27790,7 @@
   },
   {
    "title": "Diatom‐Inspired Hierarchical Macro‐Mesoporous AuPd/ZnO with Topology‑Induced Metal‐Support Interactions for Ultrasensitive Monitoring of Bacterial Volatile Biomarkers",
-   "link": "https://doi.org/10.1002/adfm.79618",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79618?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-14",
@@ -28170,7 +28324,7 @@
   },
   {
    "title": "Organic Photodetectors With Surpassing 50% External Quantum Efficiency at 1100 nm Using a Narrow Bandgap Donor Polymer",
-   "link": "https://doi.org/10.1002/adfm.79652",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79652?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-13",
@@ -28399,7 +28553,7 @@
   },
   {
    "title": "Defect‐Conditioned Machine Learning for Molecular Passivator Design in Stable Perovskite Solar Cells",
-   "link": "https://doi.org/10.1002/adfm.79647",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79647?af=R",
    "journal": "Advanced Functional Materials",
    "publisher": "Wiley",
    "date": "2026-11-13",
@@ -31079,7 +31233,7 @@
   },
   {
    "title": "Anchoring LiZn Nanocrystals With Oligomer Binders for Enhanced Interfacial Stability in Lithium Metal Batteries",
-   "link": "https://doi.org/10.1002/aenm.71814",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71814?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-11-07",
@@ -32209,8 +32363,8 @@
    "oa_type": "article"
   },
   {
-   "title": "Synergistically Modulating Electronic Structure and Interfacial Wettability of MnF 2 /NF−CNF Toward Enhanced Oxygen Reduction in Zinc−Air Batteries",
-   "link": "https://doi.org/10.1002/aenm.71812",
+   "title": "Synergistically Modulating Electronic Structure and Interfacial Wettability of MnF2/NF−CNF Toward Enhanced Oxygen Reduction in Zinc−Air Batteries",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71812?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-11-06",
@@ -64946,7 +65100,7 @@
   },
   {
    "title": "Hybrid Two‐Step Inkjet Printing and Dip‐Coating Enable Scalable 30%‐Efficient Perovskite/Silicon Tandem Solar Cells",
-   "link": "https://doi.org/10.1002/aenm.71579",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71579?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-09-21",
@@ -101964,8 +102118,8 @@
    "oa_type_tried": 2
   },
   {
-   "title": "MXene‐Derived Highly Oriented TiN Enables Ta 3 N 5 Photoanodes for Transmission‐Mode Bias‐Free Solar Water Splitting",
-   "link": "https://doi.org/10.1002/aenm.71412",
+   "title": "MXene‐Derived Highly Oriented TiN Enables Ta3N5 Photoanodes for Transmission‐Mode Bias‐Free Solar Water Splitting",
+   "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71412?af=R",
    "journal": "Advanced Energy Materials",
    "publisher": "Wiley",
    "date": "2026-08-06",

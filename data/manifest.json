@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25 08:07 UTC",
- "count": 68694,
+ "generated": "2026-12-26 02:21 UTC",
+ "count": 68700,
  "years": [
   "2026",
   "2025",
@@ -22,7 +22,7 @@
   "2009"
  ],
  "year_counts": {
-  "2026": 8780,
+  "2026": 8786,
   "2025": 8036,
   "2024": 7234,
   "2023": 5978,
@@ -44,30 +44,30 @@
  "feeds": [
   {
    "journal": "Nature",
-   "found": 75,
-   "kept": 3,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nature.rss",
    "note": null
   },
   {
    "journal": "Nature Energy",
-   "found": 8,
-   "kept": 3,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nenergy.rss",
    "note": null
   },
   {
    "journal": "Nature Materials",
-   "found": 8,
-   "kept": 2,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nmat.rss",
    "note": null
   },
   {
    "journal": "Nature Chemistry",
-   "found": 8,
+   "found": 0,
    "kept": 0,
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nchem.rss",
    "note": null
   },
   {
@@ -86,9 +86,9 @@
   },
   {
    "journal": "Nature Photonics",
-   "found": 8,
-   "kept": 2,
-   "error": null,
+   "found": 0,
+   "kept": 0,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nphoton.rss",
    "note": null
   },
   {
@@ -100,9 +100,9 @@
   },
   {
    "journal": "Nature Communications",
-   "found": 8,
+   "found": 0,
    "kept": 0,
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/ncomms.rss",
    "note": null
   },
   {
@@ -135,9 +135,9 @@
   },
   {
    "journal": "Nature Physics",
-   "found": 8,
+   "found": 0,
    "kept": 0,
-   "error": null,
+   "error": "HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nphys.rss",
    "note": null
   },
   {
@@ -170,24 +170,24 @@
   },
   {
    "journal": "Accounts of Chemical Research",
-   "found": 3,
-   "kept": 3,
+   "found": 4,
+   "kept": 4,
    "error": null,
-   "note": "RSS failed; Crossref fallback recovered 3 relevant paper(s)"
+   "note": "RSS failed; Crossref fallback recovered 4 relevant paper(s)"
   },
   {
    "journal": "ACS Energy Letters",
-   "found": 20,
-   "kept": 20,
+   "found": 19,
+   "kept": 19,
    "error": null,
-   "note": "RSS failed; Crossref fallback recovered 20 relevant paper(s)"
+   "note": "RSS failed; Crossref fallback recovered 19 relevant paper(s)"
   },
   {
    "journal": "ACS Applied Materials & Interfaces",
-   "found": 22,
-   "kept": 22,
+   "found": 23,
+   "kept": 23,
    "error": null,
-   "note": "RSS failed; Crossref fallback recovered 22 relevant paper(s)"
+   "note": "RSS failed; Crossref fallback recovered 23 relevant paper(s)"
   },
   {
    "journal": "Chemical Society Reviews",
@@ -219,29 +219,29 @@
   },
   {
    "journal": "Advanced Energy Materials",
-   "found": 174,
-   "kept": 46,
+   "found": 210,
+   "kept": 55,
    "error": null,
    "note": null
   },
   {
    "journal": "Advanced Functional Materials",
-   "found": 380,
-   "kept": 96,
+   "found": 459,
+   "kept": 111,
    "error": null,
    "note": null
   },
   {
    "journal": "Angewandte Chemie Int. Ed.",
    "found": 146,
-   "kept": 19,
+   "kept": 21,
    "error": null,
    "note": null
   },
   {
    "journal": "Small",
    "found": 557,
-   "kept": 110,
+   "kept": 113,
    "error": null,
    "note": null
   },
