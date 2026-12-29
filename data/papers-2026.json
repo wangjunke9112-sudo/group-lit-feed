@@ -1,8 +1,273 @@
 {
  "year": "2026",
- "count": 8797,
- "generated": "2026-12-28 02:16 UTC",
+ "count": 8807,
+ "generated": "2026-12-29 04:23 UTC",
  "papers": [
+  {
+   "title": "Flexible Room-Temperature Phosphorescent Scintillators with Plasticity for Conformal X-ray Imaging",
+   "link": "https://doi.org/10.1021/jacs.6c23453",
+   "journal": "Journal of the American Chemical Society",
+   "publisher": "ACS",
+   "date": "2026-12-28",
+   "abstract": "Abstract Conformal X-ray imaging is emerging as a critical technology for high-precision inspection in medical diagnostics, industrial nondestructive testing, and security screening. However, engineering flexible scintillators that reconcile high-performance radioluminescence with seamless conformability to complex surfaces remains a formidable challenge. Herein, we report a rational molecular design strategy of the methylene bridge to achieve both flexible and efficient room-temperature phosphorescent (RTP) scintillator materials. This targeted structural modification imparts intrinsic plasticity to the molecular glass, while simultaneously achieving a 7-fold enhancement in the phosphorescence quantum yield. Combined experimental and theoretical investigations reveal that the methylene spacer strengthens pN–π*C═O interactions, which not only intensifies the triplet radiative decay but also effectively suppresses nonradiative transitions. Meanwhile, this modification lowers the glass transition temperature and macroscopic viscosity, enabling a malleable state suitable for complex surface integration. The universality of this approach is demonstrated across a diverse library of amide-containing organic chromophores. Ultimately, scintillator screens fabricated from these malleable RTP materials deliver exceptional conformal X-ray imaging performance, with a high spatial resolution of 28 lp mm–1 and distortion-free imaging of a flexible printed circuit board. This work establishes a robust, metal-free platform for designing high-performance flexible scintillators, unlocking a new avenue for advanced conformal X-ray imaging.",
+   "authors": [
+    "Beishen Wu",
+    "Zhenyi Lin",
+    "Jingjie Li",
+    "Meijuan Ding",
+    "Yifan Wang",
+    "He Wang",
+    "Huifang Shi",
+    "Huili Ma",
+    "Zhongfu An"
+   ],
+   "doi": "10.1021/jacs.6c23453",
+   "keywords": [
+    "scintillator",
+    "x-ray imaging"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Defect‐Engineered Covalent Functionalization of Liquid‐Phase‐Exfoliated FePS 3 for Molecularly Programmable Humidity Sensing",
+   "link": "https://doi.org/10.1002/anie.9388943",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-12-28",
+   "abstract": "ABSTRACT Solution‐processed two‐dimensional (2D) materials are promising for scalable and flexible electronics, yet liquid‐phase exfoliation introduces defects that can compromise device performance. Metal phosphorus trichalcogenides emerged as intrinsically semiconducting 2D materials with attractive electrical and magnetic properties, although controlled defect engineering and molecular functionalization of exfoliated nanosheets remain largely unexplored. Here, we demonstrate a defect‐guided covalent functionalization strategy for liquid‐phase‐exfoliated FePS 3 nanosheets. LPE generates point defects assigned to sulfur vacancies, with a higher apparent density at nanosheet edges, providing reactive anchor sites for covalent grafting of hexa(ethylene glycol) dithiol (HEG) and 1,16‐hexadecanedithiol (HEX). Beyond passivating sulfur vacancies, the dithiols bridge adjacent nanosheets and impart distinct hydrophilic or hydrophobic surface character, enabling programmable interactions between FePS 3 films and water. Consequently, humidity sensing can be broadly tuned: HEG‐functionalized films exhibit a pronounced, reproducible response with normalized response and recovery times of 0.01 and 0.03 s %RH − 1 , whereas HEX‐functionalized films exhibit reduced sensitivity to humidity. First‐principles calculations reveal that thiol grafting passivates sulfur vacancies while modulating interfacial water adsorption, providing a molecular‐level explanation for the observed sensing behavior. These findings establish defect‐guided molecular functionalization as a versatile strategy for programming the physicochemical properties of MPCh 3 nanosheets and advancing their integration into solution‐processed electronic devices.",
+   "authors": [
+    "Honglei Wang",
+    "Adrián Tamayo",
+    "Sayandeep Ghosh",
+    "Hongguang Wang",
+    "Bin Han",
+    "Zheng Chen",
+    "Bing Wu",
+    "Siyuan Li",
+    "Boyuan Yu",
+    "Verónica Montes‐García",
+    "Artur Ciesielski",
+    "Antonio Gaetano Ricciardulli",
+    "Zdenek Sofer",
+    "Peter A. van Aken",
+    "David Beljonne",
+    "Paolo Samorì"
+   ],
+   "doi": "10.1002/anie.9388943",
+   "keywords": [
+    "flexible electronic"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films",
+   "link": "https://doi.org/10.1002/anie-2026-m2412034000",
+   "journal": "Angewandte Chemie Int. Ed.",
+   "publisher": "Wiley",
+   "date": "2026-12-28",
+   "abstract": "",
+   "authors": [
+    "Youhei Chitose",
+    "Ryota Zenke",
+    "Takuma Saeki",
+    "Hsin‐Yi Wei",
+    "Rahul Murali",
+    "Shota Fukuma",
+    "Yusei Kaya",
+    "Gomathi Vinayakam Mageswari",
+    "Sai Santosh Kumar Raavi",
+    "Ja‐Hon Lin",
+    "Tzu‐Chau Lin",
+    "Chihaya Adachi"
+   ],
+   "doi": "10.1002/anie-2026-m2412034000",
+   "keywords": [
+    "lasing",
+    "organic semiconductor"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Wafer‐Scale Uniform Graphene Buffer Layer on SiC by Liquid‐Phase Atomic‐Layer Exfoliation for III–Nitride Remote Epitaxy",
+   "link": "https://doi.org/10.1002/adma.76124",
+   "journal": "Advanced Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-28",
+   "abstract": "ABSTRACT Remote epitaxy enables the fabrication of freestanding, single‐crystalline semiconductor membranes for flexible electronics and heterogeneous integration. Its practical implementation, however, requires atomically clean, ultrathin two‐dimensional interlayers with wafer‐scale uniformity. Here, we introduce liquid‐phase atomic‐layer exfoliation (LPALE), a wafer‐scale method for thinning 2D materials to a targeted thickness through sequential layer‐by‐layer exfoliation. We demonstrate this approach by preparing uniform graphene buffer layer (GBL)/SiC templates from graphitized 4‐inch 4H‐SiC(0001) wafers containing nonuniform epitaxial graphene (EG) overlayers. Cyclic oxygen‐radical functionalization and water‐assisted delamination progressively remove EG layer by layer, while subsequent H‐radical treatment reduces oxygen‐related defects and partially restores the sp 2 ‐bonded structure of the exposed GBL. The resulting templates enable wafer‐scale remote‐epitaxial growth of high‐quality, crack‐free GaN/AlGaN/AlN heterostructures by metal–organic chemical vapor deposition. The heterostructures retain crystallographic registry with the SiC substrate across the preserved GBL interlayer and are subsequently released at the wafer scale as freestanding, single‐crystalline III–nitride membranes. Both the released membrane and remaining SiC substrate exhibit atomically smooth separation surfaces, consistent with clean exfoliation along the GBL‐mediated interface. This work establishes a scalable platform integrating wafer‐scale thinning of 2D materials, III–nitride remote epitaxy, and the fabrication of freestanding semiconductor membranes.",
+   "authors": [
+    "Seokje Lee",
+    "Jaehyeong Lee",
+    "Donghan Kim",
+    "Seong Ho Cho",
+    "Jekyung Kim",
+    "Jin Feng",
+    "Han Ik Kim",
+    "Jaehyeon Kim",
+    "Changhyun Lim",
+    "Yuxing Ren",
+    "Doyoon Lee",
+    "Jung‐El Ryu",
+    "Joonghoon Choi",
+    "Yuahn Jang",
+    "Hyung‐Sang Park",
+    "Young‐Kyun Noh",
+    "Honghwi Park",
+    "Ki Seok Kim",
+    "Gyu‐Chul Yi",
+    "Young Joon Hong",
+    "Yun Seog Lee",
+    "Hongsik Park",
+    "Jeehwan Kim"
+   ],
+   "doi": "10.1002/adma.76124",
+   "keywords": [
+    "flexible electronic"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Stacking Sequence Encoded Built‐In Fields in Hafnium Oxide Ferroelectrics",
+   "link": "https://doi.org/10.1002/adma.76256",
+   "journal": "Advanced Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-28",
+   "abstract": "ABSTRACT Deterministic control of the built‐in electric field ( E bi ) is essential for enabling asymmetric polarization switching in hafnium oxide‐based ferroelectric devices. Here, we demonstrate that the stacking sequence of HZO–ZrO 2 bilayer capacitors provides a deterministic handle over both the direction and magnitude of E bi , arising from an intrinsic compositional gradient at the heterointerface. Depth‐resolved x‐ray photoelectron spectroscopy directly reveals oppositely oriented electrostatic potential gradients in FE–AFE and AFE–FE configurations. These gradients yield E bi values of +0.32 MV/cm and −0.47 MV/cm, with polarities consistent with the macroscopic imprint, identifying the stacking‐sequence‐defined compositional gradient as the microscopic origin of the polarization switching asymmetry. Furthermore, Landau free energy analysis confirms that this E bi asymmetrically reshapes the polarization energy landscape, dictating the preferred polarization state. Despite progressive charge screening during electrical cycling, the stacking‐sequence‐encoded E bi remains highly robust, preserving asymmetric switching for up to 10 9 cycles. These findings establish a fundamental design paradigm for program‐ or erase‐preferred FeFETs, imprint‐engineered memcapacitors, and neuromorphic computing architectures.",
+   "authors": [
+    "Junseok Kim",
+    "Hyeonjung Park",
+    "Changwoo Han",
+    "Huiseong Shin",
+    "Myeongjae Choi",
+    "Seungjoon Jeong",
+    "Changhwan Shin"
+   ],
+   "doi": "10.1002/adma.76256",
+   "keywords": [
+    "ferroelectric",
+    "neuromorphic"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Ink‐State Coordination Regulates Film Formation for High‐Efficiency Inverted Perovskite Solar Cells",
+   "link": "https://doi.org/10.1002/adma.76305",
+   "journal": "Advanced Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-28",
+   "abstract": "ABSTRACT Defects in halide perovskites are commonly addressed after film formation, yet many defect‐related losses originate during precursor conversion and crystallization. Here we report an ink‐state coordination strategy to modulate film formation and reduce defect‐related losses in inverted perovskite solar cells (PSCs). AGuS, a multifunctional supramolecular regulator, coordinates Pb‐containing intermediates and interacts with iodide‐containing species through N─H···I hydrogen bonding. These dual interactions organize solvated precursor complexes into supramolecular assemblies and redirect crystallization toward more ordered conversion and improved film quality. In the calculated surface model, AGuS stabilizes the local Pb‐I framework and raises the iodine‐vacancy formation energy from 3.54 to 3.74 eV. Inverted devices achieve a champion power conversion efficiency (PCE) of 27.04% (certified reverse‐scan efficiency of 26.81%) with improved continuous MPP tracking. This work establishes precursor coordination chemistry as a strategy for controlling defect evolution in perovskite photovoltaics.",
+   "authors": [
+    "Zhiqiang Wu",
+    "Siyuan Zhu",
+    "Tingting Ye",
+    "Hua Zhang",
+    "Chen Yin",
+    "Xinyu Gu",
+    "Zeyao Han",
+    "Changchun Wang",
+    "Kangwei Que",
+    "Yunfei Ji",
+    "Li Zhang",
+    "Hao Chen",
+    "Bin Sun"
+   ],
+   "doi": "10.1002/adma.76305",
+   "keywords": [
+    "halide perovskite",
+    "perovskite",
+    "photovoltaic",
+    "solar cell"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Circularly Polarized Electroluminescence and Spin‐Polarized Carrier Transport in Chiral‐Doped Polymer Films (Adv. Funct. Mater. 103/2026)",
+   "link": "https://doi.org/10.1002/adfm.80208",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-28",
+   "abstract": "",
+   "authors": [
+    "Kazuyuki Asahi",
+    "Masashi Hasegawa",
+    "Yuuya Nagata",
+    "Tamaki Nakano",
+    "Hiroyuki Nishikawa"
+   ],
+   "doi": "10.1002/adfm.80208",
+   "keywords": [
+    "circularly polarized",
+    "electroluminescence",
+    "spin-polarized"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Reservoir‐Driven Neuromorphic Computing Based on Composite Rare‐Earth/Transition Metal Oxide Memristor (Adv. Funct. Mater. 103/2026)",
+   "link": "https://doi.org/10.1002/adfm.80211",
+   "journal": "Advanced Functional Materials",
+   "publisher": "Wiley",
+   "date": "2026-12-28",
+   "abstract": "",
+   "authors": [
+    "Hammad Ghazanfar",
+    "Haider Abbas",
+    "Muhammad Rabeel",
+    "Honggyun Kim",
+    "Ghulam Dastgeer",
+    "Muhammad Nasim",
+    "Furqan Zahoor",
+    "Yawar Abbas",
+    "Waqas Ahmad",
+    "Deok‐kee Kim"
+   ],
+   "doi": "10.1002/adfm.80211",
+   "keywords": [
+    "memristor",
+    "neuromorphic"
+   ],
+   "type": "article",
+   "ab_tried": 1,
+   "oa_type_tried": 1
+  },
+  {
+   "title": "Chemistry-Aware AI Identifies Promising Passivators for High-Performance Perovskite Solar Cells",
+   "link": "https://doi.org/10.1021/acsenergylett.6c03381",
+   "journal": "ACS Energy Letters",
+   "publisher": "ACS",
+   "date": "2026-12-28",
+   "abstract": "Abstract Molecular passivators are essential for achieving high-performance perovskite solar cells. Here, we report a chemistry-aware artificial intelligence (AI) strategy integrating molecular-graph self-supervised learning trained on molecules from the PubChem database and general-purpose large language model-empowered adaptive agent skills that extract passivators reported in the literature to identify promising new passivators with their halide salts commercially available. Among the purchased candidates, four exhibited partial or complete solubility in the relevant solvent and were selected for experimental evaluation. All new salts showed passivation effects with 2-methylpropane-1,3-diamine dihydrochloride delivering the best device performance, outperforming state-of-the-art passivators previously reported for wide-bandgap perovskite solar cells. These results establish chemistry-aware AI as a powerful approach for navigating vast chemical space and accelerating the discovery of functional molecules for perovskite photovoltaic applications.",
+   "authors": [
+    "Yeming Xian",
+    "Xueping Liu",
+    "Jiahao Xie",
+    "Xiaoming Wang",
+    "Haoran Chen",
+    "Abasi Abudulimu",
+    "Wei Chen",
+    "Amirhossein Rahimi",
+    "Randy J. Ellingson",
+    "Zhaoning Song",
+    "Yanfa Yan"
+   ],
+   "doi": "10.1021/acsenergylett.6c03381",
+   "keywords": [
+    "perovskite",
+    "photovoltaic",
+    "solar cell",
+    "wide bandgap"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
   {
    "title": "Biodegradable PLA Nano-Electrospun Membrane with ZIF-8-Induced Rough Architectures for Sustainable Flexible Piezoresistive Sensors",
    "link": "https://doi.org/10.1021/acsami.6c17155",
@@ -32,6 +297,36 @@
    "oa_type": "article"
   },
   {
+   "title": "Accelerating Transient Hole Establishment via Cooperative Interfacial Regulation for High-Speed Quantum Dot Light-Emitting Diodes",
+   "link": "https://doi.org/10.1021/acsami.6c21929",
+   "journal": "ACS Applied Materials & Interfaces",
+   "publisher": "ACS",
+   "date": "2026-12-28",
+   "abstract": "Abstract Colloidal quantum dots (QDs) combine size-tunable, narrow-band emission with solution processability, rendering quantum dot light-emitting diodes (QLEDs) promising candidates for visible-light communication and optical interconnects. However, with typical photoluminescence lifetimes of 10–20 ns, a fast differential response relies on rapidly establishing high carrier densities in the QD emissive layer, which is largely limited by charge injection across the multilayer interfaces. Serial hole-side energetic mismatches along the hole-injection pathway are known to affect steady-state hole injection and charge balance, but their role in transient hole establishment during high-speed operation has remained unclear. Here, we address this issue through a cooperative dual-interface molecular engineering strategy that exploits two interface-specific anchoring modes of the same phosphonic-acid self-assembled monolayer to modify the hole-injection cascade. The two interfacial modifications reduce the hole-side energetic mismatches and appear to act cooperatively rather than independently. Transient hole establishment is accelerated, consistent with a dynamic role of the serial mismatches in limiting modulation bandwidth. Within the same current-confined architecture, the resulting QLED reaches a −3 dB modulation bandwidth of 32 MHz, representing a 64.2% (1.64-fold) enhancement over the unmodified current-confined control device (19.49 MHz) and a 5.6-fold increase relative to a conventional unpatterned device (5.7 MHz). Furthermore, the device supports a short-reach optical link transmitting pseudorandom binary sequence (PRBS9) data at 130 Mbps with a bit error rate below 0.38%. This work provides a molecular-level route to regulate serial hole-side interfaces in high-speed QLEDs.",
+   "authors": [
+    "Dadi Tian",
+    "Yitong Huang",
+    "Ziyao Wang",
+    "Fumin Lu",
+    "Xiangtian Xiao",
+    "Zijie Fu",
+    "Zhen Gao",
+    "Lei Wang",
+    "Dan Wu",
+    "Nan Zhang",
+    "Xiao Wei Sun",
+    "Kai Wang"
+   ],
+   "doi": "10.1021/acsami.6c21929",
+   "keywords": [
+    "light-emitting diode",
+    "photoluminescence",
+    "quantum dot"
+   ],
+   "type": "article",
+   "oa_type_tried": 1
+  },
+  {
    "title": "High‐Performance White Circularly Polarized OLEDs Enabled by Self‐Organized Chiral Liquid Crystal Semiconductor Materials",
    "link": "https://doi.org/10.1002/anie-26-25282",
    "journal": "Angewandte Chemie Int. Ed.",
@@ -54,7 +349,7 @@
     "photoluminescence"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Molecule Engineering Reinforced Buried Interfacial Contact for Fully Textured Monolithic Perovskite–Silicon Tandem Solar Cells",
@@ -95,7 +390,7 @@
     "tandem"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Long‐Lived Charge‐Transfer States in a Bicarbonate‐Exfoliated Hydrogen‐Bonded Organic Framework for Aqueous CO 2 Photoreduction",
@@ -119,7 +414,7 @@
     "organic semiconductor"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
@@ -147,7 +442,7 @@
     "solar cell"
    ],
    "type": "article",
-   "oa_type_tried": 1
+   "oa_type": "article"
   },
   {
    "title": "Solution‐Processing of Cu/Ag Thiophenolates and Application in Thin‐Film Transistors",
@@ -681,7 +976,7 @@
     "nanocrystal"
    ],
    "type": "comment",
-   "ab_tried": 5,
+   "ab_tried": 6,
    "oa_type": "editorial"
   },
   {
